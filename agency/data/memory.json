@@ -1,7 +1,7 @@
 {
  "blocked": [
   {
-   "idea": "Offering 20% off cookies for Black Friday",
+   "idea": "Run a 25% off Cyber Monday flash sale on holiday cookie boxes",
    "rule": "Never discount the cookies. Free shipping on big boxes in December is the only offer."
   }
  ],
@@ -10,69 +10,61 @@
    {
     "brand": "Milk Bar",
     "evidence": [
-     "bi-0da0da65"
+     "bi-25ee908c",
+     "bi-f0c6ab57"
     ],
-    "line": "Milk Bar introduced global cheese brand Kiri to US dessert lovers."
+    "line": "Milk Bar brought back its collectible Snoopy holiday tin with four cookie flavors."
    },
-   {
-    "brand": "Crumbl",
-    "evidence": [
-     "bi-bb83aba4"
-    ],
-    "line": "Crumbl announced a five-cookie rotation plus a Frosted Cocoa Cake."
-   },
-   {
-    "brand": "Levain Bakery",
-    "evidence": [
-     "bi-134f1c56"
-    ],
-    "line": "Levain continues to promote its famous New York cookie delivery service."
-   }
-  ],
-  "generated_at": "2026-11-28T03:55:54.124494+00:00",
-  "headline": "Milk Bar and Crumbl lead holiday drops with licensed partner tins and nostalgic bakery collabs.",
-  "moves": [
    {
     "brand": "Milk Bar",
     "evidence": [
-     "bi-796528be",
-     "bi-02ea5c21"
+     "bi-0da0da65"
     ],
-    "happened": "Christina Tosi brought back the limited-edition Snoopy cookie tin featuring four new winter holiday flavors.",
-    "kind": "Collab",
-    "owner": "Mai",
-    "proof": "Released Nov 27",
-    "steal": "Create illustrated neighborhood tins for our December boxes.",
-    "title": "Milk Bar relaunches Peanuts holiday tins for 2026",
-    "why_us": "We can build our own limited collector tins for loyal local fans."
-   },
-   {
-    "brand": "Crumbl",
-    "evidence": [
-     "bi-8448e9a3",
-     "bi-835f994f"
-    ],
-    "happened": "Crumbl kicked off its Holiday Warmth campaign and a four-week partnership featuring Hostess-inspired treats.",
-    "kind": "Collab",
-    "owner": "Sam",
-    "proof": "Launching Nov 30",
-    "steal": "Partner with a classic local Brooklyn brand for a winter flavor drop.",
-    "title": "Crumbl launches Hostess collaboration and holiday campaign",
-    "why_us": "Mass brand mashups prove nostalgic flavor twists drive massive seasonal orders."
-   },
+    "line": "Milk Bar partnered with cream cheese brand Kiri for holiday dessert menu items."
+   }
+  ],
+  "generated_at": "2026-11-29T02:07:50.335190+00:00",
+  "headline": "Insomnia leans into nostalgic cereal collabs while Crumbl faces franchise fatigue in national press.",
+  "moves": [
    {
     "brand": "Insomnia Cookies",
     "evidence": [
      "bi-0b67298f",
      "bi-3cb1b3c0"
     ],
-    "happened": "Insomnia added a Gingerbread Brookie and Brown Sugar Cinnamon Cookie topped with Cinnamon Toast Crunch.",
-    "kind": "Launch",
+    "happened": "Insomnia launched a Gingerbread Brookie and Brown Sugar Cinnamon Cookie topped with Cinnamon Toast Crunch for winter.",
+    "kind": "Collab",
     "owner": "Sam",
-    "proof": "Not available",
-    "steal": "Top our December dark chocolate cookie with crushed holiday cereals.",
-    "title": "Insomnia adds Cinnamon Toast Crunch winter treats",
-    "why_us": "Cereal-topped cookies capture late-night cravings and social shares."
+    "proof": "Pirates & Princesses, 52h ago.",
+    "steal": "Counter licensed sugary crunch with real ginger, molasses, and hand-toasted holiday spices.",
+    "title": "Insomnia drops Cinnamon Toast Crunch holiday cookies",
+    "why_us": "Big chains rely on licensed cereal sugar, leaving space for our scratch-baked holiday spice."
+   },
+   {
+    "brand": "Crumbl",
+    "evidence": [
+     "bi-6a0db5dc"
+    ],
+    "happened": "Inc. reported a viral Crumbl franchise listed for resale within two months amid declining average store sales.",
+    "kind": "PR & press",
+    "owner": "Méline",
+    "proof": "Inc.com, 21h ago.",
+    "steal": "Double down on our transparent Brooklyn kitchen and daily fresh-baked quality message.",
+    "title": "Crumbl franchise faces resale after two months",
+    "why_us": "Validates our single-shop, small-batch craft over cookie factory hype and overextended franchise bloat."
+   },
+   {
+    "brand": "Levain Bakery",
+    "evidence": [
+     "bi-d8eac6d4"
+    ],
+    "happened": "Creator Anti-Chef walked Manhattan to test copycat recipes directly against Levain Bakery and Milk Bar originals.",
+    "kind": "Social",
+    "owner": "Sam",
+    "proof": "MSN, 20h ago.",
+    "steal": "Invite independent baking creators to our Brooklyn counter for real taste-tests.",
+    "title": "Anti-Chef tests Levain on Manhattan cookie crawl",
+    "why_us": "NYC cookie crawls ignore Brooklyn unless we actively invite food creators across the river."
    }
   ],
   "quiet": [
@@ -1454,29 +1446,52 @@
    ],
    "slot": "morning",
    "usd": 0
+  },
+  {
+   "act_today": [
+    "Shoppers Reject Mass Holiday Discounts",
+    "Sub-$40 Food Gifts Beat Luxury",
+    "Early Hanukkah Triggers Host Gifting"
+   ],
+   "actions": [
+    "Mai: Put Cyber Monday craft banner live on site and Amazon by Sunday.",
+    "Sam: Film $34 Holiday Box unboxing for TikTok and Instagram by Monday.",
+    "Méline: Approve express delivery cutoff banners for Hanukkah boxes by Tuesday."
+   ],
+   "at": "2026-11-29T02:07:50.335190+00:00",
+   "desks": {
+    "brands": "Insomnia leans into nostalgic cereal collabs while Crumbl faces franchise fatigue in national press.",
+    "culture": "Small business shoppers reject discount mania as an early Hanukkah and gourmet food gifting demand immediate festive boxes.",
+    "occasions": "Shoppers seek clear local value and plan early to dodge mid-December holiday gifting stress."
+   },
+   "focuses": [
+    "Small Business Saturday proved buyers choose craft over discounts; we counter Cyber Monday with small-batch stories.",
+    "The Kitchn crowned a $34 dessert box; our $34 holiday box fits budget gifting without discounts.",
+    "Hanukkah begins Friday December 4; host gift demand surges, so we push 12-boxes before express cutoffs."
+   ],
+   "headline": "Shoppers reject discount chaos for authentic craft and sub-$40 gift boxes.",
+   "label": "Morning report",
+   "numbers": {
+    "act_today": 3,
+    "live_plays": 2,
+    "new_plays": 1,
+    "signals": 118,
+    "this_week": 2
+   },
+   "plays": [
+    {
+     "pic": "Sam",
+     "title": "The Thirty-Four Dollar Holiday Box Unboxing"
+    }
+   ],
+   "slot": "morning",
+   "usd": 0
   }
  ],
  "huddle_history": [],
  "library": {
-  "bi-02ea5c21": {
-   "age_h": 114.9,
-   "author": "Milk Bar",
-   "id": "bi-02ea5c21",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Milk Bar"
-   },
-   "platform": "News",
-   "source": "Yahoo Finance",
-   "text": "Milk Bar, the award-winning bakery founded by chef Christina Tosi, unveils its 2026 holiday collection featuring limited-edition treats, returning favorites and collaborations with PEANUTS™ and Kiri®.",
-   "thumb": "https://s.yimg.com/lo/mysterio/api/4f2fd7845da6cb8baf332b001d8832c0a78f4f94640799ef67e31af9546f6dfa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fb47dd323aac4ebeb25aa8e537f2d2ae0.png",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
-   "title": "MILK BAR UNVEILS 2026 HOLIDAY COLLECTION FEATURING NEW PEANUTS™ COOKIE TIN, HOLIDAY BARK AND MORE",
-   "ts": "2026-11-23T09:00:00+00:00",
-   "url": "https://finance.yahoo.com/media-advertising/articles/milk-bar-unveils-2026-holiday-170000420.html"
-  },
   "bi-0b67298f": {
-   "age_h": 29.9,
+   "age_h": 52.1,
    "author": "Insomnia Cookies",
    "id": "bi-0b67298f",
    "kind": "brand move",
@@ -1492,7 +1507,7 @@
    "url": "https://www.msn.com/en-us/news/other/insomnia-cookies-adds-two-cinnamon-toast-crunch-treats-for-winter/ar-AA2ik8BZ"
   },
   "bi-0da0da65": {
-   "age_h": 116.7,
+   "age_h": 138.9,
    "author": "Milk Bar",
    "id": "bi-0da0da65",
    "kind": "brand move",
@@ -1507,24 +1522,24 @@
    "ts": "2026-11-23T07:15:00+00:00",
    "url": "https://www.snackandbakery.com/articles/116703-cream-cheese-brand-kiri-lands-at-milk-bar"
   },
-  "bi-134f1c56": {
-   "age_h": 123.1,
-   "author": "Levain Bakery",
-   "id": "bi-134f1c56",
+  "bi-25ee908c": {
+   "age_h": 58.1,
+   "author": "Milk Bar",
+   "id": "bi-25ee908c",
    "kind": "brand move",
    "metrics": {
-    "brand": "Levain Bakery"
+    "brand": "Milk Bar"
    },
    "platform": "News",
-   "source": "Taste of Home on MSN",
-   "text": "It doesn't get any sweeter than a Levain cookies delivery!",
-   "thumb": "http://www.bing.com/th?id=ONUT.Uqt3Pvma5JKcc-OU_-D1iw&pid=News",
-   "title": "We ordered New York’s most famous cookies—and yes, they’re worth the hype",
-   "ts": "2026-11-23T00:51:08+00:00",
-   "url": "https://www.msn.com/en-us/news/other/we-ordered-new-york-s-most-famous-cookies-and-yes-they-re-worth-the-hype/ar-AA1QfRHE"
+   "source": "Revista Merca2.0",
+   "text": "Milk Bar and Peanuts celebrate Christmas 2026 with a new collectible Snoopy tin, four cookie flavors, chocolates, and other desserts.",
+   "thumb": "http://www.bing.com/th?id=ONUT.FR9KuhLHfJISlzOlMuRYuA&pid=News",
+   "title": "Milk Bar Brings Back Snoopy for Christmas 2026 With a Collectible Tin and Four New Cookie Flavors After Selling Out in 2025",
+   "ts": "2026-11-26T16:00:00+00:00",
+   "url": "https://www.merca20.com/milk-bar-brings-back-snoopy-for-christmas-2026-with-a-collectible-tin-and-four-new-cookie-flavors-after-selling-out-in-2025/"
   },
   "bi-3cb1b3c0": {
-   "age_h": 90.9,
+   "age_h": 113.1,
    "author": "Insomnia Cookies",
    "id": "bi-3cb1b3c0",
    "kind": "brand move",
@@ -1539,72 +1554,40 @@
    "ts": "2026-11-24T09:00:00+00:00",
    "url": "https://www.yahoo.com/lifestyle/articles/insomnia-cookies-teaming-cinnamon-toast-170000698.html"
   },
-  "bi-796528be": {
-   "age_h": 113.9,
-   "author": "Milk Bar",
-   "id": "bi-796528be",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Milk Bar"
-   },
-   "platform": "News",
-   "source": "Parade on MSN",
-   "text": "Snoopy and the gang are returning to the popular bakery for another festive collaboration, and this year's collection includes some delicious new surprises.",
-   "thumb": "http://www.bing.com/th?id=ONUT.5b-nu_ifXBs3QynKykRLfA&pid=News",
-   "title": "Snoopy and the Peanuts gang are returning to Milk Bar for a new holiday cookie collection",
-   "ts": "2026-11-23T10:03:06+00:00",
-   "url": "https://www.msn.com/en-us/food-and-drink/desserts/snoopy-and-the-peanuts-gang-are-returning-to-milk-bar-for-a-new-holiday-cookie-collection/ar-AA2i4pvP"
-  },
-  "bi-835f994f": {
-   "age_h": 117.9,
+  "bi-6a0db5dc": {
+   "age_h": 20.6,
    "author": "Crumbl",
-   "id": "bi-835f994f",
+   "id": "bi-6a0db5dc",
    "kind": "brand move",
    "metrics": {
     "brand": "Crumbl"
    },
    "platform": "News",
-   "source": "Her Campus",
-   "text": "Two nostalgic dessert faves are coming together for a four-week collaboration! Beginning Nov. 30, Crumbl will introduce a collection of Hostess-inspired treats to its rotating menu. The collab will ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.yc98wwaTqkSrc57C5SeFPA&pid=News",
-   "title": "Crumbl’s Holiday 2026 Deals & Specials Are A Real Treat",
-   "ts": "2026-11-23T06:00:00+00:00",
-   "url": "https://www.hercampus.com/life/crumbl-holiday-2026-deals-specials/"
+   "source": "Inc.com",
+   "text": "Experts say the cookie chain’s rapid expansion and declining average store sales show the challenges of turning viral popularity into a sustainable business.",
+   "thumb": "http://www.bing.com/th?id=ONUT.06uyoz183jyMbGzamMY39Q&pid=News",
+   "title": "A Crumbl Franchise Drew Long Lines. Less Than 2 Months Later, It Hit the Market",
+   "ts": "2026-11-28T05:34:00+00:00",
+   "url": "https://www.inc.com/liyana-illyas/crumbl-franchise-drew-long-lines-less-than-2-months-later-hit-the-market/91443189"
   },
-  "bi-8448e9a3": {
-   "age_h": 93.9,
-   "author": "Crumbl",
-   "id": "bi-8448e9a3",
+  "bi-d8eac6d4": {
+   "age_h": 20.5,
+   "author": "Levain Bakery",
+   "id": "bi-d8eac6d4",
    "kind": "brand move",
    "metrics": {
-    "brand": "Crumbl"
+    "brand": "Levain Bakery"
    },
    "platform": "News",
-   "source": "Yahoo Finance",
-   "text": "Crumbl, the dessert brand redefining the cookie category through creativity, flavor innovation and community, today announced the launch of \"Holiday Warmth, Baked to Share,\" a season-long holiday ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.AL9ljTSqDCukuV3hXaRUtQ&pid=News",
-   "title": "Crumbl Kicks Off the Holiday Season with \"Holiday Warmth, Baked to Share\" Campaign",
-   "ts": "2026-11-24T06:00:00+00:00",
-   "url": "https://finance.yahoo.com/small-business/articles/crumbl-kicks-off-holiday-season-140000223.html"
-  },
-  "bi-bb83aba4": {
-   "age_h": 56.7,
-   "author": "Crumbl",
-   "id": "bi-bb83aba4",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Crumbl"
-   },
-   "platform": "News",
-   "source": "Pirates & Princesses on MSN",
-   "text": "Crumble will be offering five cookies and a Frosted Cocoa Cake for the week of November 30 through December 5th.",
-   "thumb": "http://www.bing.com/th?id=ONUT.OBbY1n7Jkrdt-V9WXTvrxw&pid=News",
-   "title": "Crumbl Cookies for 11/30 through 12/5 include a two-day frosted cocoa cake release",
-   "ts": "2026-11-25T19:12:51+00:00",
-   "url": "https://www.msn.com/en-us/food-and-drink/desserts/crumbl-cookies-for-11-30-through-12-5-include-a-two-day-frosted-cocoa-cake-release/ar-AA2ieLI9"
+   "source": "ANTI-CHEF on MSN",
+   "text": "Anti Chef walks Manhattan to visit Levain Bakery, Magnolia Bakery, Russ & Daughters, Eileen's Special Cheesecake, Dough Doughnuts, Milk Bar and Schmackary's. He buys treats at each shop and compares ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.4zmvPfguF1T1Xbr0QUyZcw&pid=News",
+   "title": "Anti chef's recipes vs Levain Bakery cookies and Milk Bar treats",
+   "ts": "2026-11-28T05:36:24+00:00",
+   "url": "https://www.msn.com/en-us/food-and-drink/recipes/anti-chef-s-recipes-vs-levain-bakery-cookies-and-milk-bar-treats/vi-AA2fOQ6O"
   },
   "bi-f0c6ab57": {
-   "age_h": 92.0,
+   "age_h": 114.2,
    "author": "Milk Bar",
    "id": "bi-f0c6ab57",
    "kind": "brand move",
@@ -1615,27 +1598,10 @@
    "source": "Pirates & Princesses on MSN",
    "text": "Milk Bar's Snoopy cookie tin is back for 2026 with eight cookies in four new holiday flavors.",
    "thumb": "",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
+   "thumb_tried": "2026-11-29T02:07:50.335190+00:00",
    "title": "Milk Bar's Peanuts holiday cookie tin returns Nov. 27 with 4 flavors",
    "ts": "2026-11-24T07:54:56+00:00",
    "url": "https://www.msn.com/en-us/news/other/milk-bars-peanuts-holiday-cookie-tin-returns-nov-27-with-4-flavors/ar-AA2i8nlY"
-  },
-  "cal-135412f5": {
-   "age_h": null,
-   "author": "",
-   "id": "cal-135412f5",
-   "kind": "occasion",
-   "metrics": {
-    "days_away": 1,
-    "kind": "retail"
-   },
-   "platform": "Calendar",
-   "source": "the US calendar",
-   "text": "",
-   "thumb": "",
-   "title": "Small Business Saturday — 2026-11-28 (in 1 days)",
-   "ts": "",
-   "url": ""
   },
   "cal-b3ac2262": {
    "age_h": null,
@@ -1643,14 +1609,14 @@
    "id": "cal-b3ac2262",
    "kind": "occasion",
    "metrics": {
-    "days_away": 7,
+    "days_away": 6,
     "kind": "faith"
    },
    "platform": "Calendar",
    "source": "the US calendar",
    "text": "",
    "thumb": "",
-   "title": "Hanukkah (first candle at sundown) — 2026-12-04 (in 7 days)",
+   "title": "Hanukkah (first candle at sundown) — 2026-12-04 (in 6 days)",
    "ts": "",
    "url": ""
   },
@@ -1660,19 +1626,35 @@
    "id": "cal-edb37291",
    "kind": "occasion",
    "metrics": {
-    "days_away": 7,
+    "days_away": 6,
     "kind": "brand"
    },
    "platform": "Calendar",
    "source": "the US calendar",
    "text": "Our biggest day: a free cookie with every box",
    "thumb": "",
-   "title": "National Cookie Day — 2026-12-04 (in 7 days)",
+   "title": "National Cookie Day — 2026-12-04 (in 6 days)",
    "ts": "",
    "url": ""
   },
+  "gt-a32328d1": {
+   "age_h": 0.5,
+   "author": "",
+   "id": "gt-a32328d1",
+   "kind": "search",
+   "metrics": {
+    "searches": "500+"
+   },
+   "platform": "Search",
+   "source": "Google Trends (US)",
+   "text": "Xbox Game Pass: All Games Coming Soon In December 2026 | Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More",
+   "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShAhMok1ke6vZMhxOJ9AwzpxCcE85UxidfEAbUb_tTzkTdaATkm6sqwbsKkSI",
+   "title": "Search spike: xbox game pass",
+   "ts": "2026-11-28T17:40:00-08:00",
+   "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-december-2026"
+  },
   "nw-0c215e9b": {
-   "age_h": 12.4,
+   "age_h": 34.6,
    "author": "",
    "id": "nw-0c215e9b",
    "kind": "news",
@@ -1685,22 +1667,85 @@
    "ts": "2026-11-27T15:30:00+00:00",
    "url": "https://www.thekitchn.com/best-boxed-chocolates-23856090?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
   },
-  "nw-22d00ce8": {
-   "age_h": 16.9,
+  "nw-1922cbc9": {
+   "age_h": 35.7,
    "author": "",
-   "id": "nw-22d00ce8",
+   "id": "nw-1922cbc9",
    "kind": "news",
    "metrics": {},
    "platform": "News",
    "source": "Delish",
-   "text": "Even Paul Hollywood couldn’t help getting a little emotional.",
-   "thumb": "https://hips.hearstapps.com/hmg-prod/images/24e4845c-d82c-4224-9e06-f111a471762b.jpg",
-   "title": "<i><em>The Great British Baking Show </em></i>Crowns Moyin Its 2026 Winner After An Unforgettable Season",
+   "text": "Santa definitely didn’t sign off on this one.",
+   "thumb": "https://hips.hearstapps.com/hmg-prod/images/403fc135-c78f-40cb-ab65-cfadcf618732.jpeg",
+   "title": "The New <i><em>Werwulf</em></i> Popcorn Bucket Is Dividing Fans—And Christmas Might Be To Blame",
+   "ts": "2026-11-27T14:27:28+00:00",
+   "url": "https://www.delish.com/food-news/a74549340/cinemark-werwulf-popcorn-bucket-2026-fan-reactions/"
+  },
+  "nw-1f3ff5af": {
+   "age_h": 39.1,
+   "author": "",
+   "id": "nw-1f3ff5af",
+   "kind": "news",
+   "metrics": {
+    "flags": "launch"
+   },
+   "platform": "News",
+   "source": "The Kitchn",
+   "text": "Brand-new releases rarely get steep Black Friday discounts like this. READ MORE...",
+   "thumb": "https://cdn.apartmenttherapy.info/image/upload//stock/GettyImages-944228702_aqho08",
+   "title": "Vitamix Just Launched Its First-Ever Juicer—and It’s Already 30% Off for Black Friday",
    "ts": "2026-11-27T11:00:00+00:00",
-   "url": "https://www.delish.com/food-news/a74521401/great-british-baking-show-2026-winner-moyin-odeniran/"
+   "url": "https://www.thekitchn.com/vitamix-maxextract-juicer-sale-2026-23856550?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+  },
+  "nw-7012262a": {
+   "age_h": 12.3,
+   "author": "",
+   "id": "nw-7012262a",
+   "kind": "news",
+   "metrics": {
+    "flags": "launch"
+   },
+   "platform": "News",
+   "source": "Bon Appétit",
+   "text": "$500 off luxury pizza ovens, 20% off Vitamix blenders, 40% off Made In cookware, and more.",
+   "thumb": "https://assets.bonappetit.com/photos/6af36fde0e74d26c15149b48/master/pass/cyber%20monday%20deals%203.jpg",
+   "title": "80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves",
+   "ts": "2026-11-28T13:47:00+00:00",
+   "url": "https://www.bonappetit.com/story/black-friday-kitchen-deals-11-28-2026"
+  },
+  "nw-8b4cde3f": {
+   "age_h": 18.6,
+   "author": "",
+   "id": "nw-8b4cde3f",
+   "kind": "news",
+   "metrics": {},
+   "platform": "News",
+   "source": "Yahoo",
+   "text": "The December calendar fills quickly, so an early batch of cookies can make the season feel a little less rushed.",
+   "thumb": "http://www.bing.com/th?id=ONUT.rplTKMMAEnsu7pXVDKP-Qg&pid=News",
+   "title": "19 Christmas Cookies to Bake Early and Get Ahead of the December Rush",
+   "ts": "2026-11-28T07:30:00+00:00",
+   "url": "https://www.yahoo.com/lifestyle/articles/19-christmas-cookies-bake-early-153000081.html"
+  },
+  "nw-c225509c": {
+   "age_h": 23.7,
+   "author": "",
+   "id": "nw-c225509c",
+   "kind": "news",
+   "metrics": {
+    "flags": "launch"
+   },
+   "platform": "News",
+   "source": "Taste of Home",
+   "text": "These fluffernutter cookies taste just like the classic lunchbox sandwich. Soft peanut butter cookies are swirled with gooey marshmallow fluff for a fun-for-all-ages treat.",
+   "thumb": "https://www.tasteofhome.com/wp-content/uploads/2026/11/Fluffernutter-Cookies_EXPS_FT26_284538_EC_1111_3.jpg",
+   "thumb_tried": "2026-11-29T02:07:50.335190+00:00",
+   "title": "Fluffernutter Cookies",
+   "ts": "2026-11-28T02:23:23+00:00",
+   "url": "https://www.tasteofhome.com/recipes/fluffernutter-cookies/"
   },
   "nw-d3b258e6": {
-   "age_h": 12.2,
+   "age_h": 34.4,
    "author": "",
    "id": "nw-d3b258e6",
    "kind": "news",
@@ -1713,195 +1758,129 @@
    "ts": "2026-11-27T15:43:37+00:00",
    "url": "https://www.tasteofhome.com/collection/slice-and-bake-cookie-tips-and-tricks/"
   },
-  "nw-e4711ad2": {
-   "age_h": 13.9,
+  "nw-e09ce224": {
+   "age_h": 13.1,
    "author": "",
-   "id": "nw-e4711ad2",
+   "id": "nw-e09ce224",
    "kind": "news",
-   "metrics": {},
+   "metrics": {
+    "flags": "launch"
+   },
    "platform": "News",
    "source": "The Kitchn",
-   "text": "Toffee bars are an easy, crowd-pleasing dessert that&#8217;s perfect for sharing. If you love desserts with shortbread, think of these as a simpler cousin to millionaire&#8217;s shortbread, with their signature layers of shortbread, caramel, and chocolate. As soon as the brown sugar shortbread crust comes out of the ov",
-   "thumb": "https://cdn.apartmenttherapy.info/image/upload//tk/photo/2026/11-2026/2026-11-toffee-bars/toffee-bars-302-cropped",
-   "title": "Toffee Bars",
-   "ts": "2026-11-27T14:00:00+00:00",
-   "url": "https://www.thekitchn.com/toffee-bars-recipe-23847064?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+   "text": "When it comes to the holidays, I tend to rely on the same list of tried-and-true cookie recipes year after year and hardly ever stray. A recipe has to be truly special and reliable to get on my lineup. These hot chocolate cookies &#8212; complete with a surprise marshmallow middle &#8212; are one-of-a-kind.&#160;The ch",
+   "thumb": "https://cdn.apartmenttherapy.info/image/upload//tk/photo/2026/11-2026/2026-11-hot-chocolate-cookies/hot-chocolate-cookies-251-cropped",
+   "title": "Hot Chocolate Cookies",
+   "ts": "2026-11-28T13:00:00+00:00",
+   "url": "https://www.thekitchn.com/hot-chocolate-cookies-recipe-23847599?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
   },
-  "oc-081001ce": {
-   "age_h": 86.9,
+  "oc-080e3f5a": {
+   "age_h": 26.1,
    "author": "",
-   "id": "oc-081001ce",
+   "id": "oc-080e3f5a",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-04",
+    "occasion": "Hanukkah"
+   },
+   "platform": "News",
+   "source": "NJ.com",
+   "text": "In Old Tappan, a fire truck makes another gelt run at the Stone Point Park lighting ceremony at 6:30 p.m. Dec. 7, and River Vale has promised an ice menorah, a DJ and a photo booth at 5:30 p.m. that ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.YA1b-H-s6Vxqug79P8OHLQ&pid=News",
+   "title": "50+ Hanukkah menorah lightings in N.J.: Fire trucks, gelt drops and an ice menorah",
+   "ts": "2026-11-28T00:00:00+00:00",
+   "url": "https://www.nj.com/entertainment/2026/11/50-hanukkah-menorah-lightings-in-nj-fire-trucks-gelt-drops-and-an-ice-menorah.html"
+  },
+  "oc-19e72734": {
+   "age_h": 18.7,
+   "author": "",
+   "id": "oc-19e72734",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-25",
+    "occasion": "Christmas Day"
+   },
+   "platform": "News",
+   "source": "Mashable",
+   "text": "Black Friday and Cyber Week are the best times to buy our favorite Christmas gifts while they're on sale. Timothy Beck Werth is the Tech Editor at Mashable, where he leads coverage and assignments for ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.Svcgvod1IaRi2JmPk_s8Ag&pid=News",
+   "title": "We found the 101 best Christmas gifts of 2026 — and half of them are on sale for Black Friday",
+   "ts": "2026-11-28T07:24:00+00:00",
+   "url": "https://mashable.com/tech/101-best-christmas-gifts-2026-black-friday"
+  },
+  "oc-2e612081": {
+   "age_h": 24.0,
+   "author": "",
+   "id": "oc-2e612081",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-04",
+    "occasion": "Hanukkah"
+   },
+   "platform": "News",
+   "source": "The Providence Journal on MSN",
+   "text": "Hanukkah, an eight-day Jewish holiday known as the \"Festival of Lights,\" starts next week. Here's when.",
+   "thumb": "http://www.bing.com/th?id=ONUT.y7egTL9_LjGAfP3XyUDkNw&pid=News",
+   "title": "When is Hanukkah 2026? What to know about 8-day Jewish holiday",
+   "ts": "2026-11-28T02:04:59+00:00",
+   "url": "https://www.msn.com/en-us/lifestyle/other/when-is-hanukkah-2026-what-to-know-about-8-day-jewish-holiday/ar-AA2iq3IJ"
+  },
+  "oc-553d8c58": {
+   "age_h": 91.1,
+   "author": "",
+   "id": "oc-553d8c58",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
+   },
+   "platform": "News",
+   "source": "Forbes",
+   "text": "Small Business Saturday 2026 brings the strongest shopper intent since 2012, but owners face rising loan rates and falling SBA 7(a) approvals. What to know.",
+   "thumb": "http://www.bing.com/th?id=ONUT.uRt3dey_oiopXxy7othM3A&pid=News",
+   "title": "Why Small Business Saturday 2026 Is Really A Credit Story",
+   "ts": "2026-11-25T07:00:00+00:00",
+   "url": "https://www.forbes.com/sites/neha-mehra/2026/11/25/why-small-business-saturday-2026-is-really-a-credit-story/"
+  },
+  "oc-55ddc9fc": {
+   "age_h": 10.1,
+   "author": "",
+   "id": "oc-55ddc9fc",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
+   },
+   "platform": "News",
+   "source": "WILX",
+   "text": "In the age of online shopping and big box stores, it can be hard for smaller businesses to keep up. Days like Small Business Saturday can help bridge that gap and kick off the holiday shopping season.",
+   "thumb": "http://www.bing.com/th?id=ONUT.3JPS0ESpWCktJLpL7ro6hw&pid=News",
+   "title": "Lansing businesses see boost from Small Business Saturday",
+   "ts": "2026-11-28T16:00:00+00:00",
+   "url": "https://www.wilx.com/2026/11/29/lansing-businesses-see-boost-small-business-saturday/"
+  },
+  "oc-7964fa72": {
+   "age_h": 430.1,
+   "author": "",
+   "id": "oc-7964fa72",
    "kind": "occasion news",
    "metrics": {
     "date": "2026-12-26",
     "occasion": "Kwanzaa"
    },
    "platform": "News",
-   "source": "MarketersMEDIA Newsroom",
-   "text": "A 32-image watercolor Kwanzaa clipart set for 2026, with a kinara, the seven candles, the unity cup and families celebrating, made for holiday cards, classroom displays and family keepsakes ahead of ...",
+   "source": "MSN",
+   "text": "Holiday shopping is only half the battle. If you're mailing Christmas, Hanukkah or Kwanzaa gifts this year, you'll need to get them shipped on time. The U.S. Postal Service, UPS and FedEx have already ...",
    "thumb": "",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
-   "title": "Kwanzaa Clipart 2026 Watercolor Kinara PNG Set Released For Cards & Classrooms",
-   "ts": "2026-11-24T13:00:00+00:00",
-   "url": "https://news.marketersmedia.com/kwanzaa-clipart-2026-watercolor-kinara-png-set-released-for-cards-andamp-classrooms/89210802"
+   "thumb_tried": "2026-11-29T02:07:50.335190+00:00",
+   "title": "Holiday shipping deadlines 2026: USPS, UPS and FedEx dates",
+   "ts": "2026-11-11T04:00:00+00:00",
+   "url": "https://www.msn.com/en-us/money/general/holiday-shipping-deadlines-2026-usps-ups-and-fedex-dates/ar-AA2hdv8Q"
   },
-  "oc-0ca900ea": {
-   "age_h": 9.8,
+  "oc-8df93cf2": {
+   "age_h": 31.9,
    "author": "",
-   "id": "oc-0ca900ea",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
-   },
-   "platform": "News",
-   "source": "ZDNET",
-   "text": "Black Friday is here, but Walmart kicked off its sales weeks ago. Its second round of Black Friday deals went live on Nov. 23. Right now, you’ll find major discounts on hot items, like the Beats Solo ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.Y1QTWI7X5iZLtcrJ01s-Eg&pid=News",
-   "title": "Black Friday 2026 at Walmart is still live: See the ad and save up to 66% on Apple, Nintendo, and more",
-   "ts": "2026-11-27T18:06:00+00:00",
-   "url": "https://www.zdnet.com/tech/best-walmart-black-friday-deals-2026-nov-27/"
-  },
-  "oc-10fc8b98": {
-   "age_h": 19.6,
-   "author": "",
-   "id": "oc-10fc8b98",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-25",
-    "occasion": "Christmas Day"
-   },
-   "platform": "News",
-   "source": "Tyla",
-   "text": "The chocolate calendars are more of a pre-Christmas gift to get you in the festive mood, but they also have a selection of teddy bears, which are like the infamous Easter gold bunnies! They are a ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.YMg3Utzfyh44GfLhsviYkg&pid=News",
-   "title": "Christmas gifts under £25 that are so good you’ll be tempted to keep for yourself",
-   "ts": "2026-11-27T08:19:00+00:00",
-   "url": "https://www.tyla.com/life/christmas-gift-guide-under-25-pounds-365466-20261125"
-  },
-  "oc-15e69052": {
-   "age_h": 16.3,
-   "author": "",
-   "id": "oc-15e69052",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
-   },
-   "platform": "News",
-   "source": "Forbes",
-   "text": "The Ordinary, REI, Asket and more businesses of all sizes are closing on Black Friday instead of discounting. And it's not hurting their sales, they argue.",
-   "thumb": "http://www.bing.com/th?id=ONUT.vBFilsiVHt4aDQsMye4gRw&pid=News",
-   "title": "Why Some Businesses Are Saying No To Black Friday. And It’s Working.",
-   "ts": "2026-11-27T11:40:00+00:00",
-   "url": "https://www.forbes.com/sites/eshachhabra/2026/11/27/why-some-businesses-are-saying-no-to-black-friday-and-its-working/"
-  },
-  "oc-18e17044": {
-   "age_h": 20.0,
-   "author": "",
-   "id": "oc-18e17044",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-25",
-    "occasion": "Christmas Day"
-   },
-   "platform": "News",
-   "source": "BBC",
-   "text": "You might use your phone to take pictures of your new gifts or say 'Merry Christmas' to family and friends - but what if you weren't able to your phone at all during Christmas Day? Let us know if ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.Cn3_t2zV9aGTiD1_hZbhxA&pid=News",
-   "title": "Is a Christmas Day family smartphone ban a good idea?",
-   "ts": "2026-11-27T07:55:00+00:00",
-   "url": "https://www.bbc.co.uk/newsround/articles/cwj3klp2pz0do"
-  },
-  "oc-3e73b92d": {
-   "age_h": 90.9,
-   "author": "",
-   "id": "oc-3e73b92d",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-25",
-    "occasion": "Christmas Day"
-   },
-   "platform": "News",
-   "source": "Her Campus",
-   "text": "Struggling to find Christmas gifts for someone who already has everything? From personalized glassware to thrifted picture frames and homemade wax melts, these easy DIY Christmas gift ideas are ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.OCCEr7X1KDFX3_dUaWPwPQ&pid=News",
-   "title": "HOMEMADE CHRISTMAS GIFT IDEAS",
-   "ts": "2026-11-24T09:00:00+00:00",
-   "url": "https://www.hercampus.com/school/wvu/homemade-christmas-gift-ideas/"
-  },
-  "oc-417ac6d6": {
-   "age_h": 9.4,
-   "author": "",
-   "id": "oc-417ac6d6",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
-   },
-   "platform": "News",
-   "source": "Mashable",
-   "text": "The HBO Max Black Friday deal is top dog once again in the streaming world. This year, you can secure an entire year of streaming for half the usual cost. That drops it to just $5.49 per month, or $65 ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.ZBlOXTCueI6oheN3PzCdYQ&pid=News",
-   "title": "Black Friday streaming deals 2026: The best deals live now and what's still to come",
-   "ts": "2026-11-27T18:30:00+00:00",
-   "url": "https://mashable.com/entertainment/black-friday-best-streaming-deals-2026"
-  },
-  "oc-41a6a9ce": {
-   "age_h": 9.5,
-   "author": "",
-   "id": "oc-41a6a9ce",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
-   },
-   "platform": "News",
-   "source": "ABC7 Chicago on MSN",
-   "text": "It's Black Friday, and crowds are expected at shopping centers.",
-   "thumb": "http://www.bing.com/th?id=ONUT.8EVkKcRKpS3uWcs53crCTw&pid=News",
-   "title": "Black Friday deals expected to lure more shoppers to stores than in past several years: survey",
-   "ts": "2026-11-27T18:26:55+00:00",
-   "url": "https://www.msn.com/en-us/news/other/black-friday-deals-expected-to-lure-more-shoppers-to-stores-than-in-past-several-years-survey/ar-AA2imqNP"
-  },
-  "oc-66107e8b": {
-   "age_h": 9.4,
-   "author": "",
-   "id": "oc-66107e8b",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
-   },
-   "platform": "News",
-   "source": "Rockford WIFR-LD on MSN",
-   "text": "Local Rockford businesses spoke on how it could impact their holiday sales.",
-   "thumb": "http://www.bing.com/th?id=ONUT.FlaqRvNbmeWjD7_IeMZk-Q&pid=News",
-   "title": "New survey says holiday shoppers are shifting away from Black Friday",
-   "ts": "2026-11-27T18:29:47+00:00",
-   "url": "https://www.msn.com/en-us/news/other/new-survey-says-holiday-shoppers-are-shifting-away-from-black-friday/ar-AA2iozKj"
-  },
-  "oc-78c7db6f": {
-   "age_h": 40.9,
-   "author": "",
-   "id": "oc-78c7db6f",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-25",
-    "occasion": "Christmas Day"
-   },
-   "platform": "News",
-   "source": "Her Campus",
-   "text": "When I was younger, I loved waking up on Christmas morning and racing my sister to open gifts and empty our stockings. Some of our favorite holiday memories, however, weren’t made sitting crisscross ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.IiPvkW5-EdMPSk-GN5EBNA&pid=News",
-   "title": "All I Want for Christmas Is Time With You: 5 Experience-Based Gift Ideas",
-   "ts": "2026-11-26T11:01:00+00:00",
-   "url": "https://www.hercampus.com/school/fsu/lifestyle-all-i-want-for-christmas-is-time-with-you-5-experience-based-gift-ideas/"
-  },
-  "oc-7a7ea649": {
-   "age_h": 9.7,
-   "author": "",
-   "id": "oc-7a7ea649",
+   "id": "oc-8df93cf2",
    "kind": "occasion news",
    "metrics": {
     "date": "2026-12-04",
@@ -1910,31 +1889,65 @@
    "platform": "News",
    "source": "Parade on MSN",
    "text": "Here’s when to light the first candle—and the fascinating reason it’s so early.",
-   "thumb": "http://www.bing.com/th?id=ONUT.V1s8BGSJoyPzWqsTpIDoXQ&pid=News",
-   "title": "Hanukkah 2026 starts early: Key dates and what it means for your celebration",
+   "thumb": "http://www.bing.com/th?id=ONUT.ajPqma3IP-PRTkhFIokgGA&pid=News",
+   "title": "Hanukkah 2026 Starts Early: Key Dates and What It Means for Your Celebration",
    "ts": "2026-11-27T18:11:00+00:00",
-   "url": "https://www.msn.com/en-us/lifestyle/other/hanukkah-2026-starts-early-key-dates-and-what-it-means-for-your-celebration/ar-AA2ioQIY"
+   "url": "https://www.msn.com/en-us/news/other/hanukkah-2026-starts-early-key-dates-and-what-it-means-for-your-celebration/ar-AA2ioQIY"
   },
-  "oc-9a6daa4f": {
-   "age_h": 114.9,
+  "oc-8e1a3195": {
+   "age_h": 23.9,
    "author": "",
-   "id": "oc-9a6daa4f",
+   "id": "oc-8e1a3195",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
+   },
+   "platform": "News",
+   "source": "USA TODAY on MSN",
+   "text": "Looking for Small Business Saturday deals? Discover eight independent brands offering thoughtful gifts, bestselling products and holiday savings.",
+   "thumb": "http://www.bing.com/th?id=ONUT.EEDvv1UXJaEXkJzVxv8baA&pid=News",
+   "title": "Small Business Saturday 2026—8 brands with gifts you'll want to give",
+   "ts": "2026-11-28T02:16:12+00:00",
+   "url": "https://www.msn.com/en-us/news/other/small-business-saturday-2026-8-brands-with-gifts-youll-want-to-give/ar-AA2ipsiH"
+  },
+  "oc-9d2798ce": {
+   "age_h": 11.8,
+   "author": "",
+   "id": "oc-9d2798ce",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
+   },
+   "platform": "News",
+   "source": "Pittsburgh Post-Gazette",
+   "text": "Sandwiched between Black Friday doorbusters and Cyber Monday deals, Small Business Saturday has continued to give small shops and local artisans a spot to shine — even as the sprawling online ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.RbkjebTUnXGdSZQOHU1nmQ&pid=News",
+   "title": "On Small Business Saturday, shoppers in Millvale eye quality over quantity",
+   "ts": "2026-11-28T14:22:00+00:00",
+   "url": "https://www.post-gazette.com/business/pittsburgh-business/small-business-saturday-millvale-UXXTMIPTY5GT5MHNPSSSTIO6JY/"
+  },
+  "oc-a448ed09": {
+   "age_h": 8159.1,
+   "author": "",
+   "id": "oc-a448ed09",
    "kind": "occasion news",
    "metrics": {
     "date": "2026-12-25",
     "occasion": "Christmas Day"
    },
    "platform": "News",
-   "source": "Moneywise on MSN",
-   "text": "JustFly data finds Dec. 18 flights cost 27% more than Christmas Eve or Christmas Day for the same international route.",
+   "source": "MSN",
+   "text": "Americans who celebrate Christmas are decorating earlier, staying home more, and embracing re-gifting, according to a new survey. BetMGM Casino released its findings to try and settle \"The Great ...",
    "thumb": "",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
-   "title": "Heading overseas for the holidays? Flying on Christmas Eve or Christmas Day will cost you a fraction of the flights leading up, new research says",
-   "ts": "2026-11-23T09:00:00+00:00",
-   "url": "https://www.msn.com/en-us/news/other/heading-overseas-for-the-holidays-flying-on-christmas-eve-or-christmas-day-will-cost-you-a-fraction-of-the-flights-leading-up-new-research-says/ar-AA2i3yq9"
+   "thumb_tried": "2026-11-29T02:07:50.335190+00:00",
+   "title": "Americans to celebrate Christmas differently in 2025, survey finds: What's changing",
+   "ts": "2025-12-24T03:00:00+00:00",
+   "url": "https://www.msn.com/en-us/lifestyle/relationships/americans-to-celebrate-christmas-differently-in-2025-survey-finds-whats-changing/ar-AA1RnFlP"
   },
   "oc-aa3f60c8": {
-   "age_h": 69.1,
+   "age_h": 91.3,
    "author": "",
    "id": "oc-aa3f60c8",
    "kind": "occasion news",
@@ -1951,7 +1964,7 @@
    "url": "https://www.mirror.co.uk/features/topic-desking/lifestyle/christmas-preparation-shopping-cooking-festive-37914820"
   },
   "oc-b439924c": {
-   "age_h": 17.0,
+   "age_h": 37.8,
    "author": "",
    "id": "oc-b439924c",
    "kind": "occasion news",
@@ -1964,11 +1977,11 @@
    "text": "Hanukkah begins Friday, Dec. 4, 2026. Learn when it ends, why it lasts eight days and how the Jewish holiday is celebrated.",
    "thumb": "http://www.bing.com/th?id=ONUT.v8ulKmZtGSkuwBEKmRwWMA&pid=News",
    "title": "When is the first night of Hanukkah? See 2026 dates of observance",
-   "ts": "2026-11-27T10:56:00+00:00",
+   "ts": "2026-11-27T12:19:00+00:00",
    "url": "https://www.palmbeachpost.com/story/news/2026/11/27/when-hanukkah-dates-meaning-traditions/92977283007/"
   },
   "oc-bfcabe65": {
-   "age_h": 188.4,
+   "age_h": 210.6,
    "author": "",
    "id": "oc-bfcabe65",
    "kind": "occasion news",
@@ -1984,8 +1997,42 @@
    "ts": "2026-11-20T07:35:00+00:00",
    "url": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong"
   },
+  "oc-c4697a19": {
+   "age_h": 46.1,
+   "author": "",
+   "id": "oc-c4697a19",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
+   },
+   "platform": "News",
+   "source": "Retail TouchPoints",
+   "text": "Holiday shoppers plan to spend carefully on Small Business Saturday 2026, favoring value, convenience, fast service and AI-assisted research.",
+   "thumb": "http://www.bing.com/th?id=ONUT.lHV9qGAUbeDudvagukZdzA&pid=News",
+   "title": "For Small Business Saturday, 2026 Holiday Shoppers Plan to Spend Where the Value Is Clear",
+   "ts": "2026-11-27T04:01:00+00:00",
+   "url": "https://www.retailtouchpoints.com/news/for-small-business-saturday-2026-holiday-shoppers-plan-to-spend-where-the-value-is-clear/622228/"
+  },
+  "oc-cdb22327": {
+   "age_h": 90.9,
+   "author": "",
+   "id": "oc-cdb22327",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
+   },
+   "platform": "News",
+   "source": "Cooking Chew on MSN",
+   "text": "Skipping the big-box crowds this holiday season? Small Business Saturday kicks off a sweet season of shopping local. Here are cheerful gift ideas from neighborhood bakeries, farm stands and food ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.034r824l0vrI0_ZJcWLCkg&pid=News",
+   "title": "Shop small for the food lovers on your list: sweet gift ideas from local bakeries, farms and makers",
+   "ts": "2026-11-25T07:13:04+00:00",
+   "url": "https://www.msn.com/en-us/lifestyle/other/shop-small-for-the-food-lovers-on-your-list-sweet-gift-ideas-from-local-bakeries-farms-and-makers/ar-AA2idoQC"
+  },
   "oc-d48dd829": {
-   "age_h": 376.8,
+   "age_h": 399.0,
    "author": "",
    "id": "oc-d48dd829",
    "kind": "occasion news",
@@ -1997,13 +2044,13 @@
    "source": "NBC News on MSN",
    "text": "Hanukkah 2026 is from December 4 to 12. We found the best traditional and unique gifts for everyone on your list, as well as Judaica and hosting essentials.",
    "thumb": "",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
+   "thumb_tried": "2026-11-29T02:07:50.335190+00:00",
    "title": "The 23+ best Hanukkah gifts for kids and adults — plus, everything else you need for a celebration",
    "ts": "2026-11-12T11:05:40+00:00",
    "url": "https://www.msn.com/en-us/food-and-drink/general/the-23-best-hanukkah-gifts-for-kids-and-adults-plus-everything-else-you-need-for-a-celebration/ar-AA2hjgOV"
   },
   "oc-ddcc9d5b": {
-   "age_h": 230.2,
+   "age_h": 252.4,
    "author": "",
    "id": "oc-ddcc9d5b",
    "kind": "occasion news",
@@ -2019,25 +2066,42 @@
    "ts": "2026-11-18T13:43:00+00:00",
    "url": "https://abc7chicago.com/post/best-hanukkah-gifts-2026-ideas-both-family-friends/20051291/"
   },
-  "oc-e325f6cc": {
-   "age_h": 20.8,
+  "oc-f0bad667": {
+   "age_h": 87.6,
    "author": "",
-   "id": "oc-e325f6cc",
+   "id": "oc-f0bad667",
    "kind": "occasion news",
    "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
+    "date": "2026-11-28",
+    "occasion": "Small Business Saturday"
    },
    "platform": "News",
-   "source": "IGN",
-   "text": "Disney+ has officially revealed its Black Friday deal for 2026, and of course the streaming service is bringing Hulu along for the ride. From now until November 30, both new and eligible returning ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.W61ZU2Mz2cXoMv6sSoSs1Q&pid=News",
-   "title": "Disney+ and Hulu Bundle Drops to $4.99/Month for Black Friday 2026",
-   "ts": "2026-11-27T07:09:00+00:00",
-   "url": "https://www.ign.com/articles/disney-hulu-black-friday-streaming-deal-2026"
+   "source": "Inc.com",
+   "text": "With Small Business Saturday coming up, consumer appetite to support independent operations has rarely looked stronger. According to an American Express survey, 88% of U.S. consumers plan to “shop ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.-oyb0OOneUlBwoTBcMQh3Q&pid=News",
+   "title": "The Real Small Business Saturday Payoff Isn’t the First Sale—It’s the Second. Here’s How to Earn It",
+   "ts": "2026-11-25T10:30:00+00:00",
+   "url": "https://www.inc.com/tomas-gorny/the-real-small-business-saturday-payoff-isnt-the-first-sale-its-the-second-heres-how-to-earn-it/91442828"
+  },
+  "oc-f3b11e06": {
+   "age_h": 19.1,
+   "author": "",
+   "id": "oc-f3b11e06",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-25",
+    "occasion": "Christmas Day"
+   },
+   "platform": "News",
+   "source": "Hollywood Life on MSN",
+   "text": "Freeform is bringing back 'Home Alone,' 'The Santa Clause' and more for its annual holiday marathon! Get the full 2026 schedule here.",
+   "thumb": "http://www.bing.com/th?id=ONUT.fzpdoCaAhwRiglFagHFDqg&pid=News",
+   "title": "Freeform’s 25 days of Christmas 2026 schedule: See the lineup",
+   "ts": "2026-11-28T07:02:26+00:00",
+   "url": "https://www.msn.com/en-us/news/other/freeform-s-25-days-of-christmas-2026-schedule-see-the-lineup/ar-AA2iqoe7"
   },
   "oc-f3ea2939": {
-   "age_h": 15.4,
+   "age_h": 37.6,
    "author": "",
    "id": "oc-f3ea2939",
    "kind": "occasion news",
@@ -2049,98 +2113,102 @@
    "source": "Rutherford Source",
    "text": "Join the Kwanzaa Family Night at Bradley Academy Museum. Celebrate heritage with activities, crafts, and free refreshments.",
    "thumb": "https://rutherfordsource.com/wp-content/uploads/2026/11/Kwanzaa-Family-Night.jpg",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
+   "thumb_tried": "2026-11-29T02:07:50.335190+00:00",
    "title": "Bradley Academy Museum to Host Free Kwanzaa Family Night",
    "ts": "2026-11-27T12:30:00+00:00",
    "url": "https://rutherfordsource.com/bradley-academy-museum-to-host-free-kwanzaa-family-night/"
-  },
-  "oc-ffc7af8c": {
-   "age_h": 24.9,
-   "author": "",
-   "id": "oc-ffc7af8c",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-11-27",
-    "occasion": "Black Friday"
-   },
-   "platform": "News",
-   "source": "CNBC",
-   "text": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond. Participation in Black Friday sales this year is expected to reach a 10 ...",
-   "thumb": "https://image.cnbcfm.com/api/v1/image/108560334-1795816810559-gettyimages-2248285067-emaz-1_em27443.jpeg?v=1795816828&w=1920&h=1080",
-   "thumb_tried": "2026-11-28T03:55:54.124494+00:00",
-   "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-   "ts": "2026-11-27T03:00:00+00:00",
-   "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html"
   }
  },
  "locked_plays": [
   {
-   "angle": "The $34 luxury gift box edit",
-   "format": "pr_pitch",
+   "angle": "Homepage counter-programming banner highlighting handmade craft over Cyber Monday discounts",
+   "format": "static",
    "lane": "Website & Amazon",
    "pic": "Mai",
-   "trend": "Food Gift Roundups Favour Sets Under $40"
+   "trend": "Shoppers Reject Mass Holiday Discounts"
+  },
+  {
+   "angle": "Briefing Brooklyn food creators to preview our free cookie National Cookie Day counter offer",
+   "format": "creator_brief",
+   "lane": "Creators",
+   "pic": "Sam",
+   "trend": "National Cookie Day Campaign Prep"
+  },
+  {
+   "angle": "Pitching local lifestyle editors on the 12-cookie box for eight nights of Hanukkah hosting",
+   "format": "pr_pitch",
+   "lane": "Gifting",
+   "pic": "Mai",
+   "trend": "Early Hanukkah Triggers Host Gifting"
   }
  ],
  "memo": {
   "bullets": [
-   "Shoppers push back against discount chaos → independent brands thrive without sales → celebrate Small Business Saturday with counter service.",
-   "The Kitchn tested 10 boxed food gifts → a $34 set beat luxury brands charging double → position our Holiday Box of 12 as luxury taste.",
-   "Hanukkah begins Friday Dec 4 → early calendar start catches party hosts off guard → promote 12-boxes for family hosting before shipping cutoff."
+   "Small Business Saturday proved buyers choose craft over discounts; we counter Cyber Monday with small-batch stories.",
+   "The Kitchn crowned a $34 dessert box; our $34 holiday box fits budget gifting without discounts.",
+   "Hanukkah begins Friday December 4; host gift demand surges, so we push 12-boxes before express cutoffs."
   ],
-  "headline": "Gift round-ups favour sets under $40 as brands skip Black Friday markdowns",
-  "priority_echo": "Win holiday gifting with boxes, not with discounts.",
-  "since_last_sweep": "Scanned 124 signals across news, rivals and calendar. Anti-discount stances and early Hanukkah dominate food gifting.",
+  "headline": "Shoppers reject discount chaos for authentic craft and sub-$40 gift boxes.",
+  "priority_echo": "Protect premium margins by celebrating transparent small-batch quality instead of joining doorbuster discount races.",
+  "since_last_sweep": "Small Business Saturday traffic surged while national media praised $34 food gift boxes over corporate tiers.",
   "top_actions": [
-   "Sam: Film kitchen team slicing chilled cookie rolls by Monday",
-   "Mai: Position Holiday Box of 12 for early Hanukkah hosting today",
-   "Méline: Approve free shipping threshold for holiday boxes next week"
+   "Mai: Put Cyber Monday craft banner live on site and Amazon by Sunday.",
+   "Sam: Film $34 Holiday Box unboxing for TikTok and Instagram by Monday.",
+   "Méline: Approve express delivery cutoff banners for Hanukkah boxes by Tuesday."
   ]
  },
  "occasions": {
-  "generated_at": "2026-11-28T03:55:54.124494+00:00",
-  "headline": "Early Hanukkah and conscious holiday spending push demand toward thoughtful food gifts and authentic gatherings.",
+  "generated_at": "2026-11-29T02:07:50.335190+00:00",
+  "headline": "Shoppers seek clear local value and plan early to dodge mid-December holiday gifting stress.",
   "occasions": [
    {
     "colors": [
-     "#241E2A",
-     "#F2B530"
+     "#2F5BD6",
+     "#FFFFFF"
     ],
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "evidence": [
-     "oc-15e69052",
-     "oc-41a6a9ce"
+     "oc-9d2798ce",
+     "oc-c4697a19",
+     "oc-8e1a3195"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-15e69052"
+       "oc-c4697a19"
       ],
-      "fact": "Forbes reports brands like REI and The Ordinary skip Black Friday discounting without hurting sales.",
+      "fact": "Retail TouchPoints reports 2026 holiday shoppers favor clear value, convenience, and fast service over crowded discount sales.",
       "kind": "Think"
      },
      {
       "evidence": [
-       "oc-ffc7af8c"
+       "oc-553d8c58"
       ],
-      "fact": "CNBC reports inflation drives shoppers to hunt value, keeping Black Friday retail participation robust.",
-      "kind": "Buy"
+      "fact": "Forbes reports 2026 consumer intent to back independent shops reached its strongest mark since 2012.",
+      "kind": "Feel"
      },
      {
       "evidence": [
-       "oc-41a6a9ce"
+       "oc-9d2798ce"
       ],
-      "fact": "ABC7 Chicago reports holiday surveys showed shoppers heading to physical stores in larger crowds.",
+      "fact": "Shoppers in Millvale chose curated quality over mass volume according to the Pittsburgh Post-Gazette.",
       "kind": "Do"
+     },
+     {
+      "evidence": [
+       "oc-f0bad667"
+      ],
+      "fact": "Inc.com notes consumer appetite to support independent operations has rarely looked stronger this shopping cycle.",
+      "kind": "Buy"
      }
     ],
     "key": "shopping",
-    "mood": "Shoppers balance inflation value hunting with rising fatigue over relentless store discounting.",
-    "name": "Black Friday · 2026-11-27 (-1 days)",
+    "mood": "Shoppers want intentional, high-quality local goods while keeping spend focused on clear value.",
+    "name": "Small Business Saturday",
     "note": "",
-    "our_move": "Skip discounting entirely; message that fresh-baked cookies beat doorbuster stress any weekend.",
-    "owner": "Sam",
-    "theme": "Anti-discount fatigue meets intentional value hunting."
+    "our_move": "Pitch our 6 and 12-cookie gift boxes to Saturday shop visitors as easy corporate and client mailers.",
+    "owner": "Mai",
+    "theme": "Quality and value over big-box noise"
    },
    {
     "colors": [
@@ -2149,39 +2217,47 @@
     ],
     "date": "2026-12-04",
     "evidence": [
-     "oc-7a7ea649",
+     "oc-8df93cf2",
+     "oc-080e3f5a",
      "oc-ddcc9d5b"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-7a7ea649"
+       "oc-8df93cf2"
       ],
-      "fact": "Parade reports Hanukkah begins unusually early on Dec. 4, surprising many holiday planners.",
+      "fact": "Parade reports Hanukkah starts early on December 4, compressing holiday prep right after Thanksgiving.",
       "kind": "Think"
      },
      {
       "evidence": [
-       "oc-b439924c"
+       "oc-080e3f5a"
       ],
-      "fact": "The Palm Beach Post confirms the eight-day observance runs from Friday, Dec. 4 onward.",
+      "fact": "NJ.com reports over 50 public menorah lightings across New Jersey featuring gelt drops and ice menorahs.",
       "kind": "Do"
+     },
+     {
+      "evidence": [
+       "oc-ddcc9d5b"
+      ],
+      "fact": "ABC7 Chicago highlights kosher gift trays and shareable food baskets for family celebrations.",
+      "kind": "Buy"
      },
      {
       "evidence": [
        "oc-d48dd829"
       ],
-      "fact": "NBC News curates 23+ gift ideas focused on hosting essentials and multi-night celebrations.",
-      "kind": "Buy"
+      "fact": "NBC News curated 23 holiday gift recommendations spanning hosting essentials and eight nights of family gifts.",
+      "kind": "Post"
      }
     ],
     "key": "hanukkah",
-    "mood": "Shoppers face an early Dec. 4 start, hunting thoughtful multi-night gifts and hosting treats.",
-    "name": "Hanukkah · 2026-12-04 (6 days)",
+    "mood": "Families feel rushed by the early December 4 date and prioritize swift, dependable celebration plans.",
+    "name": "Hanukkah",
     "note": "",
-    "our_move": "Promote 6- and 12-cookie gift boxes for eight nights of hosting before Dec. 4.",
-    "owner": "Mai",
-    "theme": "Early December start triggers rapid gifting."
+    "our_move": "Film eight nights of cookie pairing ideas and push local Manhattan and Brooklyn courier delivery.",
+    "owner": "Sam",
+    "theme": "Early start prompts speedy holiday prep"
    },
    {
     "colors": [
@@ -2191,39 +2267,47 @@
     ],
     "date": "2026-12-25",
     "evidence": [
-     "oc-aa3f60c8",
-     "oc-18e17044"
+     "oc-19e72734",
+     "nw-8b4cde3f",
+     "oc-aa3f60c8"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-aa3f60c8"
+       "oc-a448ed09"
       ],
-      "fact": "The Mirror reports Nov. 25 is when most people officially start feeling festive.",
-      "kind": "Feel"
-     },
-     {
-      "evidence": [
-       "oc-18e17044"
-      ],
-      "fact": "BBC highlights families debating Christmas Day smartphone bans to encourage presence.",
+      "fact": "In a 2025 BetMGM survey, Americans reported decorating earlier, staying home more, and simplifying gifts.",
       "kind": "Think"
      },
      {
       "evidence": [
-       "oc-9a6daa4f"
+       "oc-aa3f60c8"
       ],
-      "fact": "Moneywise reports Dec. 18 flights cost 27% more than flying on Christmas Day.",
+      "fact": "The Mirror reports that festive sentiment officially begins for most people on November 25.",
+      "kind": "Feel"
+     },
+     {
+      "evidence": [
+       "nw-8b4cde3f"
+      ],
+      "fact": "Yahoo recommends preparing cookies in late November to stay ahead of the December calendar rush.",
+      "kind": "Do"
+     },
+     {
+      "evidence": [
+       "oc-19e72734"
+      ],
+      "fact": "Mashable published 101 top holiday gift picks, noting half launched early sales during Cyber Week.",
       "kind": "Buy"
      }
     ],
     "key": "christmas",
-    "mood": "Festive anticipation peaks early as families focus on physical presence and travel planning.",
-    "name": "Christmas Day · 2026-12-25 (27 days)",
+    "mood": "Shoppers eagerly set up traditions early to dodge mid-December chaos and shipping cutoff stress.",
+    "name": "Christmas Day",
     "note": "",
-    "our_move": "Launch December free shipping on $40+ boxes and prep shop for counter pick-ups.",
+    "our_move": "Open December pre-orders for holiday cookie boxes highlighting free shipping on orders over $40.",
     "owner": "Mai",
-    "theme": "Early holiday spirit and screen-free traditions."
+    "theme": "Early planning and cozy home traditions"
    },
    {
     "colors": [
@@ -2233,99 +2317,42 @@
     ],
     "date": "2026-12-26",
     "evidence": [
-     "oc-bfcabe65",
-     "oc-f3ea2939"
+     "oc-bfcabe65"
     ],
     "insights": [
      {
       "evidence": [
        "oc-bfcabe65"
       ],
-      "fact": "Smithsonian Anacostia Museum marks nearly 50 years of Kwanzaa with weeklong December programs.",
-      "kind": "Do"
+      "fact": "Smithsonian's Anacostia Museum marks nearly 50 years of Kwanzaa traditions celebrating storytelling and community.",
+      "kind": "Think"
      },
      {
       "evidence": [
        "oc-f3ea2939"
       ],
-      "fact": "Rutherford Source reports museum family nights highlight heritage through storytelling, crafts, and refreshments.",
-      "kind": "Think"
+      "fact": "Rutherford Source reports Bradley Academy Museum is hosting free family nights with heritage crafts and refreshments.",
+      "kind": "Do"
      },
      {
       "evidence": [
-       "oc-081001ce"
+       "oc-7964fa72"
       ],
-      "fact": "MarketersMEDIA notes release of a 32-image watercolor kinara set for holiday greeting cards.",
-      "kind": "Post"
+      "fact": "MSN notes carrier shipping deadlines require early dispatch for gifts arriving in time for Kwanzaa.",
+      "kind": "Buy"
      }
     ],
     "key": "kwanzaa",
-    "mood": "Communities prepare to honor heritage and principles through weeklong cultural programming and shared food.",
-    "name": "Kwanzaa · 2026-12-26 (28 days)",
+    "mood": "Celebrants focus on grounding cultural fellowship, family storytelling, and meaningful local gatherings over commercial pressure.",
+    "name": "Kwanzaa",
     "note": "",
-    "our_move": "Spotlight communal 12-cookie boxes for Brooklyn gatherings and post-Christmas neighborhood celebrations.",
-    "owner": "Sam",
-    "theme": "Heritage, community storytelling, and cultural unity."
+    "our_move": "Offer family cookie boxes for local shop pickup ahead of weeklong community celebrations.",
+    "owner": "Mai",
+    "theme": "Heritage, community unity, and local gathering"
    }
   ]
  },
  "plays": [
-  {
-   "approach": [
-    "Introduce Sunday Cookie Co. Holiday Box of 12 as a countdown.",
-    "Highlight real brown butter batches over mass-produced shelf-stable advent calendars.",
-    "Outline simple pricing at $34 and December shipping deadlines.",
-    "Offer fresh tasting samples to food desks this week."
-   ],
-   "brand_relevance": "Positions Holiday Box of 12 for The Gifter persona without gimmicks, highlighting our real Brooklyn bakery craft.",
-   "caption": "",
-   "created_at": "2026-11-08T00:41:14.988798+00:00",
-   "cta": "Request a tasting box for your gift guide",
-   "doc": {
-    "body": "Hi there,\n\nWith food advent calendars selling out before Thanksgiving, shoppers want thoughtful countdowns without stale cardboard packaging. \n\nSunday Cookie Co. in Brooklyn is launching our Holiday Box of 12 ($34) as a real-butter 12-day holiday countdown. Packed with fresh favorites like Brown Butter Chocolate Chip and Pumpkin Spice Snickerdoodle, it offers a bakery-fresh alternative to mass-market advent boxes.\n\nWe would love to send a sample box to your desk this week for holiday gift guide consideration. Let us know where to ship your fresh batch.\n\nWarmly,\nMai\nSunday Cookie Co.",
-    "title": "Pitch: Sunday Cookie Co. 12-Day Holiday Countdown Box",
-    "to": "Holiday Gift Guide Editors & Food Writers"
-   },
-   "due": "2026-11-10",
-   "format": "pr_pitch",
-   "funnel": "Conversion",
-   "hashtags": [],
-   "hooks": [
-    "Skip the cardboard doors: Brooklyn's 12-day fresh butter cookie countdown.",
-    "Bon Appétit called early advent sellouts; here is a bakery alternative.",
-    "A fresh 12-day countdown box for food editors tired of gimmicks."
-   ],
-   "id": "1108-m-holiday-box-12-day-countdown",
-   "kpi": "Secure 3 gift guide inclusions in food media.",
-   "lane": "Gifting",
-   "message": "Hey Mai, food editors are publishing early countdown round-ups as advent calendars sell out. Pitch our Holiday Box of 12 as an artisanal 12-day countdown to gift editors by Tuesday.",
-   "pic": "Mai",
-   "references": [
-    {
-     "borrow": "Angle of beating early holiday countdown sellouts with premium food gifts.",
-     "id": "nw-aac235a7"
-    },
-    {
-     "borrow": "Framing 12 days of treats as an accessible holiday countdown format.",
-     "id": "nw-3edf4404"
-    }
-   ],
-   "retired_at": "2026-11-12T11:19:51.953619+00:00",
-   "retired_reason": "Refreshed and re-commissioned for the new editor outreach window.",
-   "size": "M",
-   "slot": "morning",
-   "slug": "holiday-box-12-day-countdown-pitch",
-   "status": "retired",
-   "tactics": [
-    "Email food and lifestyle editors covering Bon Appétit and Delish gift guides.",
-    "Send warm sample boxes to New York editorial desks by Tuesday morning.",
-    "Include high-resolution box imagery and cut-cookie cross-section photography.",
-    "Follow up within 48 hours before holiday gift guides close."
-   ],
-   "title": "Pitch 12-Day Countdown Holiday Box to Food Editors",
-   "trend_id": "advent-countdown-boxes",
-   "why_now": "Bon Appétit tracked 20 food advent calendars warning of early sellouts today."
-  },
   {
    "approach": [
     "Hold up a squished store pie, then our neat Box of 6.",
@@ -3411,251 +3438,314 @@
    "title": "Hanukkah hosting box prep",
    "trend_id": "early-hanukkah-hosting",
    "why_now": "Hanukkah starts next Friday December 4."
+  },
+  {
+   "approach": [
+    "Hold up a generic seventy-dollar holiday gift tin beside our box.",
+    "Pop open our thirty-four dollar Holiday Box of 12 on camera.",
+    "Break open a warm Brown Butter Chocolate Chip cookie in close-up.",
+    "Show handwritten Brooklyn gift note tucked under the festive red ribbon."
+   ],
+   "brand_relevance": "Our Holiday Box of 12 delivers freshly baked Brooklyn craft right at the proven thirty-four dollar sweet spot for thoughtful gifters.",
+   "caption": "The Kitchn blind-tested holiday boxes and thirty-four dollars beat the seventy-dollar luxury tins. Our Holiday Box of 12 is baked fresh in Brooklyn, packed with twelve thick cookies, and ready to ship. Keep the dry corporate tins—give real craft this season.",
+   "created_at": "2026-11-29T02:07:50.335190+00:00",
+   "cta": "Order the Holiday Box of 12 online.",
+   "doc": {
+    "body": "",
+    "title": "",
+    "to": ""
+   },
+   "due": "2026-11-30",
+   "format": "tiktok",
+   "funnel": "Conversion",
+   "hashtags": [
+    "#holidaygifting",
+    "#brooklynfood",
+    "#cookietok",
+    "#giftideas",
+    "#freshbaked"
+   ],
+   "hooks": [
+    "Why spend seventy dollars on corporate holiday tins when Brooklyn bakes this?",
+    "The Kitchn found thirty-four dollars wins holiday gifting, so open this box.",
+    "Skip the dry office holiday tin and send fresh Brooklyn cookies instead."
+   ],
+   "id": "1129-s-sub-40-holiday-box-unboxing",
+   "kpi": "Drive 50 orders of Holiday Box of 12 by Cyber Monday midnight.",
+   "lane": "TikTok content",
+   "message": "Hey Sam, food editors found thirty-four dollar gift sets beat overpriced luxury tins in blind tests. Shoot a sixty-second unboxing comparing our thirty-four dollar Holiday Box to corporate tins, due Monday.",
+   "pic": "Sam",
+   "references": [
+    {
+     "borrow": "Borrow the thirty-four dollar price benchmark beating expensive luxury gift competitors.",
+     "id": "nw-0c215e9b"
+    }
+   ],
+   "size": "S",
+   "slot": "morning",
+   "slug": "sub-40-holiday-box-unboxing",
+   "status": "new",
+   "tactics": [
+    "Post Monday morning at 10 AM to catch Cyber Monday office gifters.",
+    "Pin link to the Holiday Box of 12 directly in comments.",
+    "Use warm counter lighting with natural kitchen audio, no background music."
+   ],
+   "title": "The Thirty-Four Dollar Holiday Box Unboxing",
+   "trend_id": "boxed-food-gifts-value",
+   "why_now": "The Kitchn proves thirty-four dollar food gifts win blind holiday taste tests this week."
   }
  ],
  "questions": {
-  "chai": "Chai: Méline, should we explore local Brooklyn brand collabs like Crumbl does nationally?",
-  "coca": "Coca: Méline, should we expand our Holiday Box of 12 production for Hanukkah by December 4?",
-  "espresso": "Espresso: Méline, how should we handle Small Business Saturday without offering discounts?",
-  "latte": "Latte: Méline, how do customers respond to our $34 price point vs luxury competitors?",
-  "matcha": "Matcha: Méline, is the Holiday Box of 12 our primary focus for all December gift guides?",
-  "mocha": "Mocha: Méline, can we test organic creator seeding for the $34 holiday box this week?",
-  "tonic": "Tonic: Méline, what is our absolute deadline for Sam and Mai's holiday content assets?"
+  "chai": "Should we publicly contrast our scratch bakery model against Crumbl's reported franchise resale struggles?",
+  "coca": "Should we prioritize Hanukkah cutoff messaging or National Cookie Day prep for December 4?",
+  "espresso": "Will you approve cold-brew dunking content pairing with the brown butter chocolate chip cookie?",
+  "latte": "Can we collect counter quotes from weekend shoppers celebrating our zero-discount stance?",
+  "matcha": "Should we score the December 15 shipping cutoff as our primary conversion play?",
+  "mocha": "When ad desk reopens, should we target Hanukkah gifters with our $34 box?",
+  "tonic": "Can Mai extend shop pickup hours for National Cookie Day on December 4?"
  },
  "radar": {
   "creator_brief": {
-   "concept": "The $40 Gifting Secret: Small-Batch Beats Luxury Hampers",
-   "creator": "NYC food and lifestyle creator who showcases authentic local finds and thoughtful holiday gifts.",
-   "deliverable": "1x TikTok unboxing our 12-cookie holiday box alongside an overpriced dry gourmet tin.",
-   "hook": "Stop spending eighty dollars on stale holiday gift baskets right now."
+   "concept": "The Anti-Doorbuster Gift: Why I Gift Fresh Brooklyn Cookies Instead of Cheap Plastic",
+   "creator": "NYC food and lifestyle creator known for honest holiday gift guides and local neighborhood finds",
+   "deliverable": "1x 45-second TikTok unboxing our 12-cookie holiday box and showing how to reheat them for friends",
+   "hook": "Stop giving cheap holiday gadgets nobody wants—give these Brooklyn cookies instead."
   },
-  "generated_at": "2026-11-28T03:55:54.124494+00:00",
-  "headline": "Holiday shoppers seek value under $40 while anti-discount brands gain cultural trust on Small Business Saturday.",
+  "generated_at": "2026-11-29T02:07:50.335190+00:00",
+  "headline": "Small business shoppers reject discount mania as an early Hanukkah and gourmet food gifting demand immediate festive boxes.",
   "moves": [
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-15e69052",
-     "oc-66107e8b"
+     "oc-9d2798ce",
+     "oc-c4697a19"
     ],
-    "happened": "Shoppers push back against discount chaos as independent brands like REI and The Ordinary thrive by skipping Black Friday markdowns.",
+    "happened": "Post-Thanksgiving shoppers favored independent makers and authentic quality over doorbuster discount mania across nationwide Small Business Saturday reports.",
     "heat": "now",
-    "owner": "Mai",
-    "proof": "Forbes and local news report anti-discount stances build stronger customer loyalty.",
-    "relevance": 10,
-    "steal": "Celebrate Small Business Saturday with warm counter service instead of price slashes.",
-    "title": "Independent brands gain cultural trust by skipping discounts",
-    "why_us": "Validates our firm rule against discounting cookies while protecting margins."
-   },
-   {
-    "area": "Our category",
-    "evidence": [
-     "nw-0c215e9b",
-     "oc-10fc8b98"
-    ],
-    "happened": "The Kitchn tested 10 boxed food gifts, finding a $34 set outperformed luxury brands charging double.",
-    "heat": "this week",
-    "owner": "Mai",
-    "proof": "$34 box beat competitors priced at $68 and up in taste tests.",
+    "owner": "Sam",
+    "proof": "Retail TouchPoints and local reports confirm buyers prioritized clear craftsmanship over discounts.",
     "relevance": 9,
-    "steal": "Position our Holiday Box of 12 as luxury taste without luxury markup.",
-    "title": "Holiday food gift roundups favor boxes under forty dollars",
-    "why_us": "Our 6 and 12 cookie boxes hit the sweet spot for premium holiday gifting."
+    "steal": "Run Cyber Monday counter-programming celebrating small-batch craft over discount frenzy.",
+    "title": "Small Business Shoppers Reject Discounts In Favor Of Quality",
+    "why_us": "Validates our zero-discount policy while proving customers happily pay full price for real Brooklyn baking."
    },
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-7a7ea649",
-     "oc-b439924c",
-     "cal-edb37291"
+     "oc-8df93cf2",
+     "oc-2e612081"
     ],
-    "happened": "Hanukkah begins next Friday, December 4, colliding directly with National Cookie Day and catching party hosts off guard.",
+    "happened": "Hanukkah begins early on Friday December 4, catching shoppers off guard and triggering urgent demand for celebratory host gifts.",
     "heat": "now",
-    "owner": "Sam",
-    "proof": "Major news outlets highlight unusually early December 4 calendar start date.",
+    "owner": "Mai",
+    "proof": "Outlets like Parade confirm first menorah lighting starts sundown December 4.",
     "relevance": 9,
-    "steal": "Promote 12-boxes for family hosting before holiday shipping cutoff dates.",
-    "title": "Early Hanukkah arrival sparks urgent holiday hosting demand",
-    "why_us": "Gifting boxes and party platters are urgently needed for eight nights of celebrations."
+    "steal": "Push our 12-cookie party boxes for eight nights of treats with express delivery cutoff alerts.",
+    "title": "Hanukkah Arrives Friday Accelerating Immediate Eight-Night Host Gifting",
+    "why_us": "Families and office hosts need crowd-pleasing dessert boxes delivered before sundown Friday."
    },
-   {
-    "area": "Our category",
-    "evidence": [
-     "nw-d3b258e6"
-    ],
-    "happened": "Home bakers and food editors are prioritizing foolproof slice-and-bake techniques to assemble holiday cookie tins without stress.",
-    "heat": "this week",
-    "owner": "Sam",
-    "proof": "Taste of Home test kitchen published 10 viral slice-and-bake tips.",
-    "relevance": 8,
-    "steal": "Sam films our kitchen team slicing chilled cookie rolls for the morning bake.",
-    "title": "Slice-and-bake cookie tutorials dominate holiday baking feeds",
-    "why_us": "Highlights our bakery's small-batch technique and behind-the-counter baking craft."
-   }
-  ],
-  "signals": [
    {
     "area": "Our category",
     "evidence": [
      "nw-0c215e9b"
     ],
+    "happened": "Holiday gift taste tests highlighted that accessible thirty-four dollar sweet boxes beat out gourmet heritage competitors charging double.",
     "heat": "this week",
-    "line": "Taste tests prove $34 gift boxes beat gourmet options double their price.",
-    "name": "Affordable boxed food gifts",
-    "relevance": 9
+    "owner": "Sam",
+    "proof": "The Kitchn blind-tested 10 chocolate and dessert gift boxes this week.",
+    "relevance": 8,
+    "steal": "Film unboxing videos emphasizing fresh weight and craft value over corporate tins.",
+    "title": "Taste Tests Crown Sub-Forty Dollar Gift Boxes Over Luxury Brands",
+    "why_us": "Directly backs our gift box price point against overpriced corporate gift baskets."
    },
+   {
+    "area": "Viral social",
+    "evidence": [
+     "nw-e09ce224"
+    ],
+    "happened": "Food media and social bakers are championing hot chocolate cookies, marshmallow centers, and rich winter beverage pairings.",
+    "heat": "this week",
+    "owner": "Sam",
+    "proof": "The Kitchn highlighted hot chocolate cookies as an essential holiday recipe yesterday.",
+    "relevance": 8,
+    "steal": "Film cozy hot cocoa dunking clips in the shop for cold December mornings.",
+    "title": "Hot Chocolate Cookie Craze Dominates Early December Comfort Feeds",
+    "why_us": "Marshmallow and rich chocolate cookies align directly with our gooey small-batch baking aesthetic."
+   }
+  ],
+  "signals": [
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-15e69052"
+     "oc-55ddc9fc"
     ],
     "heat": "now",
-    "line": "Retailers see customer trust rise by explicitly refusing Black Friday price slashing.",
-    "name": "Anti-discounting business stance",
+    "line": "Shoppers favored independent artisans and local neighborhood retail over big-box chains on Saturday.",
+    "name": "Small business shopping momentum",
     "relevance": 9
-   },
-   {
-    "area": "Cultural events",
-    "evidence": [
-     "oc-7a7ea649"
-    ],
-    "heat": "now",
-    "line": "Eight nights of celebrations kick off December 4, speeding up party planning.",
-    "name": "Early Hanukkah calendar start",
-    "relevance": 8
    },
    {
     "area": "Our category",
+    "evidence": [
+     "bi-6a0db5dc"
+    ],
+    "heat": "watch",
+    "line": "Declining unit sales and franchise listings show fatigue with mass-produced viral dessert chains.",
+    "name": "Crumbl expansion store resales",
+    "relevance": 7
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "bi-25ee908c"
+    ],
+    "heat": "this week",
+    "line": "Milk Bar reissued collectible Snoopy holiday tins packed with four festive cookie flavors.",
+    "name": "Milk Bar Peanuts tin launch",
+    "relevance": 6
+   },
+   {
+    "area": "Viral social",
     "evidence": [
      "nw-d3b258e6"
     ],
     "heat": "this week",
-    "line": "Baking editors focus on neat dough slicing methods for holiday gift tins.",
-    "name": "Slice-and-bake cookie craft",
-    "relevance": 8
-   },
-   {
-    "area": "Our category",
-    "evidence": [
-     "nw-e4711ad2"
-    ],
-    "heat": "this week",
-    "line": "Shortbread and toffee crowd-pleaser bars trend for holiday party dessert sharing.",
-    "name": "Classic toffee bar popularity",
+    "line": "Food creators share practical tricks for sharp, crisp holiday shortbread and slice cookies.",
+    "name": "Slice-and-bake cookie tutorials",
     "relevance": 7
    },
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-66107e8b"
+     "oc-080e3f5a"
     ],
-    "heat": "now",
-    "line": "Shoppers redirect spend from national chains to local neighborhood storefronts.",
-    "name": "Small Business Saturday momentum",
+    "heat": "this week",
+    "line": "Towns across the country announce menorah lightings and chocolate gelt drops starting December 4.",
+    "name": "Early Hanukkah community gatherings",
     "relevance": 8
+   },
+   {
+    "area": "Viral social",
+    "evidence": [
+     "nw-c225509c"
+    ],
+    "heat": "this week",
+    "line": "Marshmallow fluff and peanut butter swirls gain traction as nostalgic holiday comfort treats.",
+    "name": "Fluffernutter cookie mashups",
+    "relevance": 7
    },
    {
     "area": "Pop culture",
     "evidence": [
-     "nw-22d00ce8"
+     "oc-f3b11e06"
     ],
-    "heat": "watch",
-    "line": "Season finale crowns winner Moyin, driving emotional social conversations on baking.",
-    "name": "Great British Baking Show finale",
+    "heat": "this week",
+    "line": "Freeform announced its 25 Days of Christmas schedule, driving cozy living room viewing.",
+    "name": "Holiday broadcast movie marathons",
     "relevance": 6
    },
    {
-    "area": "Cultural events",
+    "area": "Search spikes",
     "evidence": [
-     "oc-78c7db6f"
+     "gt-a32328d1"
     ],
-    "heat": "this week",
-    "line": "Gift guides advocate shared sweet food moments instead of physical clutter.",
-    "name": "Experience-first gifting trend",
-    "relevance": 7
+    "heat": "watch",
+    "line": "Cozy gaming launches for December spike as seasonal stay-at-home routines begin.",
+    "name": "December game pass drops",
+    "relevance": 5
    },
    {
     "area": "Our category",
     "evidence": [
-     "oc-3e73b92d"
+     "bi-0b67298f"
     ],
-    "heat": "this week",
-    "line": "College and lifestyle publications push handmade kitchen gifts over expensive retail.",
-    "name": "Homemade gift inspiration",
-    "relevance": 7
+    "heat": "watch",
+    "line": "Insomnia cookies dropped holiday breakfast cereal mashup cookies for late-night college crowds.",
+    "name": "Insomnia cereal mashup cookies",
+    "relevance": 5
    },
    {
     "area": "Hashtags",
     "evidence": [
-     "cal-135412f5"
+     "oc-cdb22327"
     ],
     "heat": "now",
-    "line": "Use to highlight our Brooklyn bakery counter and morning batch bakers.",
-    "name": "#SmallBusinessSaturday",
+    "line": "Use #ShopSmall on Cyber Monday to contrast handcrafted bakery freshness against mass discount chaos.",
+    "name": "#ShopSmall",
     "relevance": 8
    },
    {
     "area": "Hashtags",
     "evidence": [
-     "nw-d3b258e6"
+     "nw-8b4cde3f"
     ],
     "heat": "this week",
-    "line": "Use across warm cookie pull videos and counter packaging demonstrations.",
+    "line": "Use #HolidayBaking to showcase our brown butter cookie trays fresh from the Brooklyn oven.",
     "name": "#HolidayBaking",
-    "relevance": 7
+    "relevance": 8
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "oc-8e1a3195"
+    ],
+    "heat": "now",
+    "line": "Affordable gourmet chocolate and baked boxes under forty dollars dominate media holiday gift roundups.",
+    "name": "Value gourmet food gift guides",
+    "relevance": 9
    }
   ],
   "skip": [
    {
-    "name": "Deep Black Friday discounting",
-    "why": "We never discount cookies; price slashes undermine our premium small-batch positioning."
+    "name": "Black Friday electronics doorbusters",
+    "why": "Mass tech discounts distract from our handmade premium artisanal cookie positioning."
    },
    {
-    "name": "Viral movie popcorn buckets",
-    "why": "Plastic novelty cinema merchandise does not align with artisanal food gifting."
+    "name": "Snoopy licensed character merch",
+    "why": "Corporate cartoon licenses dilute our authentic Brooklyn neighborhood bakery identity."
    },
    {
-    "name": "Savory holiday cocktail mashups",
-    "why": "Pickled vegetable drink trends offer zero honest fit with fresh-baked cookies."
+    "name": "Sprouted coffee wellness claims",
+    "why": "Functional caffeine fad clashes with our straightforward indulgent treat promise."
    }
   ],
   "watch": [
    {
     "direction": "rising",
-    "line": "Shoppers favor shared food treats and cozy moments over plastic novelty items.",
-    "name": "Experience-based gifting"
+    "line": "Home bakers prep dough weeks ahead to avoid mid-December rush.",
+    "name": "Early holiday cookie prepping"
    },
    {
     "direction": "fading",
-    "line": "Consumer interest in aggressive hardware doorbusters shows declining engagement across social.",
-    "name": "Black Friday gadget fatigue"
+    "line": "Rapid franchise listings show audience fatigue with mass-produced viral chains.",
+    "name": "Crumbl retail expansion fatigue"
    },
    {
     "direction": "rising",
-    "line": "Commercial chains lean into cereal brands for winter limited-time offerings.",
-    "name": "Nostalgic cereal baking crossovers"
+    "line": "Nostalgic cartoon branded tins gain traction across gift roundups.",
+    "name": "Collectable holiday tins"
    },
    {
     "direction": "rising",
-    "line": "Three-ingredient kitchen craft tutorials surge among budget-conscious holiday families.",
-    "name": "Salt dough homemade ornaments"
+    "line": "Shoppers seek experiential memory-making over clutter this Christmas.",
+    "name": "Experience gifts over physical items"
    }
   ],
   "week": [
-   "Sun · Post-holiday reset · Film cozy Sunday morning oven prep for TikTok.",
-   "Mon · Cyber Monday digital rush · Spotlight free shipping on orders over forty dollars.",
-   "Tue · Giving Tuesday · Announce community kitchen cookie drive at our counter.",
-   "Wed · Midweek gift list prep · Feature 6-box sets as perfect coworker presents.",
-   "Thu · Hanukkah eve rush · Push local Brooklyn pickup for festive party platters.",
-   "Fri · National Cookie Day · Add a free cookie to every box order.",
-   "Sat · First weekend of December · Host hot cookie sampling outside the bakery."
+   "Mon · Cyber Monday discount frenzy · Share small-batch baking stories without running sales",
+   "Tue · Giving Tuesday momentum · Highlight local community bakery giveback partnerships",
+   "Wed · Midweek holiday hosting prep · Suggest 6-boxes for neighborhood gatherings",
+   "Thu · Eve of Hanukkah rush · Promote same-day Brooklyn courier pickup for boxes",
+   "Fri · Hanukkah sundown and Cookie Day · Hand out free surprise cookies with every box",
+   "Sat · Weekend holiday market bustle · Feature warm counter batches fresh from the oven",
+   "Sun · Sunday afternoon treat ritual · Film cozy cookie pulls for holiday week rest"
   ]
  },
  "report_attempts": {
   "morning:2026-11-25": 1
  },
  "reports": {
-  "morning": "2026-11-28T03:55:54.124494+00:00"
+  "morning": "2026-11-29T02:07:50.335190+00:00"
  },
  "runs": [
   {
@@ -6003,11 +6093,80 @@
     "studio_failed": [],
     "usd": 0.0
    }
+  },
+  {
+   "at": "2026-11-29T02:07:50.335190+00:00",
+   "new_plays": 1,
+   "signals": 118,
+   "slot": "morning",
+   "usage": {
+    "board": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "high",
+     "input": 16140,
+     "model": "gemini-flash-latest",
+     "output": 3201,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "brands": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 4201,
+     "model": "gemini-flash-latest",
+     "output": 703,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "free": true,
+    "occasions": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 7232,
+     "model": "gemini-flash-latest",
+     "output": 1399,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "provider": "gemini",
+    "radar": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 12710,
+     "model": "gemini-flash-latest",
+     "output": 2435,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "studio": [
+     {
+      "cache_read": 0,
+      "cache_write": 0,
+      "effort": "medium",
+      "input": 3223,
+      "model": "gemini-flash-latest",
+      "output": 612,
+      "provider": "gemini",
+      "repaired": 0,
+      "usd": 0.0
+     }
+    ],
+    "studio_failed": [],
+    "usd": 0.0
+   }
   }
  ],
  "scouts": {
   "calendar": {
-   "count": 11,
+   "count": 10,
    "note": "",
    "ok": true,
    "seconds": 0.0
@@ -6016,25 +6175,25 @@
    "count": 10,
    "note": "",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   "news": {
-   "count": 42,
+   "count": 44,
    "note": "",
    "ok": true,
-   "seconds": 2.2
+   "seconds": 2.9
   },
   "occasions": {
-   "count": 48,
-   "note": "Black Friday, Hanukkah, Christmas Day, Kwanzaa",
+   "count": 43,
+   "note": "Small Business Saturday, Hanukkah, Christmas Day, Kwanzaa",
    "ok": true,
-   "seconds": 15.2
+   "seconds": 15.3
   },
   "rivals": {
-   "count": 13,
+   "count": 11,
    "note": "",
    "ok": true,
-   "seconds": 7.7
+   "seconds": 7.9
   },
   "shop": {
    "count": 4,
@@ -6046,52 +6205,36 @@
  "slot": "morning",
  "staff": {
   "chai": {
-   "learned": "Chai: There was no huddle; competitors rely heavily on licensed character collabs",
-   "status": "Chai: Monitoring Milk Bar holiday tins and Crumbl winter collaborations"
+   "learned": "No huddle held; monitoring rival marketing pivots via published press reports.",
+   "status": "Monitoring Crumbl franchise listings and competitor holiday cereal collaborations."
   },
   "coca": {
-   "learned": "Coca: There was no huddle; working directly from standing brief priorities",
-   "status": "Coca: Directing agency ops and reviewing holiday strategy briefs across desks"
+   "learned": "No huddle held; relying on the standing brief to guide margin discipline.",
+   "status": "Leading executive briefing and aligning holiday gifting priorities with Méline."
   },
   "espresso": {
-   "learned": "Espresso: There was no huddle; shoppers want value under $40 without markdowns",
-   "status": "Espresso: Tracking anti-discount retail shifts and early Hanukkah hosting demand"
+   "learned": "No huddle held; tracking early December gifting spikes directly from news signals.",
+   "status": "Tracking Small Business Saturday sentiment and Hanukkah host gift queries."
   },
   "latte": {
-   "learned": "Latte: There was no huddle; customers prioritize authentic local counter service",
-   "status": "Latte: Monitoring customer sentiment around value pricing and edible gift sets"
+   "learned": "No huddle held; customer desk remains quiet during this trial phase.",
+   "status": "Monitoring customer feedback as audience desk remains inactive for trial."
   },
   "matcha": {
-   "learned": "Matcha: There was no huddle; Holiday Box of 12 aligns perfectly with $34 gift guides",
-   "status": "Matcha: Scoring holiday gifting opportunities against our zero-discount rule"
+   "learned": "No huddle held; scoring opportunities strictly against the holiday box roadmap.",
+   "status": "Scoring gifting angles against zero-discount rules for maximum margin impact."
   },
   "mocha": {
-   "learned": "Mocha: There was no huddle; paid ad formats remain switched off for this trial",
-   "status": "Mocha: Reviewing ad desk closure and focusing team on organic social plays"
+   "learned": "No huddle held; ad analysis paused while trial mode is active.",
+   "status": "Standing by as ad desk remains switched off for trial."
   },
   "tonic": {
-   "learned": "Tonic: There was no huddle; production workflows focus on Sam and Mai execution",
-   "status": "Tonic: Managing active holiday tickets and production timelines for Sam and Mai"
+   "learned": "No huddle held; managing production lanes against stated calendar shipping milestones.",
+   "status": "Tracking active creator tickets and coordinating holiday box delivery timelines."
   }
  },
- "swept_at": "2026-11-28T03:56:09.290669+00:00",
+ "swept_at": "2026-11-29T02:08:05.666176+00:00",
  "trend_history": [
-  {
-   "first_seen": "2026-10-25T11:58:12.889185+00:00",
-   "id": "halloween-chocolate-preference",
-   "last_seen": "2026-10-30T01:04:06.372500+00:00",
-   "name": "Halloween bakery treat box rush",
-   "times": 6,
-   "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-10-29T01:50:35.613950+00:00",
-   "id": "tiktok-dining-guides",
-   "last_seen": "2026-10-30T01:04:06.372500+00:00",
-   "name": "TikTok launches NYC dining guides",
-   "times": 2,
-   "verdict": "Act today"
-  },
   {
    "first_seen": "2026-10-25T11:58:12.889185+00:00",
    "id": "daylight-saving-halloween",
@@ -6285,14 +6428,6 @@
    "verdict": "This week"
   },
   {
-   "first_seen": "2026-11-17T22:55:09.005440+00:00",
-   "id": "viral-drink-pairing",
-   "last_seen": "2026-11-19T03:33:07.807536+00:00",
-   "name": "At-Home Thick Hot Chocolate Trend",
-   "times": 3,
-   "verdict": "Watch"
-  },
-  {
    "first_seen": "2026-11-13T01:07:45.673893+00:00",
    "id": "pumpkin-spice-rotation",
    "last_seen": "2026-11-20T03:21:45.813245+00:00",
@@ -6315,14 +6450,6 @@
    "name": "Insomnia Cookies launches heated box",
    "times": 11,
    "verdict": "This week"
-  },
-  {
-   "first_seen": "2026-10-27T00:28:55.264761+00:00",
-   "id": "crumbl-discounting-backlash",
-   "last_seen": "2026-11-23T02:49:51.446084+00:00",
-   "name": "Crumbl suburban store closures",
-   "times": 20,
-   "verdict": "Watch"
   },
   {
    "first_seen": "2026-11-22T06:54:54.511012+00:00",
@@ -6357,14 +6484,6 @@
    "verdict": "Act today"
   },
   {
-   "first_seen": "2026-11-17T22:55:09.005440+00:00",
-   "id": "percy-jackson-gimmick",
-   "last_seen": "2026-11-26T00:24:54.580619+00:00",
-   "name": "Blue Movie Tie-In Treats",
-   "times": 9,
-   "verdict": "Skip"
-  },
-  {
    "first_seen": "2026-11-26T00:24:54.580619+00:00",
    "id": "viral-single-serve-bakes",
    "last_seen": "2026-11-26T00:24:54.580619+00:00",
@@ -6387,14 +6506,6 @@
    "name": "Cookware Early Black Friday Deals",
    "times": 9,
    "verdict": "Skip"
-  },
-  {
-   "first_seen": "2026-11-11T06:30:34.807674+00:00",
-   "id": "national-cookie-day-prep",
-   "last_seen": "2026-11-27T12:29:03.821803+00:00",
-   "name": "National Cookie Day Campaign Prep",
-   "times": 4,
-   "verdict": "Act today"
   },
   {
    "first_seen": "2026-11-14T03:20:35.649018+00:00",
@@ -6438,38 +6549,6 @@
   },
   {
    "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "id": "small-biz-saturday-trust",
-   "last_seen": "2026-11-28T03:55:54.124494+00:00",
-   "name": "Small Business Saturday Anti-Discount Trust",
-   "times": 1,
-   "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "id": "boxed-food-gifts-value",
-   "last_seen": "2026-11-28T03:55:54.124494+00:00",
-   "name": "Food Gift Roundups Favour Sets Under $40",
-   "times": 1,
-   "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "id": "early-hanukkah-hosting",
-   "last_seen": "2026-11-28T03:55:54.124494+00:00",
-   "name": "Early Hanukkah Sparks Urgent Hosting Demand",
-   "times": 1,
-   "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "id": "slice-and-bake-baking",
-   "last_seen": "2026-11-28T03:55:54.124494+00:00",
-   "name": "Slice-and-Bake Cookie Tutorials Surge",
-   "times": 1,
-   "verdict": "This week"
-  },
-  {
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
    "id": "milk-bar-peanuts-tin",
    "last_seen": "2026-11-28T03:55:54.124494+00:00",
    "name": "Milk Bar Peanuts Holiday Tin Launch",
@@ -6478,26 +6557,90 @@
   },
   {
    "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "id": "insomnia-cereal-brookie",
-   "last_seen": "2026-11-28T03:55:54.124494+00:00",
-   "name": "Cereal-Topped Winter Brookies",
-   "times": 1,
-   "verdict": "This week"
-  },
-  {
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "id": "black-friday-tech-deals",
-   "last_seen": "2026-11-28T03:55:54.124494+00:00",
-   "name": "Black Friday Tech and Gadget Doorbusters",
-   "times": 1,
-   "verdict": "Skip"
-  },
-  {
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
    "id": "streaming-bundle-discounts",
    "last_seen": "2026-11-28T03:55:54.124494+00:00",
    "name": "Streaming Service Black Friday Bundles",
    "times": 1,
+   "verdict": "Skip"
+  },
+  {
+   "first_seen": "2026-11-17T22:55:09.005440+00:00",
+   "id": "viral-drink-pairing",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Hot Chocolate Cookie Pairings Surge",
+   "times": 4,
+   "verdict": "This week"
+  },
+  {
+   "first_seen": "2026-10-27T00:28:55.264761+00:00",
+   "id": "crumbl-discounting-backlash",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Crumbl Resale Exposes Chain Fatigue",
+   "times": 21,
+   "verdict": "Watch"
+  },
+  {
+   "first_seen": "2026-11-17T22:55:09.005440+00:00",
+   "id": "percy-jackson-gimmick",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Licensed Hollywood Popcorn Merch Battles",
+   "times": 10,
+   "verdict": "Skip"
+  },
+  {
+   "first_seen": "2026-11-11T06:30:34.807674+00:00",
+   "id": "national-cookie-day-prep",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "National Cookie Day Campaign Prep",
+   "times": 5,
+   "verdict": "This week"
+  },
+  {
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "id": "small-biz-saturday-trust",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Shoppers Reject Mass Holiday Discounts",
+   "times": 2,
+   "verdict": "Act today"
+  },
+  {
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "id": "boxed-food-gifts-value",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Sub-$40 Food Gifts Beat Luxury",
+   "times": 2,
+   "verdict": "Act today"
+  },
+  {
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "id": "early-hanukkah-hosting",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Early Hanukkah Triggers Host Gifting",
+   "times": 2,
+   "verdict": "Act today"
+  },
+  {
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "id": "slice-and-bake-baking",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Slice-and-Bake Tutorials Dominate Feeds",
+   "times": 2,
+   "verdict": "Watch"
+  },
+  {
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "id": "insomnia-cereal-brookie",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Late-Night Chains Push Cereal Gimmicks",
+   "times": 2,
+   "verdict": "Watch"
+  },
+  {
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "id": "black-friday-tech-deals",
+   "last_seen": "2026-11-29T02:07:50.335190+00:00",
+   "name": "Doorbuster Tech Discount Frenzy",
+   "times": 2,
    "verdict": "Skip"
   }
  ],
@@ -6505,49 +6648,51 @@
   {
    "category": "Gifting & occasions",
    "evidence": [
-    "oc-15e69052",
-    "cal-135412f5"
+    "oc-c4697a19",
+    "oc-9d2798ce",
+    "oc-cdb22327"
    ],
    "first_seen": "2026-11-28T03:55:54.124494+00:00",
    "fit": {
     "persona": "The weekend treat-er",
     "pillar": "Behind the counter",
-    "product_key": "box-of-6"
+    "product_key": "brown-butter-chocolate-chip"
    },
    "formats": [
-    "story",
-    "reel"
+    "static",
+    "tiktok",
+    "story"
    ],
-   "funnel": "Consideration",
+   "funnel": "Awareness",
    "id": "small-biz-saturday-trust",
-   "insight": "Shoppers push back against discount chaos as independent brands gain cultural trust.",
+   "insight": "Holiday buyers actively choose artisan quality over mass doorbuster discounts.",
    "looks": [],
-   "momentum": "peaking",
-   "move": "Celebrate Small Business Saturday with warm counter service instead of price slashes.",
-   "name": "Small Business Saturday Anti-Discount Trust",
+   "momentum": "rising",
+   "move": "Launch Cyber Monday counter-messaging celebrating handmade cookies baked daily in Brooklyn.",
+   "name": "Shoppers Reject Mass Holiday Discounts",
    "platforms": [
     "News",
-    "Instagram"
+    "Search"
    ],
    "refs": [],
-   "relevance": 95,
-   "risk": "Customers expect markdowns during holiday retail weekends.",
+   "relevance": 92,
+   "risk": "Looking self-righteous if we lecture customers rather than highlighting baking craft.",
    "scores": {
     "brand_fit": 10,
-    "ease": 10,
-    "momentum": 9,
-    "reach": 8,
-    "urgency": 10
+    "ease": 9,
+    "momentum": 8,
+    "reach": 9,
+    "urgency": 9
    },
    "search_terms": [
-    "Small Business Saturday",
-    "anti-discount retail"
+    "small business saturday food",
+    "shop small bakery"
    ],
    "verdict": "Act today",
    "verified": true,
-   "what": "Forbes reports independent brands like REI and The Ordinary thrive by skipping Black Friday markdowns.",
-   "why_us": "We never discount cookies; warm counter service builds our local Brooklyn trust.",
-   "window": "24h"
+   "what": "Small Business Saturday reports show consumers seeking verified craft and personal service over corporate promotions.",
+   "why_us": "Our small-batch Brooklyn kitchen matches shopper demand for honest quality without ever discounting cookies.",
+   "window": "Ends Cyber Monday"
   },
   {
    "category": "Gifting & occasions",
@@ -6561,45 +6706,47 @@
     "product_key": "holiday-box-of-12"
    },
    "formats": [
-    "static",
+    "tiktok",
+    "reel",
     "carousel"
    ],
    "funnel": "Conversion",
    "id": "boxed-food-gifts-value",
-   "insight": "Holiday food gift roundups favour curated boxes under forty dollars over luxury items.",
+   "insight": "Taste tests show thirty-four dollar sweet gift sets beat expensive luxury tins.",
    "looks": [],
    "momentum": "rising",
-   "move": "Position our Holiday Box of 12 as luxury taste without luxury markup.",
-   "name": "Food Gift Roundups Favour Sets Under $40",
+   "move": "Film TikTok unboxing showing fresh cookies packed into our $34 holiday box.",
+   "name": "Sub-$40 Food Gifts Beat Luxury",
    "platforms": [
     "News",
     "Search"
    ],
    "refs": [],
-   "relevance": 94,
-   "risk": "Higher priced competitors may crowd out mid-tier gift guides.",
+   "relevance": 91,
+   "risk": "Stock shortages if holiday gift demand spikes before our packaging arrives.",
    "scores": {
     "brand_fit": 10,
     "ease": 9,
     "momentum": 9,
-    "reach": 9,
-    "urgency": 9
+    "reach": 8,
+    "urgency": 8
    },
    "search_terms": [
-    "food gift guide under 40",
-    "best boxed chocolates"
+    "best food gift boxes under 40",
+    "holiday cookie box gift"
    ],
    "verdict": "Act today",
    "verified": true,
-   "what": "The Kitchn tested 10 boxed food gifts, finding a $34 set outperformed luxury brands charging double.",
-   "why_us": "Our Holiday Box of 12 hits the exact $34 sweet spot with superior taste.",
-   "window": "7d"
+   "what": "The Kitchn blind-tested ten dessert gift boxes and crowned a $34 set over gourmet competitors charging double.",
+   "why_us": "Our Holiday Box of 12 is priced at exactly $34, offering premium craft at the sweet spot.",
+   "window": "Next two weeks"
   },
   {
    "category": "Gifting & occasions",
    "evidence": [
-    "oc-b439924c",
-    "cal-b3ac2262"
+    "cal-b3ac2262",
+    "oc-2e612081",
+    "oc-8df93cf2"
    ],
    "first_seen": "2026-11-28T03:55:54.124494+00:00",
    "fit": {
@@ -6608,23 +6755,24 @@
     "product_key": "holiday-box-of-12"
    },
    "formats": [
-    "story",
-    "reel"
+    "static",
+    "carousel",
+    "story"
    ],
-   "funnel": "Consideration",
+   "funnel": "Conversion",
    "id": "early-hanukkah-hosting",
-   "insight": "Hanukkah begins next Friday December 4, colliding with National Cookie Day and catching hosts off guard.",
+   "insight": "Hanukkah arrives unusually early on December 4, catching holiday hosts completely unprepared.",
    "looks": [],
    "momentum": "rising",
-   "move": "Promote 12-boxes for family hosting before holiday shipping cutoff dates.",
-   "name": "Early Hanukkah Sparks Urgent Hosting Demand",
+   "move": "Publish shipping cutoff dates and promote box gifting for eight festive nights.",
+   "name": "Early Hanukkah Triggers Host Gifting",
    "platforms": [
     "News",
     "Calendar"
    ],
    "refs": [],
    "relevance": 89,
-   "risk": "Late planning leaves insufficient time for festive marketing campaigns.",
+   "risk": "Shipping delays missing sundown lighting if customers order past shipping deadlines.",
    "scores": {
     "brand_fit": 9,
     "ease": 8,
@@ -6633,113 +6781,69 @@
     "urgency": 10
    },
    "search_terms": [
-    "Hanukkah gift boxes",
-    "Hanukkah 2026 dates"
+    "hanukkah host gifts 2026",
+    "hanukkah cookie box delivery"
    ],
    "verdict": "Act today",
    "verified": true,
-   "what": "Major news outlets highlight unusually early December 4 calendar start date for Hanukkah.",
-   "why_us": "Our 12-boxes solve holiday dessert hosting needs for family gatherings.",
-   "window": "7d"
+   "what": "National media reminds readers that sundown December 4 starts Hanukkah, driving rapid online ordering for host desserts.",
+   "why_us": "Our 12-cookie holiday box provides eight nights of distinct bakery-fresh treats for party hosts.",
+   "window": "Ends December 4"
+  },
+  {
+   "category": "Our brand",
+   "evidence": [
+    "cal-edb37291"
+   ],
+   "first_seen": "2026-11-11T06:30:34.807674+00:00",
+   "fit": {
+    "persona": "The weekend treat-er",
+    "pillar": "Fresh out of the oven",
+    "product_key": "box-of-6"
+   },
+   "formats": [
+    "creator_brief",
+    "tiktok",
+    "story"
+   ],
+   "funnel": "Awareness",
+   "id": "national-cookie-day-prep",
+   "insight": "December 4 combines National Cookie Day with peak holiday shopping momentum nationwide.",
+   "looks": [],
+   "momentum": "rising",
+   "move": "Seed preview boxes with local Brooklyn creators to drive counter lines on Friday.",
+   "name": "National Cookie Day Campaign Prep",
+   "platforms": [
+    "Calendar",
+    "Instagram",
+    "TikTok"
+   ],
+   "refs": [],
+   "relevance": 90,
+   "risk": "Kitchen bottlenecks if counter queues exceed daily scratch baking capacity.",
+   "scores": {
+    "brand_fit": 10,
+    "ease": 8,
+    "momentum": 8,
+    "reach": 9,
+    "urgency": 8
+   },
+   "search_terms": [
+    "national cookie day deals",
+    "brooklyn cookie day free"
+   ],
+   "verdict": "This week",
+   "verified": true,
+   "what": "Calendar anchors our biggest brand day with a free cookie offer alongside every box purchase.",
+   "why_us": "We reward loyal customers with an extra fresh cookie rather than offering margin-eroding discounts.",
+   "window": "Until December 4"
   },
   {
    "category": "Food & baking",
    "evidence": [
-    "nw-d3b258e6"
+    "nw-e09ce224"
    ],
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "fit": {
-    "persona": "The weekend treat-er",
-    "pillar": "Fresh out of the oven",
-    "product_key": "brown-butter-chocolate-chip"
-   },
-   "formats": [
-    "tiktok",
-    "reel"
-   ],
-   "funnel": "Awareness",
-   "id": "slice-and-bake-baking",
-   "insight": "Home bakers prioritize foolproof slice-and-bake techniques to assemble holiday cookie tins without stress.",
-   "looks": [],
-   "momentum": "rising",
-   "move": "Sam films our kitchen team slicing chilled cookie rolls for the morning bake.",
-   "name": "Slice-and-Bake Cookie Tutorials Surge",
-   "platforms": [
-    "News",
-    "TikTok"
-   ],
-   "refs": [],
-   "relevance": 78,
-   "risk": "Viewers might try DIY instead of buying ready-made boxes.",
-   "scores": {
-    "brand_fit": 8,
-    "ease": 9,
-    "momentum": 8,
-    "reach": 7,
-    "urgency": 7
-   },
-   "search_terms": [
-    "slice and bake cookie tips",
-    "holiday baking DIY"
-   ],
-   "verdict": "This week",
-   "verified": true,
-   "what": "Taste of Home test kitchen published 10 viral slice-and-bake tips for picture-perfect cookies.",
-   "why_us": "Our kitchen prepares fresh batches daily with meticulous technique.",
-   "window": "14d"
-  },
-  {
-   "category": "Competitor move",
-   "evidence": [
-    "bi-f0c6ab57"
-   ],
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
-   "fit": {
-    "persona": "The gifter",
-    "pillar": "Gifting & occasions",
-    "product_key": "holiday-box-of-12"
-   },
-   "formats": [
-    "carousel",
-    "static"
-   ],
-   "funnel": "Consideration",
-   "id": "milk-bar-peanuts-tin",
-   "insight": "Competitor bakeries lean into licensed character partnerships for limited-edition holiday tins.",
-   "looks": [],
-   "momentum": "peaking",
-   "move": "Create illustrated neighborhood tins for our December boxes.",
-   "name": "Milk Bar Peanuts Holiday Tin Launch",
-   "platforms": [
-    "News",
-    "Instagram"
-   ],
-   "refs": [],
-   "relevance": 76,
-   "risk": "Nostalgic character tins attract heavy holiday collector spending.",
-   "scores": {
-    "brand_fit": 7,
-    "ease": 6,
-    "momentum": 9,
-    "reach": 8,
-    "urgency": 8
-   },
-   "search_terms": [
-    "Milk Bar Peanuts tin",
-    "holiday cookie tins 2026"
-   ],
-   "verdict": "This week",
-   "verified": true,
-   "what": "Milk Bar brought back the limited-edition Snoopy cookie tin featuring four new winter holiday flavors.",
-   "why_us": "We can celebrate our local Brooklyn neighborhood instead of corporate cartoon licenses.",
-   "window": "10d"
-  },
-  {
-   "category": "Competitor move",
-   "evidence": [
-    "bi-0b67298f"
-   ],
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "first_seen": "2026-11-17T22:55:09.005440+00:00",
    "fit": {
     "persona": "The weekend treat-er",
     "pillar": "Flavor drops",
@@ -6750,40 +6854,179 @@
     "reel"
    ],
    "funnel": "Consideration",
-   "id": "insomnia-cereal-brookie",
-   "insight": "Late-night bakery chains top decadent winter treats with nostalgic breakfast cereals.",
+   "id": "viral-drink-pairing",
+   "insight": "Food outlets crown rich hot chocolate pairings as winter comfort trends peak.",
    "looks": [],
-   "momentum": "steady",
-   "move": "Top our December dark chocolate cookie with crushed holiday cereals.",
-   "name": "Cereal-Topped Winter Brookies",
+   "momentum": "rising",
+   "move": "Film cozy shop videos dunking warm brown butter cookies into rich hot cocoa.",
+   "name": "Hot Chocolate Cookie Pairings Surge",
+   "platforms": [
+    "TikTok",
+    "News"
+   ],
+   "refs": [],
+   "relevance": 76,
+   "risk": "Distracting from high-margin gift boxes with lower-ticket single item promotion.",
+   "scores": {
+    "brand_fit": 8,
+    "ease": 9,
+    "momentum": 8,
+    "reach": 7,
+    "urgency": 6
+   },
+   "search_terms": [
+    "hot chocolate cookie dunk",
+    "holiday cookie pairings"
+   ],
+   "verdict": "This week",
+   "verified": true,
+   "what": "The Kitchn spotlighted decadent hot chocolate cookies as home bakers embrace rich cocoa beverage pairings.",
+   "why_us": "Our Brown Butter Chocolate Chip cookie pairs naturally with warm counter beverages in December.",
+   "window": "All December"
+  },
+  {
+   "category": "Food & baking",
+   "evidence": [
+    "nw-d3b258e6",
+    "nw-8b4cde3f"
+   ],
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "fit": {
+    "persona": "The gifter",
+    "pillar": "Gifting & occasions",
+    "product_key": "box-of-6"
+   },
+   "formats": [
+    "carousel",
+    "reel"
+   ],
+   "funnel": "Consideration",
+   "id": "slice-and-bake-baking",
+   "insight": "Home bakers study test kitchen slice-and-bake methods to survive holiday hosting stress.",
+   "looks": [],
+   "momentum": "rising",
+   "move": "Position our ready-to-serve boxes as the stress-free alternative to endless holiday prep.",
+   "name": "Slice-and-Bake Tutorials Dominate Feeds",
    "platforms": [
     "News",
     "TikTok"
    ],
    "refs": [],
-   "relevance": 71,
-   "risk": "Cereal toppings can read as overly gimmicky to artisan cookie purists.",
+   "relevance": 68,
+   "risk": "Teaching home recipes rather than selling ready-to-eat bakery boxes.",
    "scores": {
     "brand_fit": 7,
     "ease": 8,
     "momentum": 7,
-    "reach": 8,
-    "urgency": 6
+    "reach": 7,
+    "urgency": 5
    },
    "search_terms": [
-    "Insomnia Cinnamon Toast Crunch",
-    "gingerbread brookie"
+    "slice and bake tips",
+    "easy christmas cookies"
    ],
-   "verdict": "This week",
+   "verdict": "Watch",
    "verified": true,
-   "what": "Insomnia Cookies added a Gingerbread Brookie and Brown Sugar Cinnamon Cookie topped with Cinnamon Toast Crunch.",
-   "why_us": "Our dark chocolate base provides a rich canvas for seasonal texture toppings.",
-   "window": "14d"
+   "what": "Taste of Home published viral test kitchen tips for making uniform slice-and-bake cookies at home.",
+   "why_us": "Demonstrates that people want effortless bakery quality without spending entire weekends baking.",
+   "window": "Next three weeks"
   },
   {
    "category": "Competitor move",
    "evidence": [
-    "oc-0ca900ea"
+    "bi-6a0db5dc"
+   ],
+   "first_seen": "2026-10-27T00:28:55.264761+00:00",
+   "fit": {
+    "persona": "The weekend treat-er",
+    "pillar": "Behind the counter",
+    "product_key": "brown-butter-chocolate-chip"
+   },
+   "formats": [
+    "story",
+    "tiktok"
+   ],
+   "funnel": "Awareness",
+   "id": "crumbl-discounting-backlash",
+   "insight": "Viral cookie franchises face resale listings within two months as novelty wanes.",
+   "looks": [],
+   "momentum": "steady",
+   "move": "Emphasize genuine small-batch baking and counter craftsmanship across our social stories.",
+   "name": "Crumbl Resale Exposes Chain Fatigue",
+   "platforms": [
+    "News"
+   ],
+   "refs": [],
+   "relevance": 64,
+   "risk": "Appearing petty if we attack specific competitors directly by name in public.",
+   "scores": {
+    "brand_fit": 7,
+    "ease": 7,
+    "momentum": 6,
+    "reach": 7,
+    "urgency": 4
+   },
+   "search_terms": [
+    "crumbl franchise resale",
+    "crumbl sales slowdown"
+   ],
+   "verdict": "Watch",
+   "verified": true,
+   "what": "Inc reported a new Crumbl franchise listed for quick resale following declining average store revenues.",
+   "why_us": "Validates our independent Brooklyn scratch bakery model over industrialized franchise expansion.",
+   "window": "Ongoing"
+  },
+  {
+   "category": "Competitor move",
+   "evidence": [
+    "bi-0b67298f",
+    "bi-3cb1b3c0"
+   ],
+   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "fit": {
+    "persona": "The weekend treat-er",
+    "pillar": "Flavor drops",
+    "product_key": "pumpkin-spice-snickerdoodle"
+   },
+   "formats": [
+    "tiktok",
+    "reel"
+   ],
+   "funnel": "Consideration",
+   "id": "insomnia-cereal-brookie",
+   "insight": "Competitors rely on licensed sweet breakfast cereals to generate novelty holiday buzz.",
+   "looks": [],
+   "momentum": "steady",
+   "move": "Highlight real pumpkin spices and warm cinnamon snickerdoodles over factory cereal toppings.",
+   "name": "Late-Night Chains Push Cereal Gimmicks",
+   "platforms": [
+    "News"
+   ],
+   "refs": [],
+   "relevance": 59,
+   "risk": "Appearing out of touch if youthful cereal nostalgia continues performing strongly online.",
+   "scores": {
+    "brand_fit": 6,
+    "ease": 8,
+    "momentum": 6,
+    "reach": 6,
+    "urgency": 4
+   },
+   "search_terms": [
+    "insomnia cinnamon toast crunch",
+    "cereal cookie brookie"
+   ],
+   "verdict": "Watch",
+   "verified": true,
+   "what": "Insomnia Cookies launched holiday brookies topped with Cinnamon Toast Crunch cereal across national locations.",
+   "why_us": "We rely on real brown butter and cinnamon spices rather than boxed cereal toppings.",
+   "window": "Next two weeks"
+  },
+  {
+   "category": "Internet culture",
+   "evidence": [
+    "nw-7012262a",
+    "nw-1f3ff5af"
    ],
    "first_seen": "2026-11-28T03:55:54.124494+00:00",
    "fit": {
@@ -6796,79 +7039,78 @@
    ],
    "funnel": "Awareness",
    "id": "black-friday-tech-deals",
-   "insight": "Consumer interest in aggressive hardware doorbusters shows declining engagement across social.",
+   "insight": "Retailers slash electronics and appliance prices by fifty percent for doorbuster sales.",
    "looks": [],
    "momentum": "fading",
-   "move": "Skip hardware deals entirely and focus exclusively on edible gifts.",
-   "name": "Black Friday Tech and Gadget Doorbusters",
+   "move": "Skip all discount promotions to preserve brand integrity and margins.",
+   "name": "Doorbuster Tech Discount Frenzy",
    "platforms": [
     "News"
    ],
    "refs": [],
-   "relevance": 46,
-   "risk": "Our message gets drowned out by massive appliance and tech ad spend.",
+   "relevance": 48,
+   "risk": "Engaging in price wars damages brand equity and erodes product margins.",
    "scores": {
     "brand_fit": 1,
-    "ease": 10,
-    "momentum": 2,
+    "ease": 2,
+    "momentum": 8,
     "reach": 9,
-    "urgency": 10
+    "urgency": 8
    },
    "search_terms": [
-    "Black Friday tech deals",
-    "doorbuster sales"
+    "black friday blender deals",
+    "cyber week kitchen deals"
    ],
    "verdict": "Skip",
    "verified": true,
-   "what": "Retailers slash prices on electronics and appliances while shoppers suffer gadget fatigue.",
-   "why_us": "We sell handmade small-batch cookies, not mass-produced electronics.",
-   "window": "0d"
+   "what": "Bon Appétit and national tech outlets promote deep fifty percent cuts on appliances and blenders.",
+   "why_us": "Discounting undermines our premium positioning and breaks our strict standing brief rule.",
+   "window": "Ends Cyber Monday"
   },
   {
-   "category": "Internet culture",
+   "category": "Celebrity & pop culture",
    "evidence": [
-    "oc-e325f6cc",
-    "oc-417ac6d6"
+    "nw-1922cbc9"
    ],
-   "first_seen": "2026-11-28T03:55:54.124494+00:00",
+   "first_seen": "2026-11-17T22:55:09.005440+00:00",
    "fit": {
     "persona": "None",
     "pillar": "None",
-    "product_key": "box-of-6"
+    "product_key": "holiday-box-of-12"
    },
    "formats": [
     "static"
    ],
    "funnel": "Awareness",
-   "id": "streaming-bundle-discounts",
-   "insight": "Streaming platforms offer steep annual discounts to capture entertainment subscribers.",
+   "id": "percy-jackson-gimmick",
+   "insight": "Pop culture consumers divide over branded plastic entertainment merchandise and collectibles.",
    "looks": [],
-   "momentum": "peaking",
-   "move": "Ignore entertainment bundles and focus on holiday table hosting.",
-   "name": "Streaming Service Black Friday Bundles",
+   "momentum": "steady",
+   "move": "Skip novelty plastic licensing to maintain focus on edible craft gifting.",
+   "name": "Licensed Hollywood Popcorn Merch Battles",
    "platforms": [
     "News"
    ],
    "refs": [],
-   "relevance": 45,
-   "risk": "Attempting media tie-ins distracts from our core bakery offerings.",
+   "relevance": 30,
+   "risk": "Wasting production budget on short-lived licensed merchandise trends.",
    "scores": {
     "brand_fit": 1,
-    "ease": 10,
+    "ease": 2,
     "momentum": 5,
-    "reach": 9,
-    "urgency": 5
+    "reach": 6,
+    "urgency": 3
    },
    "search_terms": [
-    "streaming Black Friday deals",
-    "HBO Max discount"
+    "movie popcorn bucket",
+    "holiday film collectibles"
    ],
    "verdict": "Skip",
    "verified": true,
-   "what": "Disney+, Hulu and HBO Max slash annual streaming subscription fees by up to 50%.",
-   "why_us": "Our business is physical baked goods enjoyed offline in Brooklyn.",
-   "window": "1d"
+   "what": "Delish reports movie fans debating novelty plastic popcorn buckets and branded holiday movie merchandise.",
+   "why_us": "Fad merchandise and plastic collectibles distract from handcrafted artisan cookie boxes.",
+   "window": "Through December"
   }
  ],
- "updated_at": "2026-11-28T03:55:54.124494+00:00"
+ "updated_at": "2026-11-29T02:07:50.335190+00:00"
 }
