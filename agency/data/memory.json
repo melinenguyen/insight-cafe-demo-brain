@@ -1,100 +1,93 @@
 {
  "blocked": [
   {
-   "idea": "Offer 20% off Holiday Boxes for National Cookie Day",
-   "rule": "Never discount the cookies. Free shipping on big boxes in December is the only offer."
+   "idea": "Offer 10% off National Cookie Day leftover stock",
+   "rule": "Never discount cookies. Free shipping over $40 in December is only offer."
   },
   {
-   "idea": "Run paid Meta conversion ads promoting the 11-day shipping countdown",
-   "rule": "Paid ads belong to the ad desk, which is off in this trial office."
+   "idea": "Market pumpkin spice snickerdoodles as low-calorie guilt-free diet snacks",
+   "rule": "Claims we never make: Healthy, guilt-free or low-calorie."
   }
  ],
  "brands": {
   "also": [
    {
-    "brand": "Dunkin'",
-    "evidence": [
-     "nw-2fc2a535"
-    ],
-    "line": "Dunkin' launched its holiday menu with peppermint mocha and seasonal treats."
-   },
-   {
     "brand": "Sweetgreen",
     "evidence": [
      "nw-b4001b14"
     ],
-    "line": "Sweetgreen debuted four Parks and Rec wraps for NBC's centennial."
+    "line": "Launched four Parks and Recreation wraps through Dec 11."
    },
    {
     "brand": "Subway",
     "evidence": [
      "nw-72ca0f57"
     ],
-    "line": "Subway kicked off a brand partnership with Marvel Rivals video game."
-   }
-  ],
-  "generated_at": "2026-12-04T09:44:11.134641+00:00",
-  "headline": "Insomnia pushes National Cookie Day deals while Crumbl closes stores across Pennsylvania and Missouri.",
-  "moves": [
-   {
-    "brand": "Insomnia Cookies",
-    "evidence": [
-     "bi-5366c202",
-     "bi-4bacfeeb"
-    ],
-    "happened": "Debuted Chocolate Meltdown, a brown sugar cookie packed with molten chocolate chunks, tied to National Cookie Day promos nationwide.",
-    "kind": "Launch",
-    "owner": "Sam",
-    "proof": "Dec. 4 launch date, nationwide rollout.",
-    "steal": "Film fresh-baked gooey centers for National Cookie Day without cutting cookie box prices.",
-    "title": "Insomnia drops Chocolate Meltdown for National Cookie Day",
-    "why_us": "Competitors push discount-heavy food holiday promos; we stand out with premium craft without price cuts."
-   },
-   {
-    "brand": "Crumbl",
-    "evidence": [
-     "bi-e7c00479",
-     "bi-49ed4fcc",
-     "bi-67a02915"
-    ],
-    "happened": "Permanently shuttered locations in central Pennsylvania and Missouri as rapid franchise growth faces local market pressure.",
-    "kind": "Retail & channel",
-    "owner": "Méline",
-    "proof": "2 store closures confirmed Dec. 3 in PA and MO.",
-    "steal": "Emphasize our single-shop small-batch quality while mass cookie franchises struggle with scale.",
-    "title": "Crumbl closes regional shops amid ongoing franchise headwinds",
-    "why_us": "Shoppers tire of cookie chain expansion; our authentic Brooklyn small-batch identity gains value."
-   },
-   {
-    "brand": "Tate's Bake Shop",
-    "evidence": [
-     "nw-43131781"
-    ],
-    "happened": "Delish reviewed every Tate's holiday flavor, picking a seasonal standout to win holiday cookie swaps.",
-    "kind": "PR & press",
-    "owner": "Mai",
-    "proof": "Delish taste test published 36 hours ago.",
-    "steal": "Pitch our holiday box to NYC food editors as the ultimate cookie swap win.",
-    "title": "Tate's holiday assortment wins Delish cookie swap test",
-    "why_us": "Cookie swap gifting drives holiday buyer interest as customers actively choose party boxes."
+    "line": "Debuted gaming promotion with branded player skins inside Marvel Rivals."
    },
    {
     "brand": "Levain Bakery",
     "evidence": [
      "bi-1bb43d74"
     ],
-    "happened": "Teased its first-ever Texas location in Austin, accelerating store expansion outside New York.",
+    "line": "Teased first Texas expansion shop in Austin."
+   },
+   {
+    "brand": "Taco Bell",
+    "evidence": [
+     "nw-3e908dcc"
+    ],
+    "line": "Announced Global Taco Exchange launching Dec 10 with butter chicken."
+   }
+  ],
+  "generated_at": "2026-12-05T01:51:03.449028+00:00",
+  "headline": "Insomnia tests 24-hour flavor drops as Crumbl store closures spread to Missouri and Pennsylvania.",
+  "moves": [
+   {
+    "brand": "Insomnia Cookies",
+    "evidence": [
+     "bi-cf3768b1",
+     "bi-04740350"
+    ],
+    "happened": "Insomnia debuted Chocolate Meltdown for 24 hours on Dec 4, offering a free classic cookie with purchase.",
+    "kind": "Launch",
+    "owner": "Sam",
+    "proof": "Dec 4, GastroFun and Parade.",
+    "steal": "Steal the 24-hour single-flavor drop mechanic for weekend shop specials, skipping the freebie.",
+    "title": "Insomnia drops one-day Chocolate Meltdown cookie with freebie",
+    "why_us": "One-day scarcity sparks urgent foot traffic without relying on price-slashing discounts."
+   },
+   {
+    "brand": "Crumbl",
+    "evidence": [
+     "bi-f7b7d88f",
+     "bi-49ed4fcc"
+    ],
+    "happened": "Crumbl shuttered shops in St. Joseph, Missouri and Cumberland County, Pennsylvania amid nationwide franchise contractions.",
     "kind": "Retail & channel",
     "owner": "Sam",
-    "proof": "Reported 54 hours ago by MySA.",
-    "steal": "Highlight our hyper-local Brooklyn counter charm as peer brands transition into multi-state chains.",
-    "title": "Levain teases first Texas opening in Austin",
-    "why_us": "As Levain scales into a national footprint, our focused Brooklyn craft roots become rarer."
+    "proof": "2 stores closed Dec 4, News-Press NOW.",
+    "steal": "Highlight small-batch craft and Brooklyn counter footage to contrast against overextended chain closures.",
+    "title": "Crumbl closures mount across Missouri and Pennsylvania locations",
+    "why_us": "Cookie fans are tiring of cookie-cutter franchise chains; small-batch neighborhood bakeries gain trust."
+   },
+   {
+    "brand": "Tiff's Treats",
+    "evidence": [
+     "bi-7f54e552"
+    ],
+    "happened": "Tiff's Treats launched acceptcookies.win for National Cookie Day, turning digital browser tracking banners into warm cookie giveaways.",
+    "kind": "Campaign",
+    "owner": "Mai",
+    "proof": "Dec 4, Yahoo Finance.",
+    "steal": "Borrow cheeky web cookie puns for e-commerce banner copy during December gifting checkouts.",
+    "title": "Tiff's Treats runs Accept Cookies digital pun campaign",
+    "why_us": "Playful digital copywriting wins attention without heavy production costs."
    }
   ],
   "quiet": [
    "Milk Bar",
-   "Tiff's Treats"
+   "Tate's Bake Shop"
   ]
  },
  "catalogue": [
@@ -1709,12 +1702,68 @@
    ],
    "slot": "morning",
    "usd": 0
+  },
+  {
+   "act_today": [
+    "Eleven-Day Holiday Shipping Cutoff",
+    "Food Media Rejects Diet Guilt",
+    "Hanukkah Eight-Night Food Gifting"
+   ],
+   "actions": [
+    "Sam: Film unboxing video celebrating zero holiday eating guilt by Saturday.",
+    "Mai: Launch eleven-day shipping cutoff alert banner across storefront by Sunday.",
+    "Méline: Approve holiday corporate order cutoffs for Brooklyn courier batches by Monday."
+   ],
+   "at": "2026-12-05T01:51:03.449028+00:00",
+   "desks": {
+    "brands": "Insomnia tests 24-hour flavor drops as Crumbl store closures spread to Missouri and Pennsylvania.",
+    "culture": "Holiday food culture rejects diet guilt while shipping deadlines compress gifting windows to eleven days.",
+    "occasions": "December celebrations begin with 94% Hanukkah observance as shoppers race against Christmas shipping cutoff dates."
+   },
+   "focuses": [
+    "Bon Appétit drops guilt narratives while eleven-day shipping cutoffs compress gifting timelines across national media.",
+    "Crumbl closures in two states expose franchise fatigue as shoppers favor reliable local bakeries.",
+    "Push Holiday Box of 12 for Hanukkah and Christmas shipping cutoffs before December 15."
+   ],
+   "headline": "Holiday shipping window hits eleven days as food guilt vanishes",
+   "label": "Morning report",
+   "numbers": {
+    "act_today": 3,
+    "live_plays": 2,
+    "new_plays": 1,
+    "signals": 170,
+    "this_week": 2
+   },
+   "plays": [
+    {
+     "pic": "Sam",
+     "title": "No Apologies Brown Butter Cookie Drop"
+    }
+   ],
+   "slot": "morning",
+   "usd": 0
   }
  ],
  "huddle_history": [],
  "library": {
+  "bi-04740350": {
+   "age_h": 21.3,
+   "author": "Insomnia Cookies",
+   "id": "bi-04740350",
+   "kind": "brand move",
+   "metrics": {
+    "brand": "Insomnia Cookies"
+   },
+   "platform": "News",
+   "source": "Parade on MSN",
+   "text": "The new Chocolate Meltdown is available today only, and buying one gets you a free Classic cookie.",
+   "thumb": "http://www.bing.com/th?id=ONUT.4gKbbyiVQxHTSFWqnv2l1w&pid=News",
+   "title": "Try the limited-time chocolate meltdown cookie today and get a free classic cookie!",
+   "ts": "2026-12-04T04:30:28+00:00",
+   "url": "https://www.msn.com/en-us/food-and-drink/general/try-the-limited-time-chocolate-meltdown-cookie-today-and-get-a-free-classic-cookie/ar-AA2iQU94"
+  },
   "bi-1bb43d74": {
-   "age_h": 54.2,
+   "age_h": 70.3,
    "author": "Levain Bakery",
    "id": "bi-1bb43d74",
    "kind": "brand move",
@@ -1725,29 +1774,13 @@
    "source": "MySA on MSN",
    "text": "The Big Apple's most famous cookies are headed to Texas.",
    "thumb": "",
-   "thumb_tried": "2026-12-04T09:44:11.134641+00:00",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
    "title": "Trendy NYC bakery teases first-ever Texas cookie shop in Austin",
    "ts": "2026-12-02T03:35:10+00:00",
    "url": "https://www.msn.com/en-us/news/other/trendy-nyc-bakery-teases-first-ever-texas-cookie-shop-in-austin/ar-AA2iHi0K"
   },
-  "bi-25ee908c": {
-   "age_h": 158.0,
-   "author": "Milk Bar",
-   "id": "bi-25ee908c",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Milk Bar"
-   },
-   "platform": "News",
-   "source": "Revista Merca2.0",
-   "text": "Milk Bar and Peanuts celebrate Christmas 2026 with a new collectible Snoopy tin, four cookie flavors, chocolates, and other desserts.",
-   "thumb": "http://www.bing.com/th?id=ONUT.P_CYBwTck4VIqYQsBFtLtA&pid=News",
-   "title": "Milk Bar Brings Back Snoopy for Christmas 2026 With a Collectible Tin and Four New Cookie Flavors After Selling Out in 2025",
-   "ts": "2026-11-27T19:47:00+00:00",
-   "url": "https://www.merca20.com/milk-bar-brings-back-snoopy-for-christmas-2026-with-a-collectible-tin-and-four-new-cookie-flavors-after-selling-out-in-2025/"
-  },
   "bi-49ed4fcc": {
-   "age_h": 21.3,
+   "age_h": 37.4,
    "author": "Crumbl",
    "id": "bi-49ed4fcc",
    "kind": "brand move",
@@ -1762,91 +1795,59 @@
    "ts": "2026-12-03T12:28:03+00:00",
    "url": "https://www.msn.com/en-us/news/other/crumbl-closes-cumberland-county-location/ar-AA2iOJtN"
   },
-  "bi-4bacfeeb": {
-   "age_h": 48.0,
+  "bi-7f54e552": {
+   "age_h": 19.9,
+   "author": "Tiff's Treats",
+   "id": "bi-7f54e552",
+   "kind": "brand move",
+   "metrics": {
+    "brand": "Tiff's Treats"
+   },
+   "platform": "News",
+   "source": "Yahoo Finance",
+   "text": "Tiff's Treats, the original warm cookie delivery company, is celebrating National Cookie Day on Friday, December 4, with acceptcookies.win, the only website where \"accepting cookies\" gets you a deal ...",
+   "thumb": "https://s.yimg.com/lo/mysterio/api/00c0ba5849e6663e41f20cadd21c1eb45eb439b17ceb0830c55abc4b97ee7b7d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fc84a5001e33bb7c15e3de8d7753fab2f.png",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
+   "title": "For National Cookie Day, Tiff's Treats Makes \"Accept Cookies\" Worth Clicking",
+   "ts": "2026-12-04T06:00:00+00:00",
+   "url": "https://finance.yahoo.com/media-advertising/articles/national-cookie-day-tiffs-treats-140000377.html"
+  },
+  "bi-cf3768b1": {
+   "age_h": 20.2,
    "author": "Insomnia Cookies",
-   "id": "bi-4bacfeeb",
+   "id": "bi-cf3768b1",
    "kind": "brand move",
    "metrics": {
     "brand": "Insomnia Cookies"
    },
    "platform": "News",
-   "source": "Dolphins Wire",
-   "text": "National Cookie Day is celebrated annually on Dec. 4. Several food brands, including Insomnia Cookies and Dunkin', are offering deals and new products for the holiday. Other companies like Gerber and ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.zd2IsPt4xzYCBhF-sLpqzQ&pid=News",
-   "title": "National Cookie Day 2026: Best deals from Insomnia Cookies, Dunkin'",
-   "ts": "2026-12-02T09:46:00+00:00",
-   "url": "https://dolphinswire.usatoday.com/story/entertainment/dining/2026/12/02/national-cookie-day-2026-deals-insomnia-cookies-crumbl-dunkin-free-donut-fridays-december-4/93039094007/"
+   "source": "GastroFun.net on MSN",
+   "text": "Insomnia Cookies is dropping a brand-new cookie, and it’s only around for a single day. The Chocolate Meltdown is a brown sugar cookie with a soft, melty chocolate center, and it’s the real headline ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.iiA0m2qpaHUNcNSnAQDnlA&pid=News",
+   "title": "Insomnia Cookies’ new chocolate meltdown is here for one day only",
+   "ts": "2026-12-04T05:42:00+00:00",
+   "url": "https://www.msn.com/en-ca/food-and-drink/desserts/insomnia-cookies-new-chocolate-meltdown-is-here-for-one-day-only/ar-AA2iRzgb"
   },
-  "bi-5366c202": {
-   "age_h": 92.8,
-   "author": "Insomnia Cookies",
-   "id": "bi-5366c202",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Insomnia Cookies"
-   },
-   "platform": "News",
-   "source": "Snack Food & Wholesale Bakery",
-   "text": "On Friday, December 4, the brand is debuting the Chocolate Meltdown, a brown sugar cookie filled with creamy chocolate and melty chocolate chunks.",
-   "thumb": "http://www.bing.com/th?id=ONUT.uchn6HAUjfkx6y-h8-FSpQ&pid=News",
-   "title": "Insomnia Cookies to celebrate National Cookie Day",
-   "ts": "2026-11-30T12:55:00+00:00",
-   "url": "https://www.snackandbakery.com/articles/116705-insomnia-cookies-to-celebrate-national-cookie-day"
-  },
-  "bi-67a02915": {
-   "age_h": 22.4,
+  "bi-f7b7d88f": {
+   "age_h": 15.9,
    "author": "Crumbl",
-   "id": "bi-67a02915",
+   "id": "bi-f7b7d88f",
    "kind": "brand move",
    "metrics": {
     "brand": "Crumbl"
    },
    "platform": "News",
-   "source": "KQ2",
-   "text": "ST. JOSEPH, Mo. (KQTV) -- Crumbl Cookies at the Shoppes at North Village in St. Joseph is now permanently closed. The store, located in Suite 111 at 5301 N. Belt Highway, has had its lights off and ...",
-   "thumb": "https://www.kq2.com/wp-content/uploads/2026/12/C2865.MP4.02_04_08_40.Still001.jpg",
-   "thumb_tried": "2026-12-04T09:44:11.134641+00:00",
-   "title": "St. Joseph Crumbl location permanently closed",
-   "ts": "2026-12-03T11:23:00+00:00",
-   "url": "https://www.kq2.com/news/2026/12/03/st-joseph-crumbl-location-permanently-closed/"
+   "source": "News-Press NOW",
+   "text": "Fewer than five years after bringing its signature pink boxes and rotating menu of specialty cookies to St. Joseph, Crumbl has permanently closed its ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.EyBmwwzzL3QD7l8Rf9beWA&pid=News",
+   "title": "St. Joseph Crumbl closes amid nationwide wave of store closures",
+   "ts": "2026-12-04T09:55:00+00:00",
+   "url": "https://www.newspressnow.com/news/local_news/business/st-joseph-crumbl-closes-amid-nationwide-wave-of-store-closures/article_02552822-a779-49ca-874d-fe22c54a2177.html"
   },
-  "bi-9faef3ea": {
-   "age_h": 32.5,
-   "author": "Insomnia Cookies",
-   "id": "bi-9faef3ea",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Insomnia Cookies"
-   },
-   "platform": "News",
-   "source": "USA TODAY",
-   "text": "National Cookie Day is celebrated annually on Dec. 4. Several food brands, including Insomnia Cookies and Dunkin', are offering deals and new products for the holiday. Other companies like Gerber and ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.wcX0E_F_bLhL7ABaL2yD2g&pid=News",
-   "title": "National Cookie Day 2026: Best deals from Insomnia Cookies, Dunkin'",
-   "ts": "2026-12-02T09:46:00+00:00",
-   "url": "https://www.usatoday.com/story/entertainment/dining/2026/12/02/national-cookie-day-2026-deals-insomnia-cookies-crumbl-dunkin-free-donut-fridays-december-4/93039094007/"
-  },
-  "bi-c8f7e793": {
-   "age_h": 148.2,
+  "bi-ff69f5f0": {
+   "age_h": 38.6,
    "author": "Crumbl",
-   "id": "bi-c8f7e793",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Crumbl"
-   },
-   "platform": "News",
-   "source": "Inc.com on MSN",
-   "text": "Experts say the cookie chain’s rapid expansion and declining average store sales show the challenges of turning viral popularity into a sustainable business.",
-   "thumb": "http://www.bing.com/th?id=ONUT.iOVVH_hI7TOdyI3npYUIuw&pid=News",
-   "title": "A Crumbl franchise drew long lines. Less than 2 months later, it hit the market",
-   "ts": "2026-11-28T05:34:56+00:00",
-   "url": "https://www.msn.com/en-us/money/other/a-crumbl-franchise-drew-long-lines-less-than-2-months-later-it-hit-the-market/ar-AA2itmU5"
-  },
-  "bi-e7c00479": {
-   "age_h": 22.5,
-   "author": "Crumbl",
-   "id": "bi-e7c00479",
+   "id": "bi-ff69f5f0",
    "kind": "brand move",
    "metrics": {
     "brand": "Crumbl"
@@ -1854,10 +1855,10 @@
    "platform": "News",
    "source": "PennLive on MSN",
    "text": "The Harrisburg area’s first Crumbl Cookies has closed. A sign hanging on the door of the shop at 6416 Carlisle Pike in Silver Spring Township announces the closure. The news comes as several of the ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.du7KCFj-CQUdeu-Y95GQug&pid=News",
+   "thumb": "http://www.bing.com/th?id=ONUT.AZ1GnY3OxyIafVfZ_0JLNw&pid=News",
    "title": "Crumbl Cookies in central Pa. shuts doors amid closures",
    "ts": "2026-12-03T11:14:00+00:00",
-   "url": "https://www.msn.com/en-us/news/other/crumbl-cookies-in-central-pa-shuts-doors-amid-closures/ar-AA2iNIJy"
+   "url": "https://www.msn.com/en-us/money/general/crumbl-cookies-in-central-pa-shuts-doors-amid-closures/ar-AA2iNIJy"
   },
   "cal-b3ac2262": {
    "age_h": null,
@@ -1893,99 +1894,85 @@
    "ts": "",
    "url": ""
   },
-  "cal-edb37291": {
+  "cal-fc55739a": {
    "age_h": null,
    "author": "",
-   "id": "cal-edb37291",
+   "id": "cal-fc55739a",
    "kind": "occasion",
    "metrics": {
-    "days_away": 0,
-    "kind": "brand"
+    "days_away": 27,
+    "kind": "culture"
    },
    "platform": "Calendar",
    "source": "the US calendar",
-   "text": "Our biggest day: a free cookie with every box",
+   "text": "",
    "thumb": "",
-   "title": "National Cookie Day — 2026-12-04 (in 0 days)",
+   "title": "New Year's Eve — 2026-12-31 (in 27 days)",
    "ts": "",
    "url": ""
   },
-  "gt-bcc779af": {
-   "age_h": 1.2,
+  "gt-a0db8e1f": {
+   "age_h": 0.4,
    "author": "",
-   "id": "gt-bcc779af",
+   "id": "gt-a0db8e1f",
    "kind": "search",
    "metrics": {
-    "searches": "5000+"
+    "searches": "200+"
    },
    "platform": "Search",
    "source": "Google Trends (US)",
-   "text": "How the Trump Administration’s Plans Could Shake Up School Meals | Kraft Heinz CEO warns ultra-processed food crackdown could sweep up '70% or so of the grocery store'",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREp2n15ZJujm4ZL9HvVUZZRYzg3yU7ADzGDND6Rlpdvjpjhm4lWgVumLmz7AU",
-   "title": "Search spike: school",
-   "ts": "2026-12-04T00:30:00-08:00",
-   "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html"
+   "text": "Super El Niño Christmas Forecast: New Maps Show Best Snow Chances in US | December outlook: Does the cold and snow come in?",
+   "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVls-8EVoga3ZcrSW8lsM65_dKBkpGdwGuSZisKK1I27UB0Seb93PjCxduc",
+   "title": "Search spike: weather snow forecast",
+   "ts": "2026-12-04T17:30:00-08:00",
+   "url": "https://www.newsweek.com/el-nino-2026-forecast-weather-effect-white-christmas-snow-12794893"
   },
-  "nw-03e88cc4": {
-   "age_h": 23.7,
+  "nw-0ed87ea8": {
+   "age_h": 10.9,
    "author": "",
-   "id": "nw-03e88cc4",
-   "kind": "news",
-   "metrics": {},
-   "platform": "News",
-   "source": "GastroFun.net on MSN",
-   "text": "Pepperidge Farm is bringing back its Cookie Courier for National Cookie Day this Friday, and it’s a sweet one: you can send a free box of holiday cookies to someone you love, no purchase required. The ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.rSFKLeOAd7by0E7mBpQ88Q&pid=News",
-   "title": "Pepperidge Farm will let you send someone free holiday cookies on National Cookie Day",
-   "ts": "2026-12-03T10:02:00+00:00",
-   "url": "https://www.msn.com/en-us/news/other/pepperidge-farm-will-let-you-send-someone-free-holiday-cookies-on-national-cookie-day/ar-AA2iObNU"
-  },
-  "nw-0b85c058": {
-   "age_h": 20.7,
-   "author": "",
-   "id": "nw-0b85c058",
+   "id": "nw-0ed87ea8",
    "kind": "news",
    "metrics": {},
    "platform": "News",
    "source": "The Kitchn",
-   "text": "Searching for a last-minute holiday treat that everyone will love? Christmas bark to the rescue! It&#8217;s a salty-sweet classic that goes by many other names (like Christmas Crunch, Christmas Crackle, or Christmas Crack), but the baseline idea is usually the same: You pour a simple homemade caramel sauce over a layer",
-   "thumb": "https://cdn.apartmenttherapy.info/image/upload//tk/photo/2026/06-2026/2026-06-Christmas-Bark-RESHOOT/Christmas-Bark-RESHOOT-303-1",
-   "title": "Christmas Bark",
-   "ts": "2026-12-03T13:00:00+00:00",
-   "url": "https://www.thekitchn.com/easy-christmas-bark-recipe-23857295?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+   "text": "I&#8217;m a huge, huge fan of the combination of chocolate and peppermint. My favorite Girl Scout cookie is the Thin Mint, I always pick the mint and cookie combination when buying ice cream, and I love a grasshopper cocktail as an after-dinner treat. So it&#8217;s no surprise that when the holidays roll around and I&#",
+   "thumb": "https://cdn.apartmenttherapy.info/image/upload//tk/photo/2026/11-2026/2026-11-chocolate-pepperming-cookies/chocolate-pepperming-cookies-179",
+   "title": "Chocolate Peppermint Cookies",
+   "ts": "2026-12-04T15:00:00+00:00",
+   "url": "https://www.thekitchn.com/chocolate-peppermint-cookies-recipe-23851278?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
   },
-  "nw-128567e3": {
-   "age_h": 17.7,
+  "nw-1beb634e": {
+   "age_h": 8.4,
    "author": "",
-   "id": "nw-128567e3",
+   "id": "nw-1beb634e",
    "kind": "news",
    "metrics": {},
    "platform": "News",
-   "source": "The Kitchn",
-   "text": "And it looks like a piece of decor. READ MORE...",
-   "thumb": "https://cdn.apartmenttherapy.info/image/upload//at/house%20tours/2026/august/zach-m/tours-newyork-zach-m-26",
-   "title": "This $31 Roll-Up Drying Rack Is the Perfect Solution for Small Kitchens",
-   "ts": "2026-12-03T16:00:00+00:00",
-   "url": "https://www.thekitchn.com/aekenr-stone-dish-drying-mat-amazon-deal-december-2026-23857231?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+   "source": "Taste of Home",
+   "text": "Dolly's family recipe for raspberry thumbprint cookies is a delicious reminder that the Christmas classics rarely need improving. The post I Tried Dolly Parton&#8217;s Favorite Christmas Cookie Recipe, and It&#8217;s Everything a Christmas Cookie Should Be appeared first on Taste of Home.",
+   "thumb": "https://www.tasteofhome.com/wp-content/uploads/2026/12/TOHD26_Dolly-Parton-Cookies_Lindsay-Parrill_Dkedit_01.jpg?fit=700%2C1024",
+   "title": "I Tried Dolly Parton’s Favorite Christmas Cookie Recipe, and It’s Everything a Christmas Cookie Should Be",
+   "ts": "2026-12-04T17:28:50+00:00",
+   "url": "https://www.tasteofhome.com/article/dolly-parton-christmas-cookies/"
   },
-  "nw-2fc2a535": {
-   "age_h": 47.7,
+  "nw-3e908dcc": {
+   "age_h": 36.9,
    "author": "",
-   "id": "nw-2fc2a535",
+   "id": "nw-3e908dcc",
    "kind": "news",
    "metrics": {
     "flags": "launch"
    },
    "platform": "News",
-   "source": "Delish",
-   "text": "Peppermint mocha is back, along with brand new flavors.",
-   "thumb": "https://hips.hearstapps.com/hmg-prod/images/4434976d-d76a-4332-b1c6-bb03ff99110c.jpeg",
-   "title": "Dunkin’ Just Dropped A Ton Of New Holiday Drinks &amp; Treats—Here's The Full Lineup",
-   "ts": "2026-12-02T10:00:00+00:00",
-   "url": "https://www.delish.com/food-news/a74509183/dunkin-december-2026-holiday-menu/"
+   "source": "Nation's Restaurant News",
+   "text": "The Mexican fast-food chain brings India’s butter chicken to U.S. menus, showcased in a chalupa and quesadilla, while the Cheesy Double Decker Taco travels across the world.",
+   "thumb": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/blt5180243124c8985a/6b109a7a1311a719fe2c5634/Global_Taco_Exchange_Butter_Chicken_Chalupa_and_Quesadilla.jpg?width=720&quality=80&disable=upscale",
+   "title": "Taco Bell's first-ever Global Taco Exchange launches Dec. 10",
+   "ts": "2026-12-03T13:00:00+00:00",
+   "url": "https://www.nrn.com/quick-service/taco-bell-s-first-ever-global-taco-exchange-launches-dec-10"
   },
   "nw-42ca8137": {
-   "age_h": 16.7,
+   "age_h": 32.9,
    "author": "",
    "id": "nw-42ca8137",
    "kind": "news",
@@ -1998,22 +1985,22 @@
    "ts": "2026-12-03T17:00:00+00:00",
    "url": "https://www.bonappetit.com/story/good-for-you-holiday-cookies"
   },
-  "nw-43131781": {
-   "age_h": 35.6,
+  "nw-51e0825a": {
+   "age_h": 2.2,
    "author": "",
-   "id": "nw-43131781",
+   "id": "nw-51e0825a",
    "kind": "news",
    "metrics": {},
    "platform": "News",
-   "source": "Delish",
-   "text": "Here's how the cookies crumbled.",
-   "thumb": "https://hips.hearstapps.com/hmg-prod/images/1dbf76d6-1200-41c7-b8b5-6f45dec1ff35.jpg",
-   "title": "I Tried Every Tate’s Holiday Flavor &amp; This One Wins The Cookie Swap",
-   "ts": "2026-12-02T22:05:27+00:00",
-   "url": "https://www.delish.com/food-news/a74588789/tates-bake-shop-holiday-cookies-taste-test-ranking/"
+   "source": "Bon Appétit",
+   "text": "We tried Boarderie's holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.",
+   "thumb": "https://assets.bonappetit.com/photos/6b13266ba5eca5e807888ef6/master/pass/Boarderie%20dedicated.jpg",
+   "title": "Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged",
+   "ts": "2026-12-04T23:37:05+00:00",
+   "url": "https://www.bonappetit.com/story/boarderie-review"
   },
   "nw-5ed33d10": {
-   "age_h": 13.7,
+   "age_h": 29.8,
    "author": "",
    "id": "nw-5ed33d10",
    "kind": "news",
@@ -2027,7 +2014,7 @@
    "url": "https://www.fooddive.com/news/ultraprocessed-foods-definition-analysis-artificial-dyes/876332/"
   },
   "nw-72ca0f57": {
-   "age_h": 12.1,
+   "age_h": 28.2,
    "author": "",
    "id": "nw-72ca0f57",
    "kind": "news",
@@ -2042,8 +2029,24 @@
    "ts": "2026-12-03T21:37:51+00:00",
    "url": "https://www.nrn.com/quick-service/subway-launches-promotion-tied-to-marvel-rivals-video-game"
   },
+  "nw-76d1cb17": {
+   "age_h": 32.8,
+   "author": "",
+   "id": "nw-76d1cb17",
+   "kind": "news",
+   "metrics": {
+    "flags": "launch"
+   },
+   "platform": "News",
+   "source": "Nation's Restaurant News",
+   "text": "The renowned restaurateur tells NRN that private dining has been a “lifesaver.”",
+   "thumb": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/bltc748e3701004d29a/6b11a3925ab9c05a1141c72f/157A6806_(2).jpg?width=720&quality=80&disable=upscale",
+   "title": "Why Danny Meyer checks his restaurants’ private events data every morning",
+   "ts": "2026-12-03T17:00:48+00:00",
+   "url": "https://www.nrn.com/restaurant-insights/why-danny-meyer-checks-his-restaurants-private-events-data-every-morning"
+  },
   "nw-77199fbd": {
-   "age_h": 18.0,
+   "age_h": 34.1,
    "author": "",
    "id": "nw-77199fbd",
    "kind": "news",
@@ -2056,38 +2059,8 @@
    "ts": "2026-12-03T15:45:17+00:00",
    "url": "https://www.thekitchn.com/easiest-holiday-cookie-recipes-23856777?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
   },
-  "nw-8450c1ea": {
-   "age_h": 20.7,
-   "author": "",
-   "id": "nw-8450c1ea",
-   "kind": "news",
-   "metrics": {},
-   "platform": "News",
-   "source": "The Kitchn",
-   "text": "‘Tis the season. READ MORE...",
-   "thumb": "https://cdn.apartmenttherapy.info/image/upload//tk/photo/2025/11-2025/20205-11-Happiest-Cookies/2025-11-christmas-sugar-cookies/christmas-sugar-cookies-020_1",
-   "title": "This Is My Favorite Christmas Sugar Cookie Recipe — I Make It Every Year",
-   "ts": "2026-12-03T13:00:00+00:00",
-   "url": "https://www.thekitchn.com/best-christmas-sugar-cookie-recipe-23857299?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-  },
-  "nw-875319fe": {
-   "age_h": 19.0,
-   "author": "",
-   "id": "nw-875319fe",
-   "kind": "news",
-   "metrics": {
-    "flags": "launch"
-   },
-   "platform": "News",
-   "source": "The Kitchn",
-   "text": "Recently while perusing Amazon, I stumbled across the Customers&#8217; Most-Loved page, filled with all sorts of incredibly popular products. There are six different sections, including beauty, fashion, and outdoors. Naturally, I went straight for the home and kitchen section, where I found products from brands like Ni",
-   "thumb": "https://cdn.apartmenttherapy.info/image/upload//at/house%20tours/2022-11/Alex%20R/MH20221019-12-crop",
-   "title": "Amazon’s Hidden Most-Loved Section Includes Viral Kitchen Finds — These Are the 6 Best Deals (Up to 53% Off)",
-   "ts": "2026-12-03T14:45:00+00:00",
-   "url": "https://www.thekitchn.com/amazon-customers-most-loved-deals-2026-23856830?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-  },
   "nw-8a928778": {
-   "age_h": 17.6,
+   "age_h": 33.7,
    "author": "",
    "id": "nw-8a928778",
    "kind": "news",
@@ -2100,22 +2073,8 @@
    "ts": "2026-12-03T16:08:00+00:00",
    "url": "https://www.fooddive.com/news/ultraprocessed-foods-definition-proposal-rfk/876288/"
   },
-  "nw-a5267b91": {
-   "age_h": 36.6,
-   "author": "",
-   "id": "nw-a5267b91",
-   "kind": "news",
-   "metrics": {},
-   "platform": "News",
-   "source": "Bon Appétit",
-   "text": "Whether you’re looking for classic truffles, artisanal bonbons, or the gooiest chocolate chip cookies—we’ve got you covered.",
-   "thumb": "https://assets.bonappetit.com/photos/6acfa9be0467abcbd8a89b63/master/pass/Chocolate%20gift%20guide.jpg",
-   "title": "The Best Chocolate Gifts for a Sweet Little Treat (2026)",
-   "ts": "2026-12-02T21:05:46+00:00",
-   "url": "https://www.bonappetit.com/story/best-chocolate-gifts-2026"
-  },
   "nw-b4001b14": {
-   "age_h": 11.2,
+   "age_h": 27.3,
    "author": "",
    "id": "nw-b4001b14",
    "kind": "news",
@@ -2130,70 +2089,50 @@
    "ts": "2026-12-03T22:32:55+00:00",
    "url": "https://www.nrn.com/fast-casual/sweetgreen-launches-parks-and-recreation-collab-for-nbc-s-centennial"
   },
-  "nw-d0acac8b": {
-   "age_h": 34.0,
+  "nw-b75fb813": {
+   "age_h": 10.1,
    "author": "",
-   "id": "nw-d0acac8b",
+   "id": "nw-b75fb813",
    "kind": "news",
    "metrics": {},
    "platform": "News",
-   "source": "Bon Appétit",
-   "text": "Rich, creamy, and just a little bittersweet.",
-   "thumb": "https://assets.bonappetit.com/photos/57accdd1f1c801a1038bc794/master/pass/Hot-Chocolate-2-of-5.jpg",
-   "title": "BA’s Best Homemade Hot Chocolate",
-   "ts": "2026-12-02T23:44:43+00:00",
-   "url": "https://www.bonappetit.com/recipe/bas-best-hot-chocolate"
+   "source": "Food Dive",
+   "text": "Almost a third of surveyed U.S. households are changing what they eat and drink because somebody within their family uses the weight loss medication, Dunnhumby said.",
+   "thumb": "https://imgproxy.divecdn.com/biGg1HjAkuRgjrpc5jyu3-IlFrXpROMjqwlIP6O_gX8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyNDQyNTU3LmpwZw==.webp",
+   "title": "GLP-1s shift entire household spending toward fresh products, research finds",
+   "ts": "2026-12-04T15:45:00+00:00",
+   "url": "https://www.fooddive.com/news/glp-1s-shift-entire-household-spending-toward-fresh-products-research-find/876421/"
   },
-  "nw-d6a79ddd": {
-   "age_h": 35.6,
+  "nw-bb08f207": {
+   "age_h": 8.9,
    "author": "",
-   "id": "nw-d6a79ddd",
+   "id": "nw-bb08f207",
    "kind": "news",
    "metrics": {},
    "platform": "News",
-   "source": "Taste of Home",
-   "text": "KFC's new Dune meal brings bold flavors, a bright blue drink and one seriously delicious surprise to the menu. The post I Tried the KFC Dune Meal, and My Favorite Part Was Dessert appeared first on Taste of Home.",
-   "thumb": "https://www.tasteofhome.com/wp-content/uploads/2026/12/TOHD26_KFC-Dune-Meal_Hayley-Schueneman_Dkedit_02.jpg?fit=680%2C995",
-   "title": "I Tried the KFC Dune Meal, and My Favorite Part Was Dessert",
-   "ts": "2026-12-02T22:10:55+00:00",
-   "url": "https://www.tasteofhome.com/article/kfc-dune-meal-review/"
+   "source": "Delish",
+   "text": "",
+   "thumb": "https://hips.hearstapps.com/hmg-prod/images/99a3f55e-939c-456d-b160-afbd52610eed.jpg",
+   "title": "Hanukkah Lofthouse Cookies",
+   "ts": "2026-12-04T17:00:00+00:00",
+   "url": "https://www.delish.com/cooking/holiday-recipes/hanukkah/a74602737/hanukkah-lofthouse-cookies-recipe/"
   },
-  "oc-059001d3": {
-   "age_h": 76.7,
+  "nw-f10402ef": {
+   "age_h": 33.9,
    "author": "",
-   "id": "oc-059001d3",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-04",
-    "occasion": "Hanukkah"
-   },
+   "id": "nw-f10402ef",
+   "kind": "news",
+   "metrics": {},
    "platform": "News",
-   "source": "Parents on MSN",
-   "text": "Experts share their favorite strategies for shifting the focus from “What did I get?” to meaningful family traditions.",
-   "thumb": "http://www.bing.com/th?id=ONUT.A9tq8HaDEBlcvdcSgihBVQ&pid=News",
-   "title": "Want all 8 nights of Hanukkah to feel magical? Here’s how to keep the celebrations simple but meaningful",
-   "ts": "2026-12-01T05:03:00+00:00",
-   "url": "https://www.msn.com/en-us/lifestyle/parenting/want-all-8-nights-of-hanukkah-to-feel-magical-here-s-how-to-keep-the-celebrations-simple-but-meaningful/ar-AA2iCCMt"
-  },
-  "oc-084ed085": {
-   "age_h": 18.7,
-   "author": "",
-   "id": "oc-084ed085",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-04",
-    "occasion": "Hanukkah"
-   },
-   "platform": "News",
-   "source": "Dallas Morning News on MSN",
-   "text": "Find eight Hanukkah events across North Texas in 2026, from menorah lightings and concerts to family festivals in Dallas, Frisco and more.",
-   "thumb": "http://www.bing.com/th?id=ONUT.VGFBorB5F0GJhBwW6nhi2w&pid=News",
-   "title": "Eight Hanukkah events to celebrate in North Texas in 2026",
-   "ts": "2026-12-03T15:00:00+00:00",
-   "url": "https://www.msn.com/en-us/news/other/eight-hanukkah-events-to-celebrate-in-north-texas-in-2026/ar-AA2iORPS"
+   "source": "Town Square Delaware LIVE",
+   "text": "What began as a sweet idea by Bardea in 2025 has become a holiday tradition that extends well beyond the kitchen. The Giveback Box returns ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.Nrjxer0HZWQuFvbalwalJg&pid=News",
+   "title": "Holiday Cookies for a Cause",
+   "ts": "2026-12-03T16:00:00+00:00",
+   "url": "https://townsquaredelaware.com/holiday-cookies-for-a-cause/"
   },
   "oc-12c649f8": {
-   "age_h": 82.3,
+   "age_h": 98.5,
    "author": "",
    "id": "oc-12c649f8",
    "kind": "occasion news",
@@ -2209,60 +2148,25 @@
    "ts": "2026-11-30T23:24:00+00:00",
    "url": "https://abcnews.com/GMA/Culture/artists-performing-dick-clarks-new-years-rockin-eve/story?id=138559146"
   },
-  "oc-17e3dc02": {
-   "age_h": 78.9,
+  "oc-18823dfd": {
+   "age_h": 22.5,
    "author": "",
-   "id": "oc-17e3dc02",
+   "id": "oc-18823dfd",
    "kind": "occasion news",
    "metrics": {
-    "date": "2026-12-31",
-    "occasion": "New Year's Eve"
+    "date": "2026-12-04",
+    "occasion": "Hanukkah"
    },
    "platform": "News",
-   "source": "UPI",
-   "text": "Disney announced the lineup for Dick Clark's New Year's Rockin' Eve with Ryan Seacrest on Tuesday. SInger Rita Ora will co-host the Dec. 31 holiday program, which is airing live from New York on ABC ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.N7NkslvZxuxgmdmFLJ-saw&pid=News",
-   "title": "Bebe Rexha, Charlie Puth, Lainey Wilson set for New Year's Rockin' Eve",
-   "ts": "2026-12-01T02:49:00+00:00",
-   "url": "https://www.upi.com/Entertainment_News/Music/2026/12/01/dick-clarks-new-years-rockin-eve-with-ryan-seacrest-lineup/1461796138000/"
-  },
-  "oc-19e72734": {
-   "age_h": 88.6,
-   "author": "",
-   "id": "oc-19e72734",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-25",
-    "occasion": "Christmas Day"
-   },
-   "platform": "News",
-   "source": "Mashable",
-   "text": "Black Friday, Cyber Monday, and Cyber Week are the best times to buy our favorite Christmas gifts while they're on sale. Timothy Beck Werth is the Tech Editor at Mashable, where he leads coverage and ...",
-   "thumb": "https://helios-i.mashable.com/imagery/articles/01ZzKDTMDh3qWhSt4KCvGWu/hero-image.fill.size_1200x675.v1795865062.png",
-   "thumb_tried": "2026-12-04T09:44:11.134641+00:00",
-   "title": "We found the 101 best Christmas gifts of 2026 — and half of them are on sale for Cyber Week",
-   "ts": "2026-11-30T17:07:00+00:00",
-   "url": "https://mashable.com/tech/101-best-christmas-gifts-2026-black-friday"
-  },
-  "oc-20801994": {
-   "age_h": 69.7,
-   "author": "",
-   "id": "oc-20801994",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-26",
-    "occasion": "Kwanzaa"
-   },
-   "platform": "News",
-   "source": "PIX11 on MSN",
-   "text": "Editor’s note: the video is from a previous newscast BROOKLYN, N.Y. (PIX11) — Families are coming together in Brooklyn this holiday season to celebrate African and African American culture through ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.oKDa4X3zBUNKNbYT-cQrEg&pid=News",
-   "title": "NYC’s largest Kwanzaa festival returns this December: what to know",
-   "ts": "2026-12-01T12:04:49+00:00",
-   "url": "https://www.msn.com/en-us/news/other/nyc-s-largest-kwanzaa-festival-returns-this-december-what-to-know/ar-AA2iDYCO"
+   "source": "The Forward on MSN",
+   "text": "(JTA) — When Hanukkah begins this Friday night, roughly six out of seven American Jews will mark the occasion by lighting a menorah, according to a new Pew Research Center survey. The study released ...",
+   "thumb": "http://www.bing.com/th?id=ORMS.fae5bdd7b7d1a6059ca78cb0f4be6e2d&pid=News",
+   "title": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds",
+   "ts": "2026-12-04T03:23:53+00:00",
+   "url": "https://www.msn.com/en-us/news/other/94-of-us-jews-celebrate-hanukkah-a-third-mark-christmas-and-lots-eat-chinese-food-pew-finds/ar-AA2iRsHq"
   },
   "oc-236d6607": {
-   "age_h": 17.7,
+   "age_h": 33.9,
    "author": "",
    "id": "oc-236d6607",
    "kind": "occasion news",
@@ -2274,13 +2178,13 @@
    "source": "Yahoo",
    "text": "The survey, reported by The Times of Israel, found that 94% celebrate Hanukkah, 33% celebrate Christmas and 31% observe both holidays. Hanukkah begins at sundown Friday and runs through Dec. 12, ...",
    "thumb": "https://s.yimg.com/lo/mysterio/api/505bb3cd2fe8377e33d227af65181b8a4a22ee80ef44f91a9822cffda535c127/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsmax_809%2F6e549687029554c08375c52b0c2bd6a0.png",
-   "thumb_tried": "2026-12-04T09:44:11.134641+00:00",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
    "title": "Poll: 94 Percent of US Jews Celebrate Hanukkah, 33 Percent Mark Christmas",
    "ts": "2026-12-03T16:00:00+00:00",
    "url": "https://www.yahoo.com/news/us/articles/poll-94-percent-us-jews-022943256.html"
   },
   "oc-332f3778": {
-   "age_h": 32.7,
+   "age_h": 48.8,
    "author": "",
    "id": "oc-332f3778",
    "kind": "occasion news",
@@ -2297,7 +2201,7 @@
    "url": "https://www.vizaca.com/gifts/last-minute-christmas-gifts/"
   },
   "oc-383e816f": {
-   "age_h": 23.9,
+   "age_h": 40.0,
    "author": "",
    "id": "oc-383e816f",
    "kind": "occasion news",
@@ -2313,8 +2217,43 @@
    "ts": "2026-12-03T09:53:00+00:00",
    "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/"
   },
+  "oc-49fc0bd6": {
+   "age_h": 15.0,
+   "author": "",
+   "id": "oc-49fc0bd6",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-26",
+    "occasion": "Kwanzaa"
+   },
+   "platform": "News",
+   "source": "WTOC on MSN",
+   "text": "Savannah's annual Community Kwanzaa Celebration returns Dec. 27 with free fresh produce, live performances, local vendors and family-friendly activities.",
+   "thumb": "",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
+   "title": "Savannah community invited to free Kwanzaa celebration",
+   "ts": "2026-12-04T10:50:34+00:00",
+   "url": "https://www.msn.com/en-us/news/other/savannah-community-invited-to-free-kwanzaa-celebration/ar-AA2iSzLV"
+  },
+  "oc-4adb9936": {
+   "age_h": 18.7,
+   "author": "",
+   "id": "oc-4adb9936",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-31",
+    "occasion": "New Year's Eve"
+   },
+   "platform": "News",
+   "source": "Parade on MSN",
+   "text": "The California theme park is ringing in 2027 with DJ dance parties, hourly kid-friendly countdowns, and a midnight fireworks show on Dec. 31.",
+   "thumb": "http://www.bing.com/th?id=ONUT.jiFQ_C44eZfOTRvoXx0VaA&pid=News",
+   "title": "Six Flags reveals New Year’s Eve 2026 plans with late-night parties and midnight fireworks",
+   "ts": "2026-12-04T07:10:00+00:00",
+   "url": "https://www.msn.com/en-us/travel/general/six-flags-reveals-new-year-s-eve-2026-plans-with-late-night-parties-and-midnight-fireworks/ar-AA2iSFX4"
+  },
   "oc-5fa1d4c1": {
-   "age_h": 67.4,
+   "age_h": 83.5,
    "author": "",
    "id": "oc-5fa1d4c1",
    "kind": "occasion news",
@@ -2330,25 +2269,42 @@
    "ts": "2026-12-01T14:21:00+00:00",
    "url": "https://www.rollingstone.com/music/music-news/dick-clarks-new-years-rockin-eve-2027-lineup-1235667323/"
   },
-  "oc-98fa1dc7": {
-   "age_h": 16.7,
+  "oc-6cfc7f03": {
+   "age_h": 92.8,
    "author": "",
-   "id": "oc-98fa1dc7",
+   "id": "oc-6cfc7f03",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-26",
+    "occasion": "Kwanzaa"
+   },
+   "platform": "News",
+   "source": "The Clarion Ledger",
+   "text": "Winter 2026-27 brings major holidays in December, January and February. When are Christmas, Hanukkah, Kwanzaa? Plan family dinners, photos, shopping.",
+   "thumb": "http://www.bing.com/th?id=ONUT.tF5uLR88-dGDFrp5NI3sPQ&pid=News",
+   "title": "When Are Winter 2026-27 Holidays? Plan Your Family Calendar",
+   "ts": "2026-12-01T05:03:00+00:00",
+   "url": "https://www.clarionledger.com/videos/entertainment/2026/12/01/when-are-christmas-2026-and-super-bowl-2027-plan-your-family-calendar/93018815007/"
+  },
+  "oc-956051dd": {
+   "age_h": 14.9,
+   "author": "",
+   "id": "oc-956051dd",
    "kind": "occasion news",
    "metrics": {
     "date": "2026-12-04",
     "occasion": "Hanukkah"
    },
    "platform": "News",
-   "source": "The Jerusalem Post on MSN",
-   "text": "For Jews who don’t celebrate Christmas, the survey found that the holiday often comes with a familiar alternative to traditional Christmas festivities: Chinese food and a movie.",
-   "thumb": "http://www.bing.com/th?id=ONUT.BHErgLFwFjq-acXncvHpeQ&pid=News",
-   "title": "Vast majority of US Jews celebrate Hanukkah, one-third celebrate Christmas, survey finds",
-   "ts": "2026-12-03T17:01:54+00:00",
-   "url": "https://www.msn.com/en-gb/news/other/vast-majority-of-us-jews-celebrate-hanukkah-one-third-celebrate-christmas-survey-finds/ar-AA2iPbY4"
+   "source": "Parade on MSN",
+   "text": "From traditional chocolate and silver gelt to one big present on the final night, here is how Hanukkah gift-giving varies—and how the custom evolved.",
+   "thumb": "http://www.bing.com/th?id=ONUT.n7FlxAgRurwP4bGr8brXWw&pid=News",
+   "title": "Do Families Really Give Gifts on All 8 Nights of Hanukkah? Here's the Truth",
+   "ts": "2026-12-04T11:00:00+00:00",
+   "url": "https://www.msn.com/en-us/lifestyle/other/do-families-really-give-gifts-on-all-8-nights-of-hanukkah-here-s-the-truth/ar-AA2iT3HR"
   },
   "oc-9b76a7cb": {
-   "age_h": 23.8,
+   "age_h": 39.9,
    "author": "",
    "id": "oc-9b76a7cb",
    "kind": "occasion news",
@@ -2360,48 +2316,48 @@
    "source": "Pew Research Center",
    "text": "Many Jews will commemorate the holidays with extended family or friends (81%), donate to those in need (67%) or watch holiday movies (49%).",
    "thumb": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.03_JewsHolidays_featured.jpg?w=1200&h=628&crop=1",
-   "thumb_tried": "2026-12-04T09:44:11.134641+00:00",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
    "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
    "ts": "2026-12-03T09:57:00+00:00",
    "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/"
   },
-  "oc-a6daeae3": {
-   "age_h": 51.4,
+  "oc-aa847463": {
+   "age_h": 19.9,
    "author": "",
-   "id": "oc-a6daeae3",
+   "id": "oc-aa847463",
    "kind": "occasion news",
    "metrics": {
-    "date": "2026-12-31",
-    "occasion": "New Year's Eve"
+    "date": "2026-12-26",
+    "occasion": "Kwanzaa"
    },
    "platform": "News",
-   "source": "note",
-   "text": "Hello! I'm tanukichi7.Only a little bit of 2026 is left! Have you made your plans for this New Year's Eve yet?On the blog, I introduced the basic details (event overviews, pricing, deadlines, and ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.Y7A79c9ttNFg9tiWrH1aHg&pid=News",
-   "title": "Travel Agency Pro Reveals: The Complete Guide to New Year's Eve Countdown 2026-2027 | Timeline Model Itineraries, Double-Feature Plans, and How to Avoid Getting Stranded",
-   "ts": "2026-12-02T06:23:00+00:00",
-   "url": "https://note.com/ty0728/n/ndce04d0d0619?hl=en"
+   "source": "Hoodline",
+   "text": "A Ferguson arts nonprofit is throwing open the doors to its third annual Kwanzaa celebration this month, promising a free vendor fair, a hot dinner and a live stage show all in one afternoon and ...",
+   "thumb": "https://img.hoodline.com/2026/12/ferguson-nonprofit-throws-free-kwanzaa-festival-with-dinner-stage-show-food-drive.webp",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
+   "title": "Ferguson Nonprofit Throws Free Kwanzaa Festival With Dinner, Stage Show, Food Drive",
+   "ts": "2026-12-04T06:00:00+00:00",
+   "url": "https://hoodline.com/2026/12/ferguson-nonprofit-throws-free-kwanzaa-festival-with-dinner-stage-show-food-drive/"
   },
-  "oc-b2283040": {
-   "age_h": 9766.7,
+  "oc-ada9a75e": {
+   "age_h": 10.9,
    "author": "",
-   "id": "oc-b2283040",
+   "id": "oc-ada9a75e",
    "kind": "occasion news",
    "metrics": {
-    "date": "2026-12-25",
-    "occasion": "Christmas Day"
+    "date": "2026-12-04",
+    "occasion": "Hanukkah"
    },
    "platform": "News",
-   "source": "Yahoo Finance",
-   "text": "85% of survey respondents agree that real Christmas trees bring joy to everyone who sees and smells them. \"This year's survey shows that people treasure the unmistakable scent and the entire ...",
-   "thumb": "https://s.yimg.com/lo/mysterio/api/a9e7b14756a195a723163eec64199ef8fd9e0345620ff834c97462067f8560c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ff27661c9146f271b6b16910feb758e5c",
-   "thumb_tried": "2026-12-04T09:44:11.134641+00:00",
-   "title": "Survey: Shoppers Choose Real Christmas Trees for the Scent, the Experience, and the Joy",
-   "ts": "2025-10-23T11:00:00+00:00",
-   "url": "https://finance.yahoo.com/news/survey-shoppers-choose-real-christmas-180000693.html"
+   "source": "CBS News on MSN",
+   "text": "The first night of Hanukkah brought the community together across Philadelphia to mark the start of the eight-day Jewish festival of lights.",
+   "thumb": "/th?id=ORMS.ae426c2f5d54d10c59e5389bb84fdce2&pid=News",
+   "title": "Philadelphia families welcome 1st night of Hanukkah with menorah lighting, traditional foods",
+   "ts": "2026-12-04T14:57:04+00:00",
+   "url": "https://www.msn.com/en-us/news/other/philadelphia-families-welcome-1st-night-of-hanukkah-with-menorah-lighting-traditional-foods/ar-AA2iT9SN?ocid=BingNewsVerp"
   },
   "oc-bfcabe65": {
-   "age_h": 338.2,
+   "age_h": 354.3,
    "author": "",
    "id": "oc-bfcabe65",
    "kind": "occasion news",
@@ -2412,30 +2368,65 @@
    "platform": "News",
    "source": "insider.si.edu",
    "text": "The Smithsonian’s Anacostia Community Museum in Washington, D.C., will celebrate Kwanzaa with a week of free programs Saturday, Dec. 26, through Friday, Jan. 1, 2027. Each day’s program runs from noon ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.TIPmqzojyBA5NJy5zrf_qw&pid=News",
+   "thumb": "",
+   "thumb_tried": "2026-12-05T01:51:03.449028+00:00",
    "title": "Anacostia Community Museum Marks Nearly 50 Years of Kwanzaa Traditions With Weeklong Celebration of Storytelling, Music and Art",
    "ts": "2026-11-20T07:35:00+00:00",
    "url": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong"
   },
-  "oc-e889563a": {
-   "age_h": 74.3,
+  "oc-c42ec9d2": {
+   "age_h": 99.2,
    "author": "",
-   "id": "oc-e889563a",
+   "id": "oc-c42ec9d2",
    "kind": "occasion news",
    "metrics": {
-    "date": "2026-12-26",
-    "occasion": "Kwanzaa"
+    "date": "2026-12-31",
+    "occasion": "New Year's Eve"
    },
    "platform": "News",
-   "source": "Smithsonian Magazine",
-   "text": "This month at the museum, celebrate all seven days of Kwanzaa, learn to crochet wearable art, grow a winter windowsill garden and bring your children to Friday storytime. All programs are free and ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.Kw03UiQsiFNU-GJMHamzwg&pid=News",
-   "title": "Kwanzaa at the Anacostia Community Museum and More: Your December Guide to ACM",
-   "ts": "2026-12-01T07:24:00+00:00",
-   "url": "https://www.smithsonianmag.com/blogs/anacostia-community-museum/2026/12/01/kwanzaa-at-the-anacostia-community-museum-and-more-your-december-guide-to-acm/"
+   "source": "Deadline",
+   "text": "Lainey Wilson will headline this year's Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027, ABC and Dick Clark Productions announced today along with the rest of a line-up that will include ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.sIe1jl6NlHfKGZvlpbfqmw&pid=News",
+   "title": "Lainey Wilson To Headline ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’; Full Line-Up Revealed",
+   "ts": "2026-11-30T22:41:00+00:00",
+   "url": "https://deadline.com/2026/12/dick-clarks-new-years-rockin-eve-line-up-1237236890/"
+  },
+  "oc-c55bb1ae": {
+   "age_h": 67.1,
+   "author": "",
+   "id": "oc-c55bb1ae",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-25",
+    "occasion": "Christmas Day"
+   },
+   "platform": "News",
+   "source": "Daily Star on MSN",
+   "text": "The biggest Christmas debates have been revealed, with what to stream on TV topping the list ahead of whether Brussels sprouts belong on the menu and what time the kids should wake up.",
+   "thumb": "http://www.bing.com/th?id=ONUT.-iM796G265SJ11nItwzhuQ&pid=News",
+   "title": "Christmas TV arguments top family rows on Christmas Day – the full list revealed",
+   "ts": "2026-12-02T06:46:41+00:00",
+   "url": "https://www.msn.com/en-gb/news/other/christmas-tv-arguments-top-family-rows-on-christmas-day-the-full-list-revealed/ar-AA2iImNv"
+  },
+  "oc-d4cd7d05": {
+   "age_h": 13.1,
+   "author": "",
+   "id": "oc-d4cd7d05",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2026-12-04",
+    "occasion": "Hanukkah"
+   },
+   "platform": "News",
+   "source": "The Wall Street Journal on MSN",
+   "text": "Hanukkah food, merchandise and decor sales are small but growing, according to GlobalData. The problem has been making gifts that actually get the holiday and its imagery right.",
+   "thumb": "http://www.bing.com/th?id=ORMS.cca08aa7a050e4d508e52bb8f80e684f&pid=News",
+   "title": "Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.",
+   "ts": "2026-12-04T12:45:00+00:00",
+   "url": "https://www.msn.com/en-us/news/other/retailers-want-to-sell-more-hanukkah-gifts-they-need-to-stop-making-mistakes/ar-AA2iSP9m"
   },
   "oc-ef63cf67": {
-   "age_h": 19.2,
+   "age_h": 35.3,
    "author": "",
    "id": "oc-ef63cf67",
    "kind": "occasion news",
@@ -2454,45 +2445,45 @@
  },
  "locked_plays": [
   {
-   "angle": "Behind-the-counter packing run for night one Hanukkah dessert party boxes.",
-   "format": "tiktok",
-   "lane": "TikTok content",
-   "pic": "Sam",
-   "trend": "Hanukkah Eight-Night Gifting Window"
+   "angle": "Eleven-day shipping deadline countdown reminding gifters to secure guaranteed Christmas delivery.",
+   "format": "carousel",
+   "lane": "Website & Amazon",
+   "pic": "Mai",
+   "trend": "Eleven-Day Holiday Shipping Cutoff"
   },
   {
-   "angle": "Holiday Box of 12 pitched to NYC food editors as the ultimate cookie swap winner.",
-   "format": "pr_pitch",
+   "angle": "Curated Box of 6 positioned as the ultimate warm host treat.",
+   "format": "static",
    "lane": "Gifting",
    "pic": "Mai",
-   "trend": "Holiday Cookie Swap Taste Tests"
+   "trend": "Hanukkah Eight-Night Food Gifting"
   },
   {
-   "angle": "Sam browning 20 pounds of butter celebrating unapologetic holiday baking joy.",
+   "angle": "Contrasting industrial parbaked franchise trays with scratch-baked Brooklyn batch cookies.",
    "format": "reel",
    "lane": "Social media",
    "pic": "Sam",
-   "trend": "Food Media Rejects Diet Guilt"
+   "trend": "Franchise Bakery Closures Contrast Craft"
   }
  ],
  "memo": {
   "bullets": [
-   "National Cookie Day brings chain giveaways; we give one free counter cookie with every box today.",
-   "Hanukkah begins tonight with 94% celebrating; we push evening 12-boxes for family night one gatherings.",
-   "Holiday shipping cutoffs land in 11 days; we launch the $40 free shipping banner immediately."
+   "Bon Appétit drops guilt narratives while eleven-day shipping cutoffs compress gifting timelines across national media.",
+   "Crumbl closures in two states expose franchise fatigue as shoppers favor reliable local bakeries.",
+   "Push Holiday Box of 12 for Hanukkah and Christmas shipping cutoffs before December 15."
   ],
-  "headline": "National Cookie Day and Hanukkah launch the 11-day holiday shipping rush",
-  "priority_echo": "Capture holiday box gifting without discounts while highlighting single-shop small-batch quality over mass chains.",
-  "since_last_sweep": "Chains launched heavy National Cookie Day promos while Crumbl closed multiple regional franchise shops.",
+  "headline": "Holiday shipping window hits eleven days as food guilt vanishes",
+  "priority_echo": "Convert holiday gifting demand with boxed sets under our strict December 15 shipping cutoff.",
+  "since_last_sweep": "National Cookie Day discount buzz faded into an eleven-day countdown for holiday shipping delivery.",
   "top_actions": [
-   "Mai: Add an 11-day shipping countdown banner to the website today.",
-   "Sam: Post an evening TikTok for night one Hanukkah box delivery today.",
-   "Mai: Pitch Delish and NYC food desks on the holiday gift box Friday."
+   "Sam: Film unboxing video celebrating zero holiday eating guilt by Saturday.",
+   "Mai: Launch eleven-day shipping cutoff alert banner across storefront by Sunday.",
+   "Méline: Approve holiday corporate order cutoffs for Brooklyn courier batches by Monday."
   ]
  },
  "occasions": {
-  "generated_at": "2026-12-04T09:44:11.134641+00:00",
-  "headline": "Holiday hosting begins tonight with Hanukkah, while early Christmas shoppers plan gatherings and festive entertainment.",
+  "generated_at": "2026-12-05T01:51:03.449028+00:00",
+  "headline": "December celebrations begin with 94% Hanukkah observance as shoppers race against Christmas shipping cutoff dates.",
   "occasions": [
    {
     "colors": [
@@ -2501,40 +2492,48 @@
     ],
     "date": "2026-12-04",
     "evidence": [
-     "oc-084ed085",
-     "oc-98fa1dc7"
+     "oc-ada9a75e",
+     "oc-d4cd7d05",
+     "nw-bb08f207"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-236d6607",
-       "oc-9b76a7cb"
+       "oc-18823dfd",
+       "oc-236d6607"
       ],
-      "fact": "Pew Research Center reports 94% of US Jews celebrate Hanukkah, while 33% also mark Christmas culturally.",
+      "fact": "Pew Research finds 94% of US Jews celebrate Hanukkah, while 33% also observe Christmas culturally.",
       "kind": "Think"
      },
      {
       "evidence": [
        "oc-9b76a7cb"
       ],
-      "fact": "Pew Research Center finds 81% mark holidays with extended family or friends, and 67% donate to charity.",
+      "fact": "Pew reports 81% mark holidays with extended family or friends, and 67% donate to charity.",
       "kind": "Do"
      },
      {
       "evidence": [
-       "oc-059001d3"
+       "oc-d4cd7d05"
       ],
-      "fact": "Parents magazine reports families shift focus from gift lists to keeping the 8 nights simple and meaningful.",
-      "kind": "Feel"
+      "fact": "GlobalData notes Hanukkah retail gift and decor spending is small but growing across major outlets.",
+      "kind": "Buy"
+     },
+     {
+      "evidence": [
+       "nw-bb08f207"
+      ],
+      "fact": "Delish highlights home celebration food with recipes like festive blue-and-white Hanukkah Lofthouse cookies.",
+      "kind": "Post"
      }
     ],
     "key": "hanukkah",
-    "mood": "Families focus on shared meals, meaningful traditions, and simple gatherings over heavy gift pressure.",
+    "mood": "Festive and communal as families gather for menorah lightings and shared traditional meals across eight days.",
     "name": "Hanukkah",
     "note": "",
-    "our_move": "Mai features our 6-box and 12-box counter displays for Brooklyn family hosts gathering tonight.",
+    "our_move": "Mai stocks in-shop treat boxes and features blue-and-white festive packaging without making religious missteps.",
     "owner": "Mai",
-    "theme": "Tradition, community gatherings, and simple family rituals"
+    "theme": "Eight nights of family and light"
    },
    {
     "colors": [
@@ -2544,41 +2543,47 @@
     ],
     "date": "2026-12-25",
     "evidence": [
-     "nw-8450c1ea",
-     "oc-332f3778"
+     "oc-332f3778",
+     "nw-1beb634e",
+     "oc-c55bb1ae"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-b2283040"
+       "oc-383e816f"
       ],
-      "fact": "The Real Christmas Tree Board survey found 85% of respondents agree real trees bring joy.",
-      "kind": "Think"
+      "fact": "Pew Research finds 89% of Americans consider the holiday season joyful, while 70% describe it as peaceful.",
+      "kind": "Feel"
      },
      {
       "evidence": [
-       "oc-332f3778",
-       "oc-19e72734"
+       "oc-332f3778"
       ],
-      "fact": "Gift guides highlight 36 to 101 curated items as shoppers race against December shipping deadlines.",
+      "fact": "Gift roundups urge early purchasing, sorting recommendations strictly by delivery dates and shipping cutoffs.",
       "kind": "Buy"
      },
      {
       "evidence": [
-       "nw-8450c1ea",
-       "nw-0b85c058"
+       "oc-c55bb1ae"
       ],
-      "fact": "Home bakers lean into nostalgic treats, with The Kitchn sharing classic sugar cookie and bark recipes.",
+      "fact": "Daily Star reports what to watch on TV ranks as the top Christmas Day household disagreement.",
       "kind": "Do"
+     },
+     {
+      "evidence": [
+       "nw-1beb634e"
+      ],
+      "fact": "Taste of Home spotlights celebrity baking traditions, featuring Dolly Parton's classic raspberry thumbprint cookie recipe.",
+      "kind": "Post"
      }
     ],
     "key": "christmas",
-    "mood": "Shoppers balance cozy traditions with gift planning 21 days out, tracking shipping cutoffs and tree rituals.",
+    "mood": "Warm and joyful, yet hurried as shoppers count down shipping cutoffs and plan big family gatherings.",
     "name": "Christmas Day",
     "note": "",
-    "our_move": "Mai promotes December free shipping on boxes over $40 across web and Amazon for early gifters.",
+    "our_move": "Mai pushes December free shipping on boxes over $40 to capture early gift planners before cutoffs.",
     "owner": "Mai",
-    "theme": "Early prep, cozy gifting, and shared traditions"
+    "theme": "High-stakes gifting and home traditions"
    },
    {
     "colors": [
@@ -2588,39 +2593,40 @@
     ],
     "date": "2026-12-26",
     "evidence": [
-     "oc-20801994",
-     "oc-e889563a"
+     "oc-6cfc7f03",
+     "oc-383e816f"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-383e816f"
+       "oc-bfcabe65"
       ],
-      "fact": "Pew Research Center reports 89% of Americans describe holiday season as joyful, and 70% call it peaceful.",
-      "kind": "Feel"
-     },
-     {
-      "evidence": [
-       "oc-20801994"
-      ],
-      "fact": "NYC's largest Kwanzaa festival returns to Brooklyn this December, gathering local families for cultural celebration.",
+      "fact": "Smithsonian's Anacostia Community Museum hosts weeklong free public cultural programs marking nearly 50 years of tradition.",
       "kind": "Do"
      },
      {
       "evidence": [
-       "oc-bfcabe65"
+       "oc-aa847463",
+       "oc-49fc0bd6"
       ],
-      "fact": "Smithsonian Anacostia Community Museum marks nearly 50 years of Kwanzaa traditions with weeklong storytelling and music.",
+      "fact": "Ferguson and Savannah community celebrations center on mutual aid, free meals, and supporting neighborhood local vendors.",
+      "kind": "Feel"
+     },
+     {
+      "evidence": [
+       "oc-6cfc7f03"
+      ],
+      "fact": "The Clarion Ledger notes families structure winter calendars around shared dinners and cultural milestone dates.",
       "kind": "Think"
      }
     ],
     "key": "kwanzaa",
-    "mood": "Celebrants seek community spaces, storytelling, and heritage celebrations centered on unity and collective culture.",
+    "mood": "Uplifting and community-focused, centered around local cultural gatherings, shared meals, and honoring heritage across seven days.",
     "name": "Kwanzaa",
     "note": "",
-    "our_move": "Sam covers local Brooklyn festival energy on TikTok and welcomes neighborhood event visitors into the shop.",
+    "our_move": "Sam highlights community gathering and gifting angles without co-opting cultural symbols or traditions we do not own.",
     "owner": "Sam",
-    "theme": "Culture, community unity, and local Brooklyn heritage"
+    "theme": "Community unity and cultural heritage"
    },
    {
     "colors": [
@@ -2630,40 +2636,41 @@
     ],
     "date": "2026-12-31",
     "evidence": [
+     "oc-ef63cf67",
      "oc-5fa1d4c1",
-     "oc-ef63cf67"
+     "oc-4adb9936"
     ],
     "insights": [
      {
       "evidence": [
        "oc-ef63cf67"
       ],
-      "fact": "Inside the Magic reports Magic Kingdom became the first Disney park to sell out NYE tickets.",
+      "fact": "Disney's Magic Kingdom officially became the first theme park to completely sell out single-day tickets for December 31.",
       "kind": "Do"
      },
      {
       "evidence": [
-       "oc-5fa1d4c1",
-       "oc-12c649f8"
+       "oc-4adb9936"
       ],
-      "fact": "ABC and Rolling Stone report Lainey Wilson, Raye, and Shaboozey join Dick Clark's New Year's Rockin' Eve.",
-      "kind": "Post"
+      "fact": "Six Flags structures New Year events around family needs, offering hourly kid-friendly daytime countdowns before midnight.",
+      "kind": "Think"
      },
      {
       "evidence": [
-       "oc-a6daeae3"
+       "oc-5fa1d4c1",
+       "oc-c42ec9d2"
       ],
-      "fact": "Travel guides and ticket platforms report rapid bookings for countdown timeline model itineraries and venue celebrations.",
-      "kind": "Buy"
+      "fact": "National broadcasts build buzz around performer lineups, including Lainey Wilson and Shaboozey for Rockin' Eve.",
+      "kind": "Post"
      }
     ],
     "key": "newyear",
-    "mood": "Audiences anticipate high-energy concert broadcasts, ticket sell-outs, and travel plans to close out 2026.",
+    "mood": "High-energy and celebratory, balancing destination ticket sell-outs with all-ages daytime celebrations and music broadcasts at home.",
     "name": "New Year's Eve",
     "note": "",
-    "our_move": "Sam films party cookie platters paired with sparkling drinks for late December host prep.",
+    "our_move": "Sam films a midnight party cookie platter concept to position cookie boxes for New Year gatherings.",
     "owner": "Sam",
-    "theme": "Live entertainment, travel itineraries, and countdown parties"
+    "theme": "Countdown spectacles and family parties"
    }
   ]
  },
@@ -3745,10 +3752,12 @@
      "id": "cal-edb37291"
     }
    ],
+   "retired_at": "2026-12-05T01:51:03.449028+00:00",
+   "retired_reason": "National Cookie Day peaked December 4; pivot content to holiday shipping cutoffs.",
    "size": "S",
    "slot": "morning",
    "slug": "cookie-day-baking-tour",
-   "status": "new",
+   "status": "retired",
    "tactics": [
     "Post on TikTok by 08:00 AM.",
     "Tag the Brooklyn shop location.",
@@ -3810,182 +3819,232 @@
    "title": "Holiday Shipping Cutoff Countdown Banner",
    "trend_id": "mail-order-cookie-guides",
    "why_now": "Holiday shipping cutoff is December 15, leaving 11 days to secure on-time delivery."
+  },
+  {
+   "approach": [
+    "Close-up shot of foaming butter browning dark in our Brooklyn kitchen.",
+    "Pouring butter over chocolate chunks with the Bon Appétit headline on screen.",
+    "Pulling a fresh hot batch straight from the shop oven rack.",
+    "Breaking a thick cookie apart to show melting chocolate and flaky salt."
+   ],
+   "brand_relevance": "We bake brown butter cookies with real butter and zero excuses for weekend treat seekers.",
+   "caption": "Bon Appétit made it official: holiday cookies need no excuses. We brown the butter until it smells like toasted hazelnuts and pack four ounces of chocolate into every single one. Stop apologizing and eat the cookie. Fresh trays coming out of the Brooklyn oven all weekend.",
+   "created_at": "2026-12-05T01:51:03.449028+00:00",
+   "cta": "Taste fresh brown butter cookies at our Brooklyn shop this weekend.",
+   "doc": {
+    "body": "",
+    "title": "",
+    "to": ""
+   },
+   "due": "2026-12-05",
+   "format": "tiktok",
+   "funnel": "Awareness",
+   "hashtags": [
+    "#brooklynbakery",
+    "#brownbutter",
+    "#chocolatechipcookies",
+    "#holidaybaking",
+    "#freshcookies"
+   ],
+   "hooks": [
+    "Bon Appétit said holiday cookies need zero apologies, so we browned extra butter.",
+    "Four ounces of Brooklyn brown butter chocolate chip with zero holiday apologies.",
+    "The food world finally agreed: stop apologizing for eating real holiday butter."
+   ],
+   "id": "1205-s-no-apologies-brown-butter-ti",
+   "kpi": "Reach 25,000 TikTok views and drive profile visits to shop location.",
+   "lane": "TikTok content",
+   "message": "Hey Sam, food media is finally celebrating real butter cookies without holiday apologies. Please film this TikTok showing our brown butter bake due Saturday.",
+   "pic": "Sam",
+   "references": [
+    {
+     "borrow": "Borrow the unapologetic headline hook celebrating holiday cookies without excuses.",
+     "id": "nw-42ca8137"
+    }
+   ],
+   "size": "S",
+   "slot": "morning",
+   "slug": "no-apologies-brown-butter-tiktok",
+   "status": "new",
+   "tactics": [
+    "Film Saturday morning during the first oven run for optimal morning natural lighting.",
+    "Add trending lo-fi kitchen audio underneath natural baking counter crackles and pans.",
+    "Pin comment directing viewers to grab brown butter cookies at the Brooklyn shop."
+   ],
+   "title": "No Apologies Brown Butter Cookie Drop",
+   "trend_id": "food-media-guilt-rejection",
+   "why_now": "Bon Appétit rejected cookie guilt while holiday shipping deadlines approach in 11 days."
   }
  ],
  "questions": {
-  "chai": "Chai: Should our press pitches explicitly reference Crumbl store closures to underline our single-shop quality?",
-  "coca": "Coca: Should we prioritize local Brooklyn delivery or national shipping cutoff alerts first this week?",
-  "espresso": "Espresso: Would you like Hanukkah social coverage across all eight nights or focused on weekend hosting?",
-  "latte": "Latte: Are counter customers asking for custom Hanukkah ribbon packaging on boxes of 12 this week?",
-  "matcha": "Matcha: Do we want to treat National Cookie Day primarily as a foot-traffic event or an online conversion driver?",
-  "mocha": "Mocha: When paid campaigns reactivate, should we prioritize conversion retargeting around the December 15 shipping cutoff?",
-  "tonic": "Tonic: Can Sam film behind-the-counter butter browning today without delaying the National Cookie Day TikTok?"
+  "chai": "Chai: Should we introduce a limited weekend drop to counter Insomnia's 24-hour stunts?",
+  "coca": "Coca: Should we prioritize Holiday Box of 12 corporate orders or domestic gifting?",
+  "espresso": "Espresso: Do you want to lean aggressively into Bon Appétit's anti-guilt stance?",
+  "latte": "Latte: What feedback are Brooklyn counter customers giving on the Snickerdoodle flavor?",
+  "matcha": "Matcha: Should we mark all post-December 15 shipping trends as Skip next week?",
+  "mocha": "Mocha: When Mocha reactivates, will we run paid cut-off ads on Meta?",
+  "tonic": "Tonic: Does Mai need additional freelance packaging support for the December 15 crunch?"
  },
  "radar": {
   "creator_brief": {
-   "concept": "The Eight-Night Hanukkah Cookie Drop",
-   "creator": "NYC-based Jewish lifestyle and food creator hosting family Hanukkah dinners",
-   "deliverable": "1x TikTok unboxing our 12-cookie box for family candle lighting dessert",
-   "hook": "Forget chocolate gelt: here is what we are actually eating tonight."
+   "concept": "The Guilt-Free Holiday Host",
+   "creator": "Brooklyn lifestyle creator who loves entertaining friends with real food",
+   "deliverable": "1x TikTok unboxing a Sunday Cookie 12-pack directly onto a vintage party platter",
+   "hook": "Never apologize for bringing real butter to the holiday party."
   },
-  "generated_at": "2026-12-04T09:44:11.134641+00:00",
-  "headline": "National Cookie Day and Hanukkah launch holiday gifting while an 11-day shipping countdown starts today.",
+  "generated_at": "2026-12-05T01:51:03.449028+00:00",
+  "headline": "Holiday food culture rejects diet guilt while shipping deadlines compress gifting windows to eleven days.",
   "moves": [
    {
-    "area": "Our category",
+    "area": "Cultural events",
     "evidence": [
-     "nw-03e88cc4",
-     "bi-5366c202",
-     "cal-edb37291"
+     "nw-42ca8137"
     ],
-    "happened": "National Cookie Day brings free cookie promos from Pepperidge Farm, Insomnia, and Dunkin across the country today.",
+    "happened": "Bon Appétit published a manifesto urging readers to celebrate holiday cookies without guilt or nutritional apologies.",
     "heat": "now",
-    "owner": "Mai",
-    "proof": "Major chain promos active nationwide on December 4.",
-    "relevance": 10,
-    "steal": "Add a free counter cookie to every box order packed in shop and online today.",
-    "title": "National Cookie Day triggers massive competitor giveaways",
-    "why_us": "We never discount cookies, but standing brief allows one free cookie with every box sold today."
+    "owner": "Sam",
+    "proof": "Editorial published 33 hours ago across major food channels.",
+    "relevance": 9,
+    "steal": "Film Sam packing boxes while declaring December calories officially off the record.",
+    "title": "Food media officially abandons holiday eating guilt",
+    "why_us": "Validates our uncompromised, full-butter bakery philosophy against sterile wellness snacks."
    },
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-98fa1dc7",
-     "oc-236d6607",
-     "cal-b3ac2262"
-    ],
-    "happened": "Hanukkah begins at sundown today, opening an eight-night festive window of family visits, gift exchanges, and communal treats.",
-    "heat": "now",
-    "owner": "Sam",
-    "proof": "94% of American Jews celebrate according to Pew Research.",
-    "relevance": 9,
-    "steal": "Post evening TikTok featuring 12-cookie party boxes delivered fresh for night one festivities.",
-    "title": "Hanukkah begins tonight opening eight-night gifting window",
-    "why_us": "Brooklyn locals need premium gift boxes of 6 and 12 for host visits across eight nights."
-   },
-   {
-    "area": "Search spikes",
-    "evidence": [
      "oc-332f3778",
      "cal-d8795414"
     ],
-    "happened": "Holiday gift roundups are ranking presents by delivery window, warning buyers of December carrier cutoffs.",
+    "happened": "National gift guides began publishing strict shipping cutoffs, advising shoppers to order holiday food packages immediately.",
     "heat": "this week",
     "owner": "Mai",
-    "proof": "Holiday shipping cutoff is 11 days away on Dec 15.",
+    "proof": "December 15 shipping cutoff is exactly 11 days away.",
     "relevance": 9,
-    "steal": "Add a prominent 11-day countdown timer to website header pushing box orders over $40.",
-    "title": "Holiday gift guides trigger early shipping countdown",
-    "why_us": "Our free December shipping on boxes over $40 answers buyer panic before deadlines close."
+    "steal": "Add an urgent delivery countdown banner across our website and social bios.",
+    "title": "Holiday shipping countdown starts at eleven days left",
+    "why_us": "December free shipping on boxes over $40 converts organized, early gift planners."
    },
    {
-    "area": "Pop culture",
+    "area": "Our category",
     "evidence": [
-     "nw-42ca8137"
+     "bi-f7b7d88f",
+     "bi-ff69f5f0"
     ],
-    "happened": "Bon Appétit published an essay urging holiday food lovers to celebrate real baked treats without apology or diet shame.",
+    "happened": "Crumbl permanently closed multiple locations across Pennsylvania and Missouri following declining average store revenues.",
     "heat": "this week",
     "owner": "Sam",
-    "proof": "Published by Bon Appétit 17 hours ago.",
+    "proof": "At least 2 regional closures reported in 40 hours.",
     "relevance": 8,
-    "steal": "Film Sam behind the counter celebrating heavy butter batches without apologies.",
-    "title": "Food media rejects holiday eating guilt",
-    "why_us": "We bake small-batch treats with real butter and refuse to make fake health claims."
+    "steal": "Post behind-the-counter batch baking footage emphasizing small-batch Brooklyn pride.",
+    "title": "National cookie chain closures highlight overexpansion fatigue",
+    "why_us": "Cookie fans are fatigued by gimmick drops and seek authentic local craftsmanship."
+   },
+   {
+    "area": "Cultural events",
+    "evidence": [
+     "oc-d4cd7d05",
+     "oc-956051dd"
+    ],
+    "happened": "The Wall Street Journal reported Hanukkah food gifting is growing rapidly as families seek meaningful alternatives to generic presents.",
+    "heat": "now",
+    "owner": "Mai",
+    "proof": "Hanukkah started Dec 4; 94% of US Jews celebrate.",
+    "relevance": 8,
+    "steal": "Promote curated variety boxes with custom gift notes for holiday party hosts.",
+    "title": "Hanukkah gifting opens demand for curated food boxes",
+    "why_us": "Our 12-cookie gift box perfectly suits eight nights of shared family hosting."
    }
   ],
   "signals": [
    {
-    "area": "Our category",
+    "area": "Cultural events",
     "evidence": [
-     "bi-e7c00479",
-     "bi-67a02915"
+     "oc-383e816f"
     ],
-    "heat": "this week",
-    "line": "Stores shutter in Pennsylvania and Missouri amid slowing expansion and traffic drops.",
-    "name": "Crumbl closes regional franchise locations",
+    "heat": "watch",
+    "line": "89% of Americans view the holiday season as joyful, favoring celebration over stress.",
+    "name": "Pew holiday sentiment study",
     "relevance": 6
    },
    {
     "area": "Our category",
     "evidence": [
-     "bi-5366c202"
+     "nw-0ed87ea8"
     ],
-    "heat": "now",
-    "line": "Late-night chain launches filled brown sugar cookie for National Cookie Day.",
-    "name": "Insomnia debuts Chocolate Meltdown cookie",
+    "heat": "this week",
+    "line": "Food outlets name mint chocolate the definitive holiday flavor profile of December.",
+    "name": "Chocolate peppermint seasonal surge",
+    "relevance": 8
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "nw-b75fb813"
+    ],
+    "heat": "watch",
+    "line": "33% of households alter spending to prioritize fresh, high-quality sweet treats.",
+    "name": "Household GLP-1 grocery shifts",
+    "relevance": 7
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "nw-8a928778"
+    ],
+    "heat": "watch",
+    "line": "Federal ingredient guidelines highlight simple scratch baking over industrial factory snacks.",
+    "name": "Ultraprocessed food definition release",
+    "relevance": 7
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "nw-51e0825a"
+    ],
+    "heat": "this week",
+    "line": "Boarderie and caterers see high demand for pre-built food boards that simplify hosting.",
+    "name": "Turnkey holiday party platters",
     "relevance": 7
    },
    {
     "area": "Search spikes",
     "evidence": [
-     "nw-8a928778",
-     "nw-5ed33d10"
-    ],
-    "heat": "watch",
-    "line": "Federal agencies clarify ingredient definitions as packaged food giants push back.",
-    "name": "Ultraprocessed food federal rules spark confusion",
-    "relevance": 5
-   },
-   {
-    "area": "Pop culture",
-    "evidence": [
-     "nw-b4001b14"
-    ],
-    "heat": "watch",
-    "line": "Four character-themed wraps debut for NBC centennial available through December 11.",
-    "name": "Sweetgreen launches Parks and Rec wraps",
-    "relevance": 4
-   },
-   {
-    "area": "Fashion & style",
-    "evidence": [
-     "bi-25ee908c"
+     "gt-a0db8e1f"
     ],
     "heat": "this week",
-    "line": "Peanuts partnership returns with four new holiday cookie flavors after selling out.",
-    "name": "Milk Bar brings Snoopy collectible tins",
+    "line": "December snowfall searches rise nationwide, sparking indoor cozy comfort food cravings.",
+    "name": "Winter snowstorm forecast searches",
     "relevance": 6
    },
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-20801994"
+     "nw-f10402ef"
     ],
-    "heat": "watch",
-    "line": "Brooklyn community center organizes weeklong arts, storytelling, and music festival.",
-    "name": "NYC largest Kwanzaa festival returns",
-    "relevance": 5
-   },
-   {
-    "area": "Viral social",
-    "evidence": [
-     "nw-128567e3",
-     "nw-875319fe"
-    ],
-    "heat": "watch",
-    "line": "Space-saving $31 kitchen gadget gains traction on Amazon most-loved gift feeds.",
-    "name": "Drying rack goes viral on Amazon",
-    "relevance": 3
+    "heat": "this week",
+    "line": "Local bakeries launch charitable boxes, showing holiday customers love community support.",
+    "name": "Bakery charity giveback boxes",
+    "relevance": 7
    },
    {
     "area": "Our category",
     "evidence": [
-     "nw-43131781"
+     "nw-bb08f207"
     ],
-    "heat": "watch",
-    "line": "Delish judges consumer cookie swap lineup highlighting seasonal grocery flavors.",
-    "name": "Tate Bake Shop holiday swap picks",
-    "relevance": 5
+    "heat": "now",
+    "line": "Food media features festive scratch baking for 8-night family gatherings.",
+    "name": "Hanukkah celebratory baked goods",
+    "relevance": 8
    },
    {
-    "area": "Our category",
+    "area": "Cultural events",
     "evidence": [
-     "bi-1bb43d74"
+     "nw-76d1cb17"
     ],
-    "heat": "watch",
-    "line": "Famous NYC bakery plans first Austin location, expanding beyond East Coast footprint.",
-    "name": "Levain Bakery teases Texas expansion",
-    "relevance": 5
+    "heat": "this week",
+    "line": "Hospitality leaders report record private party reservations across December.",
+    "name": "Private holiday party dining boom",
+    "relevance": 6
    },
    {
     "area": "Hashtags",
@@ -3993,88 +4052,72 @@
      "nw-77199fbd"
     ],
     "heat": "this week",
-    "line": "Use tag to showcase packed 12-cookie boxes with crinkle paper and wax seals.",
+    "line": "Use on TikTok packing clips to highlight our 12-cookie holiday assortment.",
     "name": "#HolidayCookieBox",
     "relevance": 8
    },
    {
-    "area": "Cultural events",
+    "area": "Hashtags",
     "evidence": [
-     "oc-5fa1d4c1",
-     "oc-17e3dc02"
+     "nw-42ca8137"
     ],
-    "heat": "watch",
-    "line": "Times Square broadcast confirms Lainey Wilson and Charlie Puth performances.",
-    "name": "Dick Clark New Year lineup revealed",
-    "relevance": 4
-   },
-   {
-    "area": "Pop culture",
-    "evidence": [
-     "nw-d0acac8b"
-    ],
-    "heat": "this week",
-    "line": "Food publications feature rich bittersweet hot chocolate recipes for winter entertaining.",
-    "name": "Homemade hot chocolate recipes surge",
-    "relevance": 6
+    "heat": "now",
+    "line": "Tag behind-the-scenes shop prep footage celebrating butter, brown sugar, and indulgence.",
+    "name": "#HolidayBakingMood",
+    "relevance": 9
    }
   ],
   "skip": [
    {
-    "name": "Fast food movie meal tie-ins",
-    "why": "Fast-food cinematic promotions like KFC Dune meals dilute our premium Brooklyn bakery identity."
+    "name": "Taco Bell butter chicken stunt",
+    "why": "Fast-food global fusion hype contradicts our small-batch Brooklyn baking identity."
    },
    {
-    "name": "Mass retail holiday cookie trays",
-    "why": "Industrial supermarket cookie boxes compete on volume and price rather than small-batch craftsmanship."
+    "name": "Subway video game tie-in",
+    "why": "Gaming avatar promotions have zero relevance to thoughtful holiday dessert buyers."
    },
    {
-    "name": "Raw milk TikTok controversy",
-    "why": "Unregulated dairy debates carry food safety hazards that contradict our certified commercial kitchen standards."
+    "name": "Times Square NYE concert lineups",
+    "why": "Broad entertainment announcements do not drive local counter visits or gift orders."
    }
   ],
   "watch": [
    {
     "direction": "rising",
-    "line": "FDA moves forward on UPF definitions while food brands contest ingredient standards.",
-    "name": "Federal ultraprocessed food definition"
+    "line": "New definitions increase customer scrutiny on artificial additives and shelf stabilizers.",
+    "name": "Federal ultraprocessed food standards"
+   },
+   {
+    "direction": "rising",
+    "line": "One in three households now shifts budgets toward fresh, unprocessed foods.",
+    "name": "GLP-1 household grocery changes"
+   },
+   {
+    "direction": "rising",
+    "line": "Cold weather maps keep families home, driving weekend comfort food consumption.",
+    "name": "Winter storm travel search spikes"
    },
    {
     "direction": "fading",
-    "line": "Multiple franchise units close in Pennsylvania and Missouri as rapid expansion slows.",
-    "name": "Crumbl retail store closures"
-   },
-   {
-    "direction": "rising",
-    "line": "Snoopy holiday tins sell out, signaling sustained consumer interest in collectible packaging.",
-    "name": "Milk Bar nostalgic character collabs"
-   },
-   {
-    "direction": "rising",
-    "line": "Broadcast performer rosters drop as consumers begin planning end-of-year gatherings.",
-    "name": "Times Square NYE concert lineups"
-   },
-   {
-    "direction": "rising",
-    "line": "NYC cultural center announces 50th annual heritage programming starting December 26.",
-    "name": "Brooklyn Kwanzaa festival preparations"
+    "line": "Discount freebies peaked yesterday; shoppers now return to premium holiday gifting.",
+    "name": "National Cookie Day giveaway frenzy"
    }
   ],
   "week": [
-   "Sat · Hanukkah weekend gatherings · Sam shares 12-pack unboxing for weekend dinner hosts.",
-   "Sun · Sunday fresh batch ritual · Sam films counter rush for warm salted chocolate chip.",
-   "Mon · Corporate gift ordering peak · Mai targets office heroes with 6-box corporate bundles.",
-   "Tue · Shipping deadline one-week alert · Mai triggers email blast highlighting free shipping over $40.",
-   "Wed · Midweek holiday fatigue · Sam drops cozy afternoon cookie and hot coffee pairing reel.",
-   "Thu · Holiday party prep spikes · Mai opens in-shop pre-orders for weekend party platters.",
-   "Fri · Four days to shipping cutoff · Mai posts final nationwide shipping countdown across channels."
+   "Sun · Winter snow searches spike · Film cozy counter clips pairing warm cookies with drip coffee.",
+   "Mon · Hanukkah mid-week gatherings · Promote same-day Brooklyn courier delivery for family dessert hosting.",
+   "Tue · Ultraprocessed ingredient headlines · Post our simple five-ingredient dough recipe to TikTok.",
+   "Wed · Last-minute gift guides publish · Feature the 12-cookie holiday assortment on Instagram stories.",
+   "Thu · Weekend party planning begins · Market cookie boxes as hassle-free host gifts for Friday dinners.",
+   "Fri · Shipping cutoff T-minus 4 days · Run email blast reminding customers of December 15 shipping deadline.",
+   "Sat · Brooklyn weekend shopping rush · Offer warm chocolate chip cookie samples to counter shoppers."
   ]
  },
  "report_attempts": {
   "morning:2026-11-25": 1
  },
  "reports": {
-  "morning": "2026-12-04T09:44:11.134641+00:00"
+  "morning": "2026-12-05T01:51:03.449028+00:00"
  },
  "runs": [
   {
@@ -6836,6 +6879,75 @@
     "studio_failed": [],
     "usd": 0.0
    }
+  },
+  {
+   "at": "2026-12-05T01:51:03.449028+00:00",
+   "new_plays": 1,
+   "signals": 170,
+   "slot": "morning",
+   "usage": {
+    "board": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "high",
+     "input": 19384,
+     "model": "gemini-flash-latest",
+     "output": 3207,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "brands": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 4304,
+     "model": "gemini-flash-latest",
+     "output": 829,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "free": true,
+    "occasions": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 7261,
+     "model": "gemini-flash-latest",
+     "output": 1412,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "provider": "gemini",
+    "radar": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 15906,
+     "model": "gemini-flash-latest",
+     "output": 2292,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "studio": [
+     {
+      "cache_read": 0,
+      "cache_write": 0,
+      "effort": "medium",
+      "input": 3153,
+      "model": "gemini-flash-latest",
+      "output": 584,
+      "provider": "gemini",
+      "repaired": 0,
+      "usd": 0.0
+     }
+    ],
+    "studio_failed": [],
+    "usd": 0.0
+   }
   }
  ],
  "scouts": {
@@ -6849,22 +6961,22 @@
    "count": 10,
    "note": "",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "news": {
-   "count": 98,
+   "count": 104,
    "note": "",
    "ok": true,
    "seconds": 2.0
   },
   "occasions": {
-   "count": 34,
+   "count": 35,
    "note": "Hanukkah, Christmas Day, Kwanzaa, New Year's Eve",
    "ok": true,
-   "seconds": 14.9
+   "seconds": 15.0
   },
   "rivals": {
-   "count": 10,
+   "count": 13,
    "note": "",
    "ok": true,
    "seconds": 7.5
@@ -6879,35 +6991,35 @@
  "slot": "morning",
  "staff": {
   "chai": {
-   "learned": "Chai: There was no huddle with Méline this cycle.",
-   "status": "Chai: Logging Crumbl regional store closures and Insomnia launches."
+   "learned": "Chai: No huddle held; cataloged Crumbl Midwest shutdowns and Insomnia promos.",
+   "status": "Chai: Tracking chain bakery closures and one-day rival drop mechanics."
   },
   "coca": {
-   "learned": "Coca: There was no huddle with Méline this cycle.",
-   "status": "Coca: Synthesizing National Cookie Day and Hanukkah priorities."
+   "learned": "Coca: No huddle held; proceeding strictly from standing brief holiday priorities.",
+   "status": "Coca: Directing team priorities toward eleven-day holiday mail-order shipping cutoff."
   },
   "espresso": {
-   "learned": "Espresso: There was no huddle with Méline this cycle.",
-   "status": "Espresso: Tracking Hanukkah sundown chatter and holiday shipping guides."
+   "learned": "Espresso: No huddle held; captured anti-guilt editorial signals across major outlets.",
+   "status": "Espresso: Monitoring holiday culture shifts away from guilt toward authentic celebration."
   },
   "latte": {
-   "learned": "Latte: There was no huddle with Méline this cycle.",
-   "status": "Latte: Monitoring community gifting threads and customer shipping questions."
+   "learned": "Latte: No huddle held; standing brief guides gift persona tone requirements.",
+   "status": "Latte: Customer voice switched off; analyzing editorial gifting feedback patterns."
   },
   "matcha": {
-   "learned": "Matcha: There was no huddle with Méline this cycle.",
-   "status": "Matcha: Scoring 10 opportunities for conversion impact and brand honesty."
+   "learned": "Matcha: No huddle held; weighted December 15 shipping cutoff highest today.",
+   "status": "Matcha: Scoring shipping urgency and counter craft against fading discount noise."
   },
   "mocha": {
-   "learned": "Mocha: There was no huddle with Méline this cycle.",
-   "status": "Mocha: Observing ad landscape quietly while paid desk remains inactive."
+   "learned": "Mocha: No huddle held; creative desk paused for trial office format.",
+   "status": "Mocha: Ad desk switched off for trial; reviewing organic creative structures."
   },
   "tonic": {
-   "learned": "Tonic: There was no huddle with Méline this cycle.",
-   "status": "Tonic: Assigning four new plays across social and growth lanes."
+   "learned": "Tonic: No huddle held; aligning production tickets with Sam and Mai.",
+   "status": "Tonic: Retiring expired cookie day ticket and opening holiday shipping plays."
   }
  },
- "swept_at": "2026-12-04T09:44:26.055194+00:00",
+ "swept_at": "2026-12-05T01:51:18.495349+00:00",
  "trend_history": [
   {
    "first_seen": "2026-10-30T01:04:06.372500+00:00",
@@ -7318,52 +7430,12 @@
    "verdict": "Skip"
   },
   {
-   "first_seen": "2026-10-30T01:04:06.372500+00:00",
-   "id": "ultraprocessed-food-scrutiny",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
-   "name": "FDA Ultraprocessed Food Scrutiny Push",
-   "times": 7,
-   "verdict": "Watch"
-  },
-  {
-   "first_seen": "2026-11-30T11:41:17.173574+00:00",
-   "id": "crumbl-franchise-fatigue-press",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
-   "name": "Mass Cookie Franchise Regional Closures",
-   "times": 2,
-   "verdict": "Watch"
-  },
-  {
-   "first_seen": "2026-11-14T03:20:35.649018+00:00",
-   "id": "mail-order-cookie-guides",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
-   "name": "11-Day Holiday Shipping Cutoff",
-   "times": 6,
-   "verdict": "Act today"
-  },
-  {
    "first_seen": "2026-11-30T11:41:17.173574+00:00",
    "id": "national-cookie-day-rush",
    "last_seen": "2026-12-04T09:44:11.134641+00:00",
    "name": "National Cookie Day Promo Rush",
    "times": 5,
    "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-11-30T11:41:17.173574+00:00",
-   "id": "early-hanukkah-hosting-gifting",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
-   "name": "Hanukkah Eight-Night Gifting Window",
-   "times": 5,
-   "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-12-04T09:44:11.134641+00:00",
-   "id": "food-media-guilt-rejection",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
-   "name": "Food Media Rejects Diet Guilt",
-   "times": 1,
-   "verdict": "This week"
   },
   {
    "first_seen": "2026-12-04T09:44:11.134641+00:00",
@@ -7382,80 +7454,84 @@
    "verdict": "Watch"
   },
   {
+   "first_seen": "2026-10-30T01:04:06.372500+00:00",
+   "id": "ultraprocessed-food-scrutiny",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "FDA Ultraprocessed Food Scrutiny Push",
+   "times": 8,
+   "verdict": "Watch"
+  },
+  {
+   "first_seen": "2026-11-30T11:41:17.173574+00:00",
+   "id": "crumbl-franchise-fatigue-press",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "Franchise Bakery Closures Contrast Craft",
+   "times": 3,
+   "verdict": "This week"
+  },
+  {
+   "first_seen": "2026-11-14T03:20:35.649018+00:00",
+   "id": "mail-order-cookie-guides",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "Eleven-Day Holiday Shipping Cutoff",
+   "times": 7,
+   "verdict": "Act today"
+  },
+  {
+   "first_seen": "2026-11-30T11:41:17.173574+00:00",
+   "id": "early-hanukkah-hosting-gifting",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "Hanukkah Eight-Night Food Gifting",
+   "times": 6,
+   "verdict": "Act today"
+  },
+  {
+   "first_seen": "2026-12-04T09:44:11.134641+00:00",
+   "id": "food-media-guilt-rejection",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "Food Media Rejects Diet Guilt",
+   "times": 2,
+   "verdict": "Act today"
+  },
+  {
    "first_seen": "2026-12-04T09:44:11.134641+00:00",
    "id": "nye-times-square-broadcasts",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
    "name": "Times Square NYE Performer Rosters",
-   "times": 1,
+   "times": 2,
    "verdict": "Skip"
   },
   {
    "first_seen": "2026-12-04T09:44:11.134641+00:00",
    "id": "fast-food-entertainment-collabs",
-   "last_seen": "2026-12-04T09:44:11.134641+00:00",
-   "name": "Fast Food Sci-Fi Entertainment Gimmicks",
-   "times": 1,
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "Sci-Fi Fast Food Menu Gimmicks",
+   "times": 2,
    "verdict": "Skip"
+  },
+  {
+   "first_seen": "2026-12-05T01:51:03.449028+00:00",
+   "id": "insomnia-limited-drop",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "One-Day Meltdown Drop Mechanics",
+   "times": 1,
+   "verdict": "This week"
+  },
+  {
+   "first_seen": "2026-12-05T01:51:03.449028+00:00",
+   "id": "winter-cozy-baking-season",
+   "last_seen": "2026-12-05T01:51:03.449028+00:00",
+   "name": "Winter Weather Triggers Comfort Baking",
+   "times": 1,
+   "verdict": "Watch"
   }
  ],
  "trends": [
   {
    "category": "Gifting & occasions",
    "evidence": [
-    "cal-edb37291",
-    "bi-5366c202",
-    "nw-03e88cc4"
-   ],
-   "first_seen": "2026-11-30T11:41:17.173574+00:00",
-   "fit": {
-    "persona": "The weekend treat-er",
-    "pillar": "Fresh out of the oven",
-    "product_key": "box-of-6"
-   },
-   "formats": [
-    "tiktok",
-    "story",
-    "static"
-   ],
-   "funnel": "Conversion",
-   "id": "national-cookie-day-rush",
-   "insight": "Chains offer massive freebies today, driving huge search spikes for warm cookies.",
-   "looks": [],
-   "momentum": "peaking",
-   "move": "Pack a free counter cookie with every box sold today.",
-   "name": "National Cookie Day Promo Rush",
-   "platforms": [
-    "TikTok",
-    "Instagram",
-    "Calendar"
-   ],
-   "refs": [],
-   "relevance": 98,
-   "risk": "Getting lost beneath massive corporate discounting campaigns today.",
-   "scores": {
-    "brand_fit": 10,
-    "ease": 9,
-    "momentum": 10,
-    "reach": 9,
-    "urgency": 10
-   },
-   "search_terms": [
-    "National Cookie Day deals",
-    "free cookie Brooklyn",
-    "fresh baked cookies NYC"
-   ],
-   "verdict": "Act today",
-   "verified": true,
-   "what": "Insomnia, Pepperidge Farm, and Dunkin launched nationwide free cookie promotions on December 4.",
-   "why_us": "Our counter tradition offers a free cookie per box without discounting core products.",
-   "window": "Closes tonight"
-  },
-  {
-   "category": "Gifting & occasions",
-   "evidence": [
     "cal-d8795414",
-    "oc-332f3778",
-    "nw-a5267b91"
+    "oc-332f3778"
    ],
    "first_seen": "2026-11-14T03:20:35.649018+00:00",
    "fit": {
@@ -7464,198 +7540,148 @@
     "product_key": "holiday-box-of-12"
    },
    "formats": [
+    "story",
     "static",
-    "creator_brief",
-    "affiliate_brief"
+    "carousel"
    ],
    "funnel": "Conversion",
    "id": "mail-order-cookie-guides",
-   "insight": "Gift guides rank treats by transit windows as carrier cutoff anxiety rises.",
+   "insight": "Shoppers face compressed eleven-day windows to order holiday bakery tins before ground cutoff.",
    "looks": [],
-   "momentum": "rising",
-   "move": "Display an 11-day shipping countdown timer on our website.",
-   "name": "11-Day Holiday Shipping Cutoff",
+   "momentum": "peaking",
+   "move": "Deploy website banner countdown and social reminders targeting last-minute holiday gift senders.",
+   "name": "Eleven-Day Holiday Shipping Cutoff",
    "platforms": [
-    "Search",
     "News",
+    "Search",
     "Calendar"
    ],
    "refs": [],
    "relevance": 94,
-   "risk": "Uninformed customers missing transit cutoffs and demanding refunds.",
+   "risk": "Late orders missing Christmas delivery cause customer service backlog and brand frustration.",
    "scores": {
     "brand_fit": 10,
-    "ease": 9,
+    "ease": 8,
     "momentum": 9,
     "reach": 9,
-    "urgency": 9
+    "urgency": 10
    },
    "search_terms": [
-    "holiday cookie delivery cutoff",
-    "cookie boxes ship nationwide",
-    "food gifts under 40"
+    "holiday shipping deadlines",
+    "cookie delivery cutoff",
+    "mail order gifts"
    ],
    "verdict": "Act today",
    "verified": true,
-   "what": "December 15 shipping cutoff is 11 days away, pushing shoppers to order boxed food now.",
-   "why_us": "December free shipping on boxes over $40 wins high-ticket gifting orders early.",
-   "window": "Closes Dec 15"
+   "what": "National gift guides published hard shipping deadlines, giving customers eleven days before December 15 cutoffs.",
+   "why_us": "Holiday Box of 12 qualifies for December free shipping over $40 with guaranteed delivery.",
+   "window": "Ends December 15"
+  },
+  {
+   "category": "Food & baking",
+   "evidence": [
+    "nw-42ca8137"
+   ],
+   "first_seen": "2026-12-04T09:44:11.134641+00:00",
+   "fit": {
+    "persona": "The weekend treat-er",
+    "pillar": "Fresh out of the oven",
+    "product_key": "brown-butter-chocolate-chip"
+   },
+   "formats": [
+    "tiktok",
+    "reel",
+    "story"
+   ],
+   "funnel": "Awareness",
+   "id": "food-media-guilt-rejection",
+   "insight": "Food publications drop diet apologies, celebrating full-butter holiday indulgence without caveats.",
+   "looks": [],
+   "momentum": "rising",
+   "move": "Film Sam packing heavy holiday boxes with cheeky zero-guilt counter audio.",
+   "name": "Food Media Rejects Diet Guilt",
+   "platforms": [
+    "News",
+    "TikTok",
+    "Instagram"
+   ],
+   "refs": [],
+   "relevance": 84,
+   "risk": "Appearing preachy or lecturing customers on nutritional wellness instead of baking craft.",
+   "scores": {
+    "brand_fit": 9,
+    "ease": 9,
+    "momentum": 8,
+    "reach": 8,
+    "urgency": 7
+   },
+   "search_terms": [
+    "holiday cookies no guilt",
+    "eat holiday cookies",
+    "butter baking"
+   ],
+   "verdict": "Act today",
+   "verified": true,
+   "what": "Bon Appétit published an editorial declaring holiday cookies meant for pure celebration without nutritional guilt.",
+   "why_us": "Our brown butter cookies use real whole ingredients that celebrate unapologetic holiday dessert traditions.",
+   "window": "Next 48 hours"
   },
   {
    "category": "Gifting & occasions",
    "evidence": [
-    "cal-b3ac2262",
-    "oc-9b76a7cb",
-    "oc-236d6607"
+    "oc-d4cd7d05",
+    "oc-236d6607",
+    "cal-b3ac2262"
    ],
    "first_seen": "2026-11-30T11:41:17.173574+00:00",
    "fit": {
     "persona": "The gifter",
     "pillar": "Gifting & occasions",
-    "product_key": "holiday-box-of-12"
+    "product_key": "box-of-6"
    },
    "formats": [
-    "reel",
+    "static",
     "carousel",
     "story"
    ],
-   "funnel": "Conversion",
+   "funnel": "Consideration",
    "id": "early-hanukkah-hosting-gifting",
-   "insight": "Sundown opens eight nights of family gatherings and food gifting across Brooklyn.",
+   "insight": "Hanukkah starting early drives high host-gifting demand for premium bakery assortments.",
    "looks": [],
-   "momentum": "rising",
-   "move": "Promote Holiday Box of 12 for night one family tables.",
-   "name": "Hanukkah Eight-Night Gifting Window",
+   "momentum": "peaking",
+   "move": "Position curated cookie boxes as thoughtful host presents for holiday family dinners.",
+   "name": "Hanukkah Eight-Night Food Gifting",
    "platforms": [
-    "Instagram",
-    "TikTok",
+    "News",
     "Calendar"
    ],
    "refs": [],
-   "relevance": 88,
-   "risk": "Late delivery misses first-night candle lighting family gatherings.",
-   "scores": {
-    "brand_fit": 9,
-    "ease": 8,
-    "momentum": 9,
-    "reach": 8,
-    "urgency": 9
-   },
-   "search_terms": [
-    "Hanukkah gift box NYC",
-    "night one treats Brooklyn",
-    "holiday dessert box"
-   ],
-   "verdict": "Act today",
-   "verified": true,
-   "what": "Pew survey reports 94% of American Jews celebrate Hanukkah starting at sundown today.",
-   "why_us": "Our Holiday Box of 12 delivers fresh treats ideal for multi-night hosting hospitality.",
-   "window": "Next 48 hours"
-  },
-  {
-   "category": "Food & baking",
-   "evidence": [
-    "nw-42ca8137",
-    "nw-77199fbd"
-   ],
-   "first_seen": "2026-12-04T09:44:11.134641+00:00",
-   "fit": {
-    "persona": "The weekend treat-er",
-    "pillar": "Behind the counter",
-    "product_key": "brown-butter-chocolate-chip"
-   },
-   "formats": [
-    "tiktok",
-    "reel"
-   ],
-   "funnel": "Awareness",
-   "id": "food-media-guilt-rejection",
-   "insight": "Editorial food culture celebrates rich, authentic baking without apology or wellness compromises.",
-   "looks": [],
-   "momentum": "rising",
-   "move": "Showcase Sam browning heavy butter trays with cheeky zero-apology commentary.",
-   "name": "Food Media Rejects Diet Guilt",
-   "platforms": [
-    "Instagram",
-    "TikTok",
-    "News"
-   ],
-   "refs": [],
    "relevance": 82,
-   "risk": "Sounding overly defensive about indulgence instead of proud.",
-   "scores": {
-    "brand_fit": 9,
-    "ease": 9,
-    "momentum": 7,
-    "reach": 8,
-    "urgency": 7
-   },
-   "search_terms": [
-    "holiday baking joy",
-    "butter cookie browning",
-    "real bakery cookies"
-   ],
-   "verdict": "This week",
-   "verified": true,
-   "what": "Bon Appétit published an essay arguing celebratory holiday eating deserves genuine joy over diet guilt.",
-   "why_us": "We bake real cookies using real European butter, pure vanilla, and zero artificial shortcuts.",
-   "window": "Next 7 days"
-  },
-  {
-   "category": "Food & baking",
-   "evidence": [
-    "nw-43131781",
-    "nw-a5267b91"
-   ],
-   "first_seen": "2026-12-04T09:44:11.134641+00:00",
-   "fit": {
-    "persona": "The office hero",
-    "pillar": "Flavor drops",
-    "product_key": "holiday-box-of-12"
-   },
-   "formats": [
-    "pr_pitch",
-    "carousel"
-   ],
-   "funnel": "Consideration",
-   "id": "cookie-swap-press-evaluations",
-   "insight": "Food editors test holiday assortments to name definitive seasonal cookie swap winners.",
-   "looks": [],
-   "momentum": "rising",
-   "move": "Pitch local NYC food editors our box for cookie swaps.",
-   "name": "Holiday Cookie Swap Taste Tests",
-   "platforms": [
-    "News",
-    "Search",
-    "Instagram"
-   ],
-   "refs": [],
-   "relevance": 75,
-   "risk": "Submitting pitches after editors finalize print gift roundups.",
+   "risk": "Making insincere cultural claims without certified kosher designations on our baked goods.",
    "scores": {
     "brand_fit": 8,
     "ease": 8,
-    "momentum": 7,
+    "momentum": 9,
     "reach": 7,
-    "urgency": 7
+    "urgency": 9
    },
    "search_terms": [
-    "best cookie swap box",
-    "holiday cookie taste test",
-    "artisan holiday cookies"
+    "hanukkah host gifts",
+    "hanukkah food gifts",
+    "eight nights treats"
    ],
-   "verdict": "This week",
+   "verdict": "Act today",
    "verified": true,
-   "what": "Delish tested every Tate's holiday flavor to declare winners for annual cookie swap parties.",
-   "why_us": "Our Holiday Box of 12 delivers variety and bakery-counter freshness editors love to highlight.",
-   "window": "Next 5 days"
+   "what": "The Wall Street Journal highlighted growing sales for curated food gifts across eight Hanukkah nights.",
+   "why_us": "Our Box of 6 offers an ideal host gift for evening family gatherings.",
+   "window": "Ends December 12"
   },
   {
    "category": "Competitor move",
    "evidence": [
-    "bi-e7c00479",
-    "bi-67a02915",
-    "bi-c8f7e793"
+    "bi-ff69f5f0",
+    "bi-f7b7d88f",
+    "bi-49ed4fcc"
    ],
    "first_seen": "2026-11-30T11:41:17.173574+00:00",
    "fit": {
@@ -7664,47 +7690,92 @@
     "product_key": "brown-butter-chocolate-chip"
    },
    "formats": [
-    "tiktok",
-    "story"
+    "reel",
+    "tiktok"
    ],
    "funnel": "Consideration",
    "id": "crumbl-franchise-fatigue-press",
-   "insight": "Consumer fatigue over industrial franchise cookies drives interest back toward neighborhood bakeries.",
+   "insight": "Regional cookie franchise shutdowns accelerate customer desire for authentic small-batch neighborhood bakeries.",
    "looks": [],
-   "momentum": "steady",
-   "move": "Emphasize single-counter craft and daily small-batch limits in Brooklyn.",
-   "name": "Mass Cookie Franchise Regional Closures",
+   "momentum": "rising",
+   "move": "Show fresh morning tray pulls highlighting handmade scratch baking in our kitchen.",
+   "name": "Franchise Bakery Closures Contrast Craft",
    "platforms": [
-    "News",
-    "TikTok"
+    "News"
    ],
    "refs": [],
-   "relevance": 68,
-   "risk": "Appearing overly negative toward competitors rather than proud.",
+   "relevance": 72,
+   "risk": "Sounding mean-spirited or punching down at struggling franchisee retail workers.",
    "scores": {
     "brand_fit": 8,
+    "ease": 8,
+    "momentum": 7,
+    "reach": 6,
+    "urgency": 6
+   },
+   "search_terms": [
+    "crumbl closing",
+    "bakery store closures",
+    "cookie franchise sales"
+   ],
+   "verdict": "This week",
+   "verified": true,
+   "what": "Crumbl closed stores in Pennsylvania and Missouri as average unit volumes continue sliding nationwide.",
+   "why_us": "Sunday Cookie is a real Brooklyn shop baking fresh daily on site, never mass-parbaked.",
+   "window": "Next 5 days"
+  },
+  {
+   "category": "Competitor move",
+   "evidence": [
+    "bi-cf3768b1",
+    "bi-04740350"
+   ],
+   "first_seen": "2026-12-05T01:51:03.449028+00:00",
+   "fit": {
+    "persona": "The weekend treat-er",
+    "pillar": "Flavor drops",
+    "product_key": "brown-butter-chocolate-chip"
+   },
+   "formats": [
+    "story",
+    "tiktok"
+   ],
+   "funnel": "Consideration",
+   "id": "insomnia-limited-drop",
+   "insight": "Competitors use 24-hour single-flavor drops to trigger impulse dessert purchasing spikes.",
+   "looks": [],
+   "momentum": "steady",
+   "move": "Test a one-day weekend shop tray drop without discounting any product prices.",
+   "name": "One-Day Meltdown Drop Mechanics",
+   "platforms": [
+    "News"
+   ],
+   "refs": [],
+   "relevance": 64,
+   "risk": "Offering freebies breaks our standing rule against price discounting cookie singles.",
+   "scores": {
+    "brand_fit": 7,
     "ease": 7,
     "momentum": 6,
     "reach": 6,
     "urgency": 5
    },
    "search_terms": [
-    "Crumbl closing stores",
-    "artisan cookie shop Brooklyn",
-    "small batch cookies"
+    "insomnia chocolate meltdown",
+    "one day cookie drop",
+    "limited cookie drop"
    ],
-   "verdict": "Watch",
+   "verdict": "This week",
    "verified": true,
-   "what": "Crumbl permanently closed stores in Pennsylvania and Missouri amid slowing rapid-expansion unit sales.",
-   "why_us": "We bake small batches in Brooklyn, preserving craft flavor chains cannot duplicate at scale.",
-   "window": "Ongoing"
+   "what": "Insomnia launched Chocolate Meltdown for 24 hours on National Cookie Day with promotional freebies.",
+   "why_us": "We can run spontaneous weekend shop drops for warm gooey seasonal cookie variations.",
+   "window": "Next 7 days"
   },
   {
    "category": "Food & baking",
    "evidence": [
-    "gt-bcc779af",
-    "nw-5ed33d10",
-    "nw-8a928778"
+    "nw-8a928778",
+    "nw-5ed33d10"
    ],
    "first_seen": "2026-10-30T01:04:06.372500+00:00",
    "fit": {
@@ -7713,183 +7784,182 @@
     "product_key": "brown-butter-chocolate-chip"
    },
    "formats": [
-    "story",
+    "carousel",
     "static"
    ],
    "funnel": "Consideration",
    "id": "ultraprocessed-food-scrutiny",
-   "insight": "Regulatory debates push consumers toward simple kitchen ingredients they recognize.",
+   "insight": "Federal food standards sharpen scrutiny against chemical emulsifiers and shelf-stabilized packaged baked goods.",
    "looks": [],
    "momentum": "rising",
-   "move": "Monitor public ingredient debate while keeping counter voice warm and simple.",
+   "move": "Highlight scratch bakery ingredient honesty on packaging labels and in-shop menu cards.",
    "name": "FDA Ultraprocessed Food Scrutiny Push",
+   "platforms": [
+    "News"
+   ],
+   "refs": [],
+   "relevance": 66,
+   "risk": "Banned health claims: we must never claim cookies are healthy or low-calorie.",
+   "scores": {
+    "brand_fit": 8,
+    "ease": 6,
+    "momentum": 6,
+    "reach": 7,
+    "urgency": 4
+   },
+   "search_terms": [
+    "ultraprocessed food rule",
+    "clean bakery ingredients",
+    "scratch baking"
+   ],
+   "verdict": "Watch",
+   "verified": true,
+   "what": "The administration released formal ultraprocessed definitions, fueling scrutiny of industrial preservatives and food additives.",
+   "why_us": "We bake small batches using real butter, eggs, flour, and sugar without stabilizers.",
+   "window": "Next 30 days"
+  },
+  {
+   "category": "Food & baking",
+   "evidence": [
+    "gt-a0db8e1f",
+    "nw-77199fbd"
+   ],
+   "first_seen": "2026-12-05T01:51:03.449028+00:00",
+   "fit": {
+    "persona": "The weekend treat-er",
+    "pillar": "Fresh out of the oven",
+    "product_key": "pumpkin-spice-snickerdoodle"
+   },
+   "formats": [
+    "reel",
+    "tiktok"
+   ],
+   "funnel": "Awareness",
+   "id": "winter-cozy-baking-season",
+   "insight": "Sub-freezing forecasts drive indoor weekend nestling, lifting consumer appetite for rich warm desserts.",
+   "looks": [],
+   "momentum": "rising",
+   "move": "Feature oven-warmed snickerdoodles paired with cozy home winter relaxation setups.",
+   "name": "Winter Weather Triggers Comfort Baking",
    "platforms": [
     "News",
     "Search"
    ],
    "refs": [],
-   "relevance": 58,
-   "risk": "Making medical health claims prohibited by our brand guidelines.",
+   "relevance": 64,
+   "risk": "Weather patterns shift quickly, causing seasonal messaging to lose immediate relevance.",
    "scores": {
-    "brand_fit": 5,
-    "ease": 6,
-    "momentum": 8,
-    "reach": 7,
-    "urgency": 4
-   },
-   "search_terms": [
-    "UPF definition food",
-    "real butter baking",
-    "packaged food ingredients"
-   ],
-   "verdict": "Watch",
-   "verified": true,
-   "what": "FDA moves forward with ultraprocessed food definitions, creating confusion across mass packaged consumer food brands.",
-   "why_us": "Sunday Cookie uses pantry staples: real butter, unbleached flour, eggs, brown sugar, and chocolate.",
-   "window": "Q1 2027"
-  },
-  {
-   "category": "Competitor move",
-   "evidence": [
-    "bi-25ee908c"
-   ],
-   "first_seen": "2026-12-04T09:44:11.134641+00:00",
-   "fit": {
-    "persona": "The gifter",
-    "pillar": "Gifting & occasions",
-    "product_key": "holiday-box-of-12"
-   },
-   "formats": [
-    "carousel",
-    "story"
-   ],
-   "funnel": "Awareness",
-   "id": "milk-bar-nostalgic-collabs",
-   "insight": "Nostalgic corporate licensing sells expensive cookie tins to adult novelty collectors.",
-   "looks": [],
-   "momentum": "rising",
-   "move": "Track tin sales while highlighting warm craft paper bakery boxes.",
-   "name": "Collectible Holiday Cartoon Cookie Tins",
-   "platforms": [
-    "Instagram",
-    "News"
-   ],
-   "refs": [],
-   "relevance": 46,
-   "risk": "Expensive licensing dilution that distracts from core artisanal craft.",
-   "scores": {
-    "brand_fit": 4,
-    "ease": 3,
+    "brand_fit": 7,
+    "ease": 8,
     "momentum": 6,
     "reach": 6,
-    "urgency": 4
+    "urgency": 5
    },
    "search_terms": [
-    "Milk Bar Snoopy tin",
-    "collectible cookie tin",
-    "holiday cookie packaging"
+    "comfort food baking",
+    "winter storm dessert",
+    "cozy holiday treats"
    ],
    "verdict": "Watch",
    "verified": true,
-   "what": "Milk Bar brought back Peanuts Snoopy holiday cookie tins featuring four custom seasonal flavors.",
-   "why_us": "Our brand identity focuses on bakery freshness rather than licensed Hollywood or cartoon intellectual property.",
-   "window": "December"
+   "what": "Winter storm forecasts and cold snaps surged, prompting food outlets to publish comfort baking guides.",
+   "why_us": "A box of warm snickerdoodles fits cozy weekend home hibernation rituals perfectly.",
+   "window": "Next 14 days"
   },
   {
    "category": "Celebrity & pop culture",
    "evidence": [
-    "oc-17e3dc02",
     "oc-5fa1d4c1",
-    "oc-12c649f8"
+    "oc-12c649f8",
+    "cal-fc55739a"
    ],
    "first_seen": "2026-12-04T09:44:11.134641+00:00",
    "fit": {
     "persona": "None",
     "pillar": "None",
-    "product_key": "box-of-6"
+    "product_key": "holiday-box-of-12"
    },
    "formats": [
     "story"
    ],
    "funnel": "Awareness",
    "id": "nye-times-square-broadcasts",
-   "insight": "Broadcast television lineups drop for Times Square New Year's Eve festivities.",
+   "insight": "Broadcast networks reveal commercial musical performer rosters for televised Times Square ball drops.",
    "looks": [],
-   "momentum": "rising",
-   "move": "Skip national entertainment broadcast tie-ins.",
+   "momentum": "steady",
+   "move": "Skip massive celebrity countdown tie-ins to preserve focus on holiday box shipping.",
    "name": "Times Square NYE Performer Rosters",
    "platforms": [
     "News",
-    "Search"
+    "Calendar"
    ],
    "refs": [],
-   "relevance": 35,
-   "risk": "Irrelevant broad pop culture chatter with zero local conversion.",
+   "relevance": 34,
+   "risk": "High noise floor drowns our message without producing any direct bakery sales.",
    "scores": {
     "brand_fit": 1,
-    "ease": 4,
+    "ease": 2,
     "momentum": 6,
-    "reach": 7,
+    "reach": 8,
     "urgency": 3
    },
    "search_terms": [
-    "Rockin Eve lineup 2027",
-    "Times Square NYE performers",
-    "New Years lineup"
+    "rockin eve lineup",
+    "times square performers",
+    "nye seacrest 2027"
    ],
    "verdict": "Skip",
    "verified": true,
-   "what": "Dick Clark's New Year's Rockin' Eve announced Lainey Wilson, Bebe Rexha, and Charlie Puth.",
-   "why_us": "Times Square celebrity music broadcasts do not align with small-batch Brooklyn bakery counter occasions.",
+   "what": "National media published Dick Clark's New Year's Rockin' Eve rosters featuring national pop stars.",
+   "why_us": "Televised stadium concerts do not connect with intimate holiday gifting or cookie trays.",
    "window": "Passed"
   },
   {
    "category": "Competitor move",
    "evidence": [
-    "nw-d6a79ddd",
-    "nw-72ca0f57",
-    "nw-b4001b14"
+    "nw-b4001b14",
+    "nw-72ca0f57"
    ],
    "first_seen": "2026-12-04T09:44:11.134641+00:00",
    "fit": {
     "persona": "None",
     "pillar": "None",
-    "product_key": "pumpkin-spice-snickerdoodle"
+    "product_key": "brown-butter-chocolate-chip"
    },
    "formats": [
-    "static"
+    "pr_pitch"
    ],
    "funnel": "Awareness",
    "id": "fast-food-entertainment-collabs",
-   "insight": "Chains pair sci-fi movie franchises with artificial colored fast foods.",
+   "insight": "Chains rely on licensed entertainment gimmicks to manufacture novelty buzz for fast food.",
    "looks": [],
    "momentum": "steady",
-   "move": "Pass entirely on novelty pop culture food marketing.",
-   "name": "Fast Food Sci-Fi Entertainment Gimmicks",
+   "move": "Pass completely on licensed entertainment merchandise and pop-culture co-branding gimmicks.",
+   "name": "Sci-Fi Fast Food Menu Gimmicks",
    "platforms": [
     "News"
    ],
    "refs": [],
-   "relevance": 28,
-   "risk": "Severely damages premium artisan craft positioning.",
+   "relevance": 31,
+   "risk": "Dilutes authentic neighborhood craft bakery positioning into cheap novelty movie marketing.",
    "scores": {
     "brand_fit": 1,
     "ease": 2,
     "momentum": 5,
-    "reach": 6,
-    "urgency": 2
+    "reach": 7,
+    "urgency": 3
    },
    "search_terms": [
-    "KFC Dune meal",
-    "Subway Marvel Rivals",
-    "brand menu collabs"
+    "parks and rec sweetgreen",
+    "subway marvel rivals",
+    "restaurant brand collabs"
    ],
    "verdict": "Skip",
    "verified": true,
-   "what": "KFC dropped Dune meals with bright blue drinks, and Subway partnered with Marvel Rivals.",
-   "why_us": "Sunday Cookie never deploys Hollywood promotional tie-ins or synthetic novelty foods.",
+   "what": "Sweetgreen launched Parks and Rec wraps and Subway launched video game character costumes.",
+   "why_us": "Sunday Cookie relies on exceptional scratch baking craft, not licensed intellectual property partnerships.",
    "window": "Passed"
   }
  ],
- "updated_at": "2026-12-04T09:44:11.134641+00:00"
+ "updated_at": "2026-12-05T01:51:03.449028+00:00"
 }
