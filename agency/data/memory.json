@@ -1,71 +1,48 @@
 {
- "blocked": [
-  {
-   "idea": "Offering a New Year resolution discount code on 12-boxes",
-   "rule": "Never discount cookies; free shipping on big boxes in December only."
-  },
-  {
-   "idea": "Advertising our cookies as low-sugar guilt-free diet resolution snacks",
-   "rule": "Claims we never make: healthy, guilt-free or low-calorie."
-  }
- ],
+ "blocked": [],
  "brands": {
   "also": [
    {
     "brand": "Crumbl",
     "evidence": [
-     "bi-676dd1cd",
+     "bi-b206e3d3",
      "bi-d34bfd36"
     ],
-    "line": "Media and food creators question brand longevity while sharing 11 homemade copycat recipes."
-   }
-  ],
-  "generated_at": "2027-01-01T00:42:24.138847+00:00",
-  "headline": "Crumbl tests non-cookie shops after 116 closures while creators obsess over baking texture craft.",
-  "moves": [
+    "line": "Outlets push home recreation guides following reports of 116 store closures nationwide."
+   },
    {
-    "brand": "Crumbl",
+    "brand": "Levain Bakery",
     "evidence": [
-     "bi-1d2b9d61",
-     "bi-b206e3d3"
+     "bi-0160cb1f"
     ],
-    "happened": "Crumbl is testing new store formats without cookies after shuttering 116 US locations in California and Texas.",
-    "kind": "Retail & channel",
-    "owner": "Méline",
-    "proof": "116 stores closed in 2026, FP Media.",
-    "steal": "Emphasize real cookie mastery while competitors abandon their original sweet spot.",
-    "title": "Crumbl tests non-cookie shops after 116 closures",
-    "why_us": "Customer fatigue with gimmicky mega-chains creates an opening for our classic, small-batch Brooklyn bake credibility."
+    "line": "Food blogs continue circulating copycat recipes for signature giant chocolate chip cookies."
    },
    {
     "brand": "Milk Bar",
     "evidence": [
      "bi-1bc7b5c4"
     ],
-    "happened": "Anti-Chef posted tests of Christina Tosi's cornflake marshmallow cookies, analyzing exact oven times for melted tops.",
-    "kind": "Social",
-    "owner": "Sam",
-    "proof": "MSN video feature, Anti-Chef.",
-    "steal": "Film behind-the-counter oven tests showing molten center pull at minute eight versus ten.",
-    "title": "Creators spotlight Milk Bar marshmallow bake tests",
-    "why_us": "Home bakers obsess over visible gooey pull and precise oven timings we deliver fresh daily."
-   },
+    "line": "Creator baking channels test bake times for Christina Tosi's cornflake marshmallow cookies."
+   }
+  ],
+  "generated_at": "2027-01-02T06:29:25.225008+00:00",
+  "headline": "Crumbl faces weekly flavor fatigue as press critiques underwhelming drops; competitor channels stay quiet.",
+  "moves": [
    {
-    "brand": "Krispy Kreme",
+    "brand": "Crumbl",
     "evidence": [
-     "nw-85c1841b"
+     "bi-2db2d9f3"
     ],
-    "happened": "Krispy Kreme launched a Caramel Cookie Crumble Original Glazed Cinnamon Roll nationwide for the New Year.",
-    "kind": "Launch",
-    "owner": "Mai",
-    "proof": "Available now, Taste of Home.",
-    "steal": "Skip gimmicky pastry hybrids; show real cookies paired simply with warm milk or coffee.",
-    "title": "Krispy Kreme drops Caramel Cookie Crumble roll",
-    "why_us": "Mass chains borrow cookie crumbles to prop up pastry menus, proving high cookie texture demand."
+    "happened": "Food press published lists of fantasy flavors, calling Crumbl's weekly menu rotation underwhelming and gimmicky.",
+    "kind": "PR & press",
+    "owner": "Sam",
+    "proof": "Tasting Table, Jan 1, 2027.",
+    "steal": "Counter gimmick fatigue with content championing our dialed-in permanent recipes and texture craft.",
+    "title": "Press critiques Crumbl weekly drops for flavor fatigue",
+    "why_us": "Shoppers are exhausted by weekly dessert novelty; Sunday Cookie wins on perfected, dependable classic bake quality."
    }
   ],
   "quiet": [
-   "Levain Bakery",
    "Insomnia Cookies",
    "Tiff's Treats",
    "Tate's Bake Shop"
@@ -2738,12 +2715,66 @@
    ],
    "slot": "morning",
    "usd": 0
+  },
+  {
+   "act_today": [
+    "Crumbl Store Closures Open Market Share"
+   ],
+   "actions": [
+    "Sam: Film Brooklyn scratch-baking schedule to counter Crumbl fatigue by Monday.",
+    "Mai: Pre-order bundles for the Super Bowl and Valentine overlap by Wednesday.",
+    "Méline: Approve free shipping thresholds for January box campaigns by Friday."
+   ],
+   "at": "2027-01-02T06:29:25.225008+00:00",
+   "desks": {
+    "brands": "Crumbl faces weekly flavor fatigue as press critiques underwhelming drops; competitor channels stay quiet.",
+    "culture": "January comfort cravings surge while Crumbl retreats and February's dual holiday creates big gifting openings.",
+    "occasions": "Super Bowl overlap reshapes Valentine gifting while early year occasions center on community, culture, and disciplined budgets."
+   },
+   "focuses": [
+    "Crumbl closed 116 US stores in 2026 → market share is open for scratch-baked cookies → highlight our Brooklyn kitchen craft on social.",
+    "Super Bowl LXI lands on Valentine's Day → families want dual-purpose party snacks → prep half-sweetheart, half-game-day twelve-packs.",
+    "Lifestyle media highlights 1-mix cookie boxes for homebody weekends → weekend hosting surges → pitch our six-pack as the effortless host dessert."
+   ],
+   "headline": "Target Crumbl store closures and Super Bowl-Valentine overlap for box sales.",
+   "label": "Morning report",
+   "numbers": {
+    "act_today": 1,
+    "live_plays": 2,
+    "new_plays": 1,
+    "signals": 78,
+    "this_week": 3
+   },
+   "plays": [
+    {
+     "pic": "Sam",
+     "title": "Real Brooklyn Butter Beats Closed Franchise Boxes"
+    }
+   ],
+   "slot": "morning",
+   "usd": 0
   }
  ],
  "huddle_history": [],
  "library": {
+  "bi-0160cb1f": {
+   "age_h": 103.8,
+   "author": "Levain Bakery",
+   "id": "bi-0160cb1f",
+   "kind": "brand move",
+   "metrics": {
+    "brand": "Levain Bakery"
+   },
+   "platform": "News",
+   "source": "RahulKamat on MSN",
+   "text": "Make a thick, bakery-style giant cookie inspired by Levain Bakery. This homemade cookie features a golden exterior and a soft, chunky center.",
+   "thumb": "http://www.bing.com/th?id=ONUT._-N8QrDOcuQFLNY69vjtng&pid=News",
+   "title": "Levain-style giant chocolate chip cookie",
+   "ts": "2026-12-28T22:41:47+00:00",
+   "url": "https://www.msn.com/en-us/food-and-drink/recipes/levain-style-giant-chocolate-chip-cookie/vi-AA2kwhr2"
+  },
   "bi-1bc7b5c4": {
-   "age_h": 90.4,
+   "age_h": 120.2,
    "author": "Milk Bar",
    "id": "bi-1bc7b5c4",
    "kind": "brand move",
@@ -2758,24 +2789,24 @@
    "ts": "2026-12-28T06:18:36+00:00",
    "url": "https://www.msn.com/en-us/news/other/milk-bar-cornflake-marshmallow-cookies-with-melted-tops/vi-AA2ktDaH"
   },
-  "bi-1d2b9d61": {
-   "age_h": 37.7,
+  "bi-2db2d9f3": {
+   "age_h": 24.6,
    "author": "Crumbl",
-   "id": "bi-1d2b9d61",
+   "id": "bi-2db2d9f3",
    "kind": "brand move",
    "metrics": {
     "brand": "Crumbl"
    },
    "platform": "News",
-   "source": "So Yummy! on MSN",
-   "text": "After Closing 100 Stores, Crumbl Is Testing a New Shop That Doesn’t Sell Cookies ...",
-   "thumb": "http://www.bing.com/th?id=ONUT._iFMynAaxKCmmc26i1idmA&pid=News",
-   "title": "After closing 100 stores, Crumbl is testing a new shop that doesn’t sell cookies",
-   "ts": "2026-12-30T11:00:44+00:00",
-   "url": "https://www.msn.com/en-us/food-and-drink/desserts/after-closing-100-stores-crumbl-is-testing-a-new-shop-that-doesn-t-sell-cookies/ar-AA2kCXxm"
+   "source": "Tasting Table on MSN",
+   "text": "Crumbl is making waves in the dessert scene, but its weekly cookies can be underwhelming sometimes. We've thought of some flavors that can spruce up its menu.",
+   "thumb": "http://www.bing.com/th?id=ONUT.mG590p1YsjGGN_3TFbDXmQ&pid=News",
+   "title": "Crumbl Cookie Flavors We Wish Existed",
+   "ts": "2027-01-01T05:55:00+00:00",
+   "url": "https://www.msn.com/en-us/news/other/crumbl-cookie-flavors-we-wish-existed/ss-AA2kKmkr"
   },
   "bi-4b2ac6d0": {
-   "age_h": 15.8,
+   "age_h": 67.5,
    "author": "Crumbl",
    "id": "bi-4b2ac6d0",
    "kind": "brand move",
@@ -2790,24 +2821,8 @@
    "ts": "2026-12-30T11:00:44+00:00",
    "url": "https://www.msn.com/en-us/news/other/after-closing-100-stores-crumbl-is-testing-a-new-shop-that-doesn-t-sell-cookies/ar-AA2kCXxm"
   },
-  "bi-676dd1cd": {
-   "age_h": 8.5,
-   "author": "Crumbl",
-   "id": "bi-676dd1cd",
-   "kind": "brand move",
-   "metrics": {
-    "brand": "Crumbl"
-   },
-   "platform": "News",
-   "source": "YouTube on MSN",
-   "text": "#businessowner #entrepreneur #crumbl #entrepreneurship #smallbusinessowner ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.p-uBK1FLc8ErTshCLfSRaA&pid=News",
-   "title": "Is Crumbl a fad?",
-   "ts": "2026-12-31T16:10:01+00:00",
-   "url": "https://www.msn.com/en-au/news/other/is-crumbl-a-fad/vi-AA2kHfd7"
-  },
   "bi-b206e3d3": {
-   "age_h": 41.2,
+   "age_h": 71.0,
    "author": "Crumbl",
    "id": "bi-b206e3d3",
    "kind": "brand move",
@@ -2817,14 +2832,13 @@
    "platform": "News",
    "source": "FP Media on MSN",
    "text": "Crumbl Cookies lost 116 US stores in 2026 as sales declined, with California, North Carolina and Texas among the hardest hit.",
-   "thumb": "",
-   "thumb_tried": "2027-01-01T00:42:24.138847+00:00",
+   "thumb": "http://www.bing.com/th?id=ONUT.Hbo-h4Phu8EQyEugQpdsHQ&pid=News",
    "title": "Crumbl Cookies is down 116 US stores in 2026, its biggest drop since launching in 2017",
    "ts": "2026-12-30T07:30:00+00:00",
    "url": "https://www.msn.com/en-us/news/other/crumbl-cookies-is-down-116-us-stores-in-2026-its-biggest-drop-since-launching-in-2017/ar-AA2kCsp9"
   },
   "bi-d34bfd36": {
-   "age_h": 59.3,
+   "age_h": 89.1,
    "author": "Crumbl",
    "id": "bi-d34bfd36",
    "kind": "brand move",
@@ -2835,173 +2849,168 @@
    "source": "Yahoo",
    "text": "Crumbl Cookies' brand has taken the nation (and their sweet tooths) by storm. Here are some tips for making Crumbl-style cookies in your own home kitchen.",
    "thumb": "https://s.yimg.com/lo/mysterio/api/96693faa2d40e451e0b997a51d5fd7a1a885f4079c3dd70486456b03d115b7fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftasting_table_543%2Fee494b46a78d802f3871828f03b2bbb3.jpg",
-   "thumb_tried": "2027-01-01T00:42:24.138847+00:00",
+   "thumb_tried": "2027-01-02T06:29:25.225008+00:00",
    "title": "11 Ways To Recreate Crumbl-Style Cookies At Home",
    "ts": "2026-12-29T13:25:00+00:00",
    "url": "https://www.yahoo.com/lifestyle/articles/12-ways-recreate-crumbl-style-121551744.html"
   },
-  "cal-73691c90": {
-   "age_h": null,
+  "gt-86ae7bf7": {
+   "age_h": 1.0,
    "author": "",
-   "id": "cal-73691c90",
-   "kind": "occasion",
+   "id": "gt-86ae7bf7",
+   "kind": "search",
    "metrics": {
-    "days_away": 45,
-    "kind": "culture"
+    "searches": "10000+"
    },
-   "platform": "Calendar",
-   "source": "the US calendar",
-   "text": "",
-   "thumb": "",
-   "title": "Valentine's Day — 2027-02-14 (in 45 days)",
-   "ts": "",
-   "url": ""
+   "platform": "Search",
+   "source": "Google Trends (US)",
+   "text": "Citrus Bowl offers chance for win-win situation for Luke Fickell, Wisconsin | Where to watch Wisconsin-Oklahoma football game? Citrus Bowl time, TV channel, streaming",
+   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuTolmV2WTgmo0OyHoGP6VOs31Prb5D84ydpgY5OhRvI0yNiCQd8L30oK1x_0",
+   "title": "Search spike: oklahoma vs wisconsin prediction",
+   "ts": "2027-01-01T21:30:00-08:00",
+   "url": "https://www.jsonline.com/story/sports/college/uw/2027/01/01/citrus-bowl-offers-chance-for-win-win-situation-for-luke-fickell-wisconsin-football/93428585007/"
   },
-  "cal-77aa667b": {
-   "age_h": null,
+  "gt-eb1db4dd": {
+   "age_h": 1.3,
    "author": "",
-   "id": "cal-77aa667b",
-   "kind": "occasion",
-   "metrics": {
-    "days_away": 1,
-    "kind": "federal"
-   },
-   "platform": "Calendar",
-   "source": "the US calendar",
-   "text": "Federal holiday — banks and USPS closed, no mail delivery.",
-   "thumb": "",
-   "title": "New Year's Day — 2027-01-01 (in 1 days)",
-   "ts": "",
-   "url": ""
-  },
-  "cal-cfbd3e2e": {
-   "age_h": null,
-   "author": "",
-   "id": "cal-cfbd3e2e",
-   "kind": "occasion",
-   "metrics": {
-    "days_away": 37,
-    "kind": "culture"
-   },
-   "platform": "Calendar",
-   "source": "the US calendar",
-   "text": "",
-   "thumb": "",
-   "title": "Lunar New Year — 2027-02-06 (in 37 days)",
-   "ts": "",
-   "url": ""
-  },
-  "cal-f954aac3": {
-   "age_h": null,
-   "author": "",
-   "id": "cal-f954aac3",
-   "kind": "occasion",
-   "metrics": {
-    "days_away": 45,
-    "kind": "culture"
-   },
-   "platform": "Calendar",
-   "source": "the US calendar",
-   "text": "",
-   "thumb": "",
-   "title": "Super Bowl Sunday — 2027-02-14 (in 45 days)",
-   "ts": "",
-   "url": ""
-  },
-  "gt-6ef02e85": {
-   "age_h": 0.4,
-   "author": "",
-   "id": "gt-6ef02e85",
+   "id": "gt-eb1db4dd",
    "kind": "search",
    "metrics": {
     "searches": "500+"
    },
    "platform": "Search",
    "source": "Google Trends (US)",
-   "text": "I watched nearly 500 movies in 2026. These were the 10 best and 5 worst. | The 17 worst movies of 2026",
-   "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm_-NxqhqKHpvleNO86SszVX2jvJqDjrqGMy4U_haCvraViWB3f6kzmadpVuc",
-   "title": "Search spike: 2026 movies",
-   "ts": "2026-12-31T16:20:00-08:00",
-   "url": "https://www.yahoo.com/entertainment/movies/article/i-watched-nearly-500-movies-in-2026-these-were-the-10-best-and-5-worst-202909818.html"
+   "text": "Massive California storm heads toward Arizona | Rain overnight into Saturday, Winter Storm Warning for mountains",
+   "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9Uwn6XJr4q6IfagLkuMUzvDVJvrw2Se-HdVRDj60u_njcSI_Oc9oOkZulylU",
+   "title": "Search spike: phoenix weather",
+   "ts": "2027-01-01T21:10:00-08:00",
+   "url": "https://www.fox10phoenix.com/video/fmc-8lyp1571zezows1s"
   },
-  "nw-2ce13b4a": {
-   "age_h": 8.7,
+  "nw-342595a7": {
+   "age_h": 14.5,
    "author": "",
-   "id": "nw-2ce13b4a",
+   "id": "nw-342595a7",
    "kind": "news",
    "metrics": {},
    "platform": "News",
    "source": "The Kitchn",
-   "text": "As you might expect, we talk to a lot of experts in the kitchen throughout the year. We interviewed bartenders about the best tequila under $40 for the Holiday Cookbook issue of our print magazine. We asked chefs the secret to the best hot chocolate. We grilled pastry chefs on what grocery stores have the best pies.&#1",
-   "thumb": "https://cdn.apartmenttherapy.info/image/upload//k/Photo/Recipes/2025-03-hanger-steak/hanger-steak-777",
-   "title": "We Interviewed Dozens of Chefs in 2026 — These Are the Most Brilliant Tips",
-   "ts": "2026-12-31T16:00:00+00:00",
-   "url": "https://www.thekitchn.com/best-chef-advice-we-heard-in-2026-23857814?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+   "text": "I, along with millions of other listeners, am a big fan of Amy Poehler&#8217;s podcast, Good Hang with Amy Poehler. In January it took home the Golden Globe for the inaugural category of Best Podcast.&#160;&#160;I have written stories about topics discussed on the pod before. When she had Ina Garten as a guest, they di",
+   "thumb": "https://cdn.apartmenttherapy.info/image/upload//tk/edit/news/2026/2026-12/amy-poehlers-curry-chicken/chicken-curry-9092",
+   "title": "Amy Poehler’s Signature One-Pot Chicken Is My New Favorite Weeknight Dinner",
+   "ts": "2027-01-01T16:00:00+00:00",
+   "url": "https://www.thekitchn.com/amy-poehler-chicken-curry-recipe-review-23857817?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
   },
-  "nw-6dba6f64": {
-   "age_h": 27.7,
+  "nw-5d0fbb8e": {
+   "age_h": 17.0,
    "author": "",
-   "id": "nw-6dba6f64",
+   "id": "nw-5d0fbb8e",
    "kind": "news",
    "metrics": {},
    "platform": "News",
-   "source": "Forbes",
-   "text": "From customized cupcake boxes to nostalgic cake flavors, one bakery founder’s sales data suggests consumers are looking for more meaningful indulgences.",
-   "thumb": "",
-   "thumb_tried": "2027-01-01T00:42:24.138847+00:00",
-   "title": "Why Personalization Could Be The Biggest Dessert Trend Of 2027",
-   "ts": "2026-12-30T21:01:00+00:00",
-   "url": "https://www.forbes.com/sites/alywalansky/2026/12/31/why-personalization-could-be-the-biggest-dessert-trend-of-2027/"
+   "source": "Delish",
+   "text": "",
+   "thumb": "https://hips.hearstapps.com/hmg-prod/images/8b6059b5-7e95-458a-8eca-4df4b2716821.jpg",
+   "title": "Sticky Toffee Pudding Cookies",
+   "ts": "2027-01-01T13:30:00+00:00",
+   "url": "https://www.delish.com/holiday-recipes/christmas/a74790775/sticky-toffee-pudding-cookies-recipe/"
   },
-  "nw-85c1841b": {
-   "age_h": 26.6,
-   "author": "",
-   "id": "nw-85c1841b",
-   "kind": "news",
-   "metrics": {},
-   "platform": "News",
-   "source": "Taste of Home",
-   "text": "Krispy Kreme's all-new Caramel Cookie Crumble Original Glazed Cinnamon Roll is available now. The post Krispy Kreme Is Kicking Off the New Year with a Twist on a Fan Favorite—Here&#8217;s What&#8217;s New appeared first on Taste of Home.",
-   "thumb": "https://www.tasteofhome.com/wp-content/uploads/2026/12/GettyImages-50850209-1.jpg",
-   "thumb_tried": "2027-01-01T00:42:24.138847+00:00",
-   "title": "Krispy Kreme Is Kicking Off the New Year with a Twist on a Fan Favorite—Here’s What’s New",
-   "ts": "2026-12-30T22:04:14+00:00",
-   "url": "https://www.tasteofhome.com/article/krispy-kreme-new-glazed-cinnamon-roll/"
-  },
-  "nw-b5789316": {
-   "age_h": 27.5,
-   "author": "",
-   "id": "nw-b5789316",
-   "kind": "news",
-   "metrics": {},
-   "platform": "News",
-   "source": "Taste of Home",
-   "text": "Sorry, oat milk. You had a good run. The post Dunkin&#8217; Just Put a New Kind of Milk on the Menu—Yes, It&#8217;s Bananas appeared first on Taste of Home.",
-   "thumb": "https://www.tasteofhome.com/wp-content/uploads/2026/12/Dunkin-Banana-Milk-Drinks.png",
-   "thumb_tried": "2027-01-01T00:42:24.138847+00:00",
-   "title": "Dunkin’ Just Put a New Kind of Milk on the Menu—Yes, It’s Bananas",
-   "ts": "2026-12-30T21:13:47+00:00",
-   "url": "https://www.tasteofhome.com/article/dunkin-banana-milk/"
-  },
-  "oc-1f265049": {
+  "nw-7d39e489": {
    "age_h": 19.5,
    "author": "",
-   "id": "oc-1f265049",
+   "id": "nw-7d39e489",
+   "kind": "news",
+   "metrics": {},
+   "platform": "News",
+   "source": "Bon Appétit",
+   "text": "Packed with oats and seeds, our Danish-style rye bread comes together in just a few hours.",
+   "thumb": "https://assets.bonappetit.com/photos/6af4d213887e0b05fc3c4233/master/pass/danish-rye-bread_LEDE_V1_110926_0193_VOG_Badge_final.jpg",
+   "title": "BA Bake Club’s January Recipe Is a Wholesome Loaf of Bread",
+   "ts": "2027-01-01T11:00:00+00:00",
+   "url": "https://www.bonappetit.com/story/bake-club"
+  },
+  "nw-dd1479de": {
+   "age_h": 20.0,
+   "author": "",
+   "id": "nw-dd1479de",
+   "kind": "news",
+   "metrics": {
+    "flags": "launch"
+   },
+   "platform": "News",
+   "source": "bitesbythepage on MSN",
+   "text": "Three viral, crowd-stopping recipes in one post—from an iconic viral rainbow cookie cake and ultra-comforting creamy spicy sausage date-night pasta to a genius 1-mix holiday cookie box that turns one ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.tT2yJvK6CGMEW8t-OMppJw&pid=News",
+   "title": "Cook once, host all weekend: sausage pasta, rainbow cake & 1-mix cookie box⚡ ️",
+   "ts": "2027-01-01T10:30:22+00:00",
+   "url": "https://www.msn.com/en-us/news/other/cook-once-host-all-weekend-sausage-pasta-rainbow-cake-1-mix-cookie-box-%EF%B8%8F/vi-AA2kKpF3"
+  },
+  "nw-e8d82755": {
+   "age_h": 38.0,
+   "author": "",
+   "id": "nw-e8d82755",
+   "kind": "news",
+   "metrics": {},
+   "platform": "News",
+   "source": "Delish",
+   "text": "Come hungry.",
+   "thumb": "https://hips.hearstapps.com/hmg-prod/images/2c6eb92c-1d85-4e04-8429-e2a52f4f7eea.jpeg",
+   "title": "Starbucks Is Experimenting With Some Unexpected New Food Items For 2027",
+   "ts": "2026-12-31T16:28:27+00:00",
+   "url": "https://www.delish.com/food-news/a74823672/starbucks-2027-new-food-menu-items-changes/"
+  },
+  "oc-065dfc12": {
+   "age_h": 27.4,
+   "author": "",
+   "id": "oc-065dfc12",
    "kind": "occasion news",
    "metrics": {
     "date": "2027-02-14",
     "occasion": "Valentine's Day"
    },
    "platform": "News",
-   "source": "Vizaca",
-   "text": "Build Valentine's baskets for him around what he loves: 11 themes from movie night to coffee and grilling, with what to put inside, budgets and packing tips.",
-   "thumb": "http://www.bing.com/th?id=ONUT.scsaJWOicrccEFPeve3Uug&pid=News",
-   "title": "Valentine’s Baskets for Him That He Will Really Use",
-   "ts": "2026-12-31T05:11:00+00:00",
-   "url": "https://www.vizaca.com/buzz/valentines-baskets-for-him/"
+   "source": "The Palm Beach Post",
+   "text": "Easter in March, Halloween on a Sunday and Super Bowl LXI on Valentine's Day highlight a quirky 2027 Florida calendar.",
+   "thumb": "http://www.bing.com/th?id=ONUT.MeJCkXewkcvW9_wndX2DEA&pid=News",
+   "title": "Super Bowl LXI lands on Valentine's Day in quirky 2027. More dates to know",
+   "ts": "2027-01-01T03:04:00+00:00",
+   "url": "https://www.palmbeachpost.com/story/news/state/2027/01/01/2027-florida-holidays-calendar-dates-quirks/93436022007/"
+  },
+  "oc-15209bce": {
+   "age_h": 68.4,
+   "author": "",
+   "id": "oc-15209bce",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-14",
+    "occasion": "Valentine's Day"
+   },
+   "platform": "News",
+   "source": "Yahoo",
+   "text": "The Pokémon Valentine's Day collection may not last on shelves nearly as long as other recent sets despite offering zero illustration cards. To wit: the news of another 'High Class' set scheduled for ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.b_vkqB2bGIr_LUGNY1-ZbQ&pid=News",
+   "title": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
+   "ts": "2026-12-30T10:08:00+00:00",
+   "url": "https://www.yahoo.com/entertainment/articles/pok-mon-card-valentines-day-180748618.html"
+  },
+  "oc-213c319a": {
+   "age_h": 79.5,
+   "author": "",
+   "id": "oc-213c319a",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-06",
+    "occasion": "Lunar New Year"
+   },
+   "platform": "News",
+   "source": "Yahoo",
+   "text": "Chinese New Year 2027 falls on Feb. 6, 2027, beginning the Year of the Fire Goat. Here's what you need to know about the lunar calendar and all the key dates.",
+   "thumb": "http://www.bing.com/th?id=ONUT.6ybY1Jond00yaRnWrrghdw&pid=News",
+   "title": "When Is Chinese New Year 2027? Get Ready For The Year Of The Fire Goat",
+   "ts": "2026-12-29T23:00:00+00:00",
+   "url": "https://www.yahoo.com/lifestyle/horoscope/articles/chinese-2027-ready-fire-goat-070000127.html"
   },
   "oc-230b6e83": {
-   "age_h": 63.0,
+   "age_h": 92.8,
    "author": "",
    "id": "oc-230b6e83",
    "kind": "occasion news",
@@ -3017,110 +3026,216 @@
    "ts": "2026-12-29T09:43:00+00:00",
    "url": "https://justfreshkicks.com/new-balance-lunar-new-year-2027-collection/"
   },
-  "oc-4bac9e81": {
-   "age_h": 48.5,
+  "oc-23180675": {
+   "age_h": 89.9,
    "author": "",
-   "id": "oc-4bac9e81",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2027-01-01",
-    "occasion": "New Year's Day"
-   },
-   "platform": "News",
-   "source": "Newspoint on MSN",
-   "text": "New Year is the perfect occasion to make your loved ones feel special. While flowers, chocolates, clothes and jewellery are among the most popular gifting choices, why stick to the same traditional ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.raR5ygO3YN7cQBwWw5AxKA&pid=News",
-   "title": "New Year 2027 gift ideas: Forget flowers and chocolates! Surprise your loved ones with these 5 creative gifts",
-   "ts": "2026-12-30T00:14:18+00:00",
-   "url": "https://www.msn.com/en-in/news/other/new-year-2027-gift-ideas-forget-flowers-and-chocolates-surprise-your-loved-ones-with-these-5-creative-gifts/ar-AA2kBvoA"
-  },
-  "oc-500e5cb4": {
-   "age_h": 39.3,
-   "author": "",
-   "id": "oc-500e5cb4",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-31",
-    "occasion": "New Year's Eve"
-   },
-   "platform": "News",
-   "source": "MyStateline.com",
-   "text": "Something is changing about the way Americans celebrate New Year’s Eve, and the numbers suggest the country’s relationship with alcohol is behind it.",
-   "thumb": "http://www.bing.com/th?id=ONUT.atTWeQTxMWIHnFJE4YeXpw&pid=News",
-   "title": "Is getting drunk on New Year’s Eve going out of style? New data reveal a surprising trend",
-   "ts": "2026-12-30T09:25:00+00:00",
-   "url": "https://www.mystateline.com/news/is-getting-drunk-on-new-years-eve-going-out-of-style-new-data-reveal-a-surprising-trend/"
-  },
-  "oc-53b2e795": {
-   "age_h": 65.7,
-   "author": "",
-   "id": "oc-53b2e795",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2027-01-01",
-    "occasion": "New Year's Day"
-   },
-   "platform": "News",
-   "source": "PsyPost",
-   "text": "Across six behavioral studies spanning more than two decades, caring deeply about a resolution's long-term payoff did not predict sticking with it, and stricter coaching sometimes backfired. Immediate ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.PlMb52c0fxUPNjgjXanUEA&pid=News",
-   "title": "What psychology research shows about keeping New Year’s resolutions and starting fresh after February",
-   "ts": "2026-12-29T07:00:00+00:00",
-   "url": "https://www.psypost.org/what-psychology-research-shows-about-keeping-new-years-resolutions-and-starting-fresh-after-february/"
-  },
-  "oc-804c8fec": {
-   "age_h": 32.7,
-   "author": "",
-   "id": "oc-804c8fec",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-31",
-    "occasion": "New Year's Eve"
-   },
-   "platform": "News",
-   "source": "Rasmussen Reports",
-   "text": "Two-thirds of Americans will be home when the clock strikes midnight and 2027 arrives.",
-   "thumb": "http://www.bing.com/th?id=ONUT.ECFXsWMGKS0J-bJLlVrorg&pid=News",
-   "title": "Happy New Year: Most Will Celebrate at Home",
-   "ts": "2026-12-30T16:00:00+00:00",
-   "url": "https://www.rasmussenreports.com/public_content/lifestyle/general_lifestyle/december_2026/happy_new_year_most_will_celebrate_at_home"
-  },
-  "oc-90f5f31f": {
-   "age_h": 74.6,
-   "author": "",
-   "id": "oc-90f5f31f",
+   "id": "oc-23180675",
    "kind": "occasion news",
    "metrics": {
     "date": "2027-02-06",
     "occasion": "Lunar New Year"
    },
    "platform": "News",
-   "source": "Hypebeast",
-   "text": "New Balance honors the Year of the Goat with its “LUNAR NEW YEAR 2027” capsule collection. Inspired by the zodiac sign’s gentle nature, creativity, and nomadic migrations, the range merges practical ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.BL8hsfxJG4afjd15Q9Vz-g&pid=News",
-   "title": "New Balance Celebrates the Year of the Goat Early With a 10-Sneaker Capsule",
-   "ts": "2026-12-28T22:08:00+00:00",
-   "url": "https://hypebeast.com/2026/12/new-balance-lunar-new-year-2027-collection-release-info"
+   "source": "Pure Xbox",
+   "text": "Xbox announced the Lunar New Year Special Edition Xbox Wireless Controller today, rounding off its series of Breaker gamepads. The bold red controller features metallic gold accents and aims to bring ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.ioxwyc80oN3LI00cBRKt5A&pid=News",
+   "title": "Xbox Unveils Lunar New Year Special Edition Controller",
+   "ts": "2026-12-29T12:37:00+00:00",
+   "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller"
   },
-  "oc-b17e83ec": {
-   "age_h": 13.1,
+  "oc-24c5b44d": {
+   "age_h": 437.0,
    "author": "",
-   "id": "oc-b17e83ec",
+   "id": "oc-24c5b44d",
    "kind": "occasion news",
    "metrics": {
-    "date": "2027-01-01",
-    "occasion": "New Year's Day"
+    "date": "2027-02-06",
+    "occasion": "Lunar New Year"
    },
    "platform": "News",
-   "source": "Newsweek on MSN",
-   "text": "Americans feel a divide between optimism about their futures and concerns over the country's direction.",
-   "thumb": "http://www.bing.com/th?id=ORMS.27066498a27a41938082f43dfb68c161&pid=News",
-   "title": "New Year's resolutions reveal Americans' divided hopes for 2027",
-   "ts": "2026-12-31T11:35:53+00:00",
-   "url": "https://www.msn.com/en-us/news/other/new-years-resolutions-reveal-americans-divided-hopes-for-2027/ar-AA2kHoVk"
+   "source": "The Chosun Ilbo on MSN",
+   "text": "Two large supermarket chains will begin accepting pre-orders for next year's Lunar New Year gift sets starting on the 17th of this month. E-mart announced on the 15th that it will accept pre-orders ...",
+   "thumb": "",
+   "thumb_tried": "2027-01-02T06:29:25.225008+00:00",
+   "title": "Large supermarket chains begin Lunar New Year gift set pre-orders",
+   "ts": "2026-12-15T01:27:44+00:00",
+   "url": "https://www.msn.com/en-xl/news/other/large-supermarket-chains-begin-lunar-new-year-gift-set-pre-orders/ar-AA2jACbv"
+  },
+  "oc-257634e8": {
+   "age_h": 177.6,
+   "author": "",
+   "id": "oc-257634e8",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-08",
+    "occasion": "Ramadan begins"
+   },
+   "platform": "News",
+   "source": "ABP News on MSN",
+   "text": "Ramadan 2027 Date: Ramadan, the holiest month in Islam, is expected to begin in February 2027. During this holy month, Muslims observe fasts and pray to Allah. Following the completion of Ramadan, the ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.EWpZbUkxqG56oMD6eK9-ew&pid=News",
+   "title": "Ramadan 2027: When will Ramzan begin in India? Check expected dates for Eid-ul-Fitr and full calendar",
+   "ts": "2026-12-25T20:53:46+00:00",
+   "url": "https://www.msn.com/en-in/news/other/ramadan-2027-when-will-ramzan-begin-in-india-check-expected-dates-for-eid-ul-fitr-and-full-calendar/ar-AA2klN5b"
+  },
+  "oc-3ccaaba7": {
+   "age_h": 14.4,
+   "author": "",
+   "id": "oc-3ccaaba7",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-01-18",
+    "occasion": "Martin Luther King Jr. Day"
+   },
+   "platform": "News",
+   "source": "WTOC on MSN",
+   "text": "Find 2027 Martin Luther King Jr. Day parades, commemorative services, celebrations and community events across the Coastal Empire and Lowcountry.",
+   "thumb": "http://www.bing.com/th?id=ONUT.fHDMa_m1BISITK08D9SJ2Q&pid=News",
+   "title": "2027 MLK Day guide: Parades, celebrations and events across the Coastal Empire and Lowcountry",
+   "ts": "2027-01-01T16:06:21+00:00",
+   "url": "https://www.msn.com/en-us/news/other/2027-mlk-day-guide-parades-celebrations-and-events-across-the-coastal-empire-and-lowcountry/ar-AA2kyjX1"
+  },
+  "oc-4625364a": {
+   "age_h": 14.5,
+   "author": "",
+   "id": "oc-4625364a",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-06",
+    "occasion": "Lunar New Year"
+   },
+   "platform": "News",
+   "source": "Messenger-Inquirer",
+   "text": "Happy New Year! Welcome to 2027, the Year of the Fire Goat! Although the Lunar New Year officially begins on February 6, I am already looking forward to what I ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.AOuxjIQuhTGMcV8iyyx9Yw&pid=News",
+   "title": "Ring in the New Year 2027",
+   "ts": "2027-01-01T16:00:00+00:00",
+   "url": "https://www.messenger-inquirer.com/news/local/ring-in-the-new-year-2027/article_469e3b64-99dd-55be-8d6b-b376016d0e66.html"
+  },
+  "oc-5f8aa09a": {
+   "age_h": 267.4,
+   "author": "",
+   "id": "oc-5f8aa09a",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-08",
+    "occasion": "Ramadan begins"
+   },
+   "platform": "News",
+   "source": "azcentral.com",
+   "text": "Daily Sun Times publishes expected Ramadan 2027 Sehri and Iftar times for U.S. cities, with timetables covering 140 ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.FTd-D3BzkbIX6gTWXfWTlg&pid=News",
+   "title": "Ramadan 2027 Fasts in U.S. Cities Will Range From About 11.5 to 12 Hours, New Timetables Show",
+   "ts": "2026-12-22T03:05:00+00:00",
+   "url": "https://www.azcentral.com/press-release/story/164787/ramadan-2027-fasts-in-u-s-cities-will-range-from-about-11-5-to-12-hours-new-timetables-show/"
+  },
+  "oc-642f7bca": {
+   "age_h": 7749.7,
+   "author": "",
+   "id": "oc-642f7bca",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-14",
+    "occasion": "Valentine's Day"
+   },
+   "platform": "News",
+   "source": "Yahoo Finance",
+   "text": "Whether you love it or loathe it, Valentine's Day is sure to be on your radar. From company promotions, new tastes from fast-food stops, or deals offered at floral shops to jewelry stories, we spend ...",
+   "thumb": "https://s.yimg.com/lo/mysterio/api/e8dab48e8ae09cb1d8a7ec5da88819afd8a5706b8a5816581282bac225788ef4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkolr_springfield_articles_251%2F7402fc002f63d809fccdc95deff728c4",
+   "thumb_tried": "2027-01-02T06:29:25.225008+00:00",
+   "title": "Survey: Valentine’s Day seen as a commercial gimmick by many",
+   "ts": "2026-02-13T08:47:00+00:00",
+   "url": "https://finance.yahoo.com/news/survey-valentine-day-seen-commercial-164720449.html"
+  },
+  "oc-7873d90a": {
+   "age_h": 298.5,
+   "author": "",
+   "id": "oc-7873d90a",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-01-18",
+    "occasion": "Martin Luther King Jr. Day"
+   },
+   "platform": "News",
+   "source": "FOX 5 Atlanta on MSN",
+   "text": "As Atlanta gears up for the annual Martin Luther King Jr. Commemorative Service on Jan. 18, 2027, the gathering carries historic weight.",
+   "thumb": "http://www.bing.com/th?id=ONUT.gMqtd4qp--qOgpsk0dwX1w&pid=News",
+   "title": "Bernice King previews a historic 2027 MLK Day service in Atlanta",
+   "ts": "2026-12-20T19:57:49+00:00",
+   "url": "https://www.msn.com/en-us/news/other/bernice-king-previews-a-historic-2027-mlk-day-service-in-atlanta/ar-AA2k13Se"
+  },
+  "oc-7c94462f": {
+   "age_h": 606.4,
+   "author": "",
+   "id": "oc-7c94462f",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-08",
+    "occasion": "Ramadan begins"
+   },
+   "platform": "News",
+   "source": "Qatar Moments on MSN",
+   "text": "With almost 60 days to go before Ramadan 2027, Muslims across the GCC and around the world are getting ready for the crescent moon sightings of Rajab and Shaban ahead of the holy month of fasting. On ...",
+   "thumb": "",
+   "thumb_tried": "2027-01-02T06:29:25.225008+00:00",
+   "title": "Ramadan 2027 countdown begins with Rajab moon sightings",
+   "ts": "2026-12-08T00:04:00+00:00",
+   "url": "https://www.msn.com/en-ae/news/other/ramadan-2027-countdown-begins-with-rajab-moon-sightings/ar-AA2j5uNx"
+  },
+  "oc-8e0734fa": {
+   "age_h": 570.2,
+   "author": "",
+   "id": "oc-8e0734fa",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-08",
+    "occasion": "Ramadan begins"
+   },
+   "platform": "News",
+   "source": "The Business Standard",
+   "text": "Ramadan, the ninth month of the Islamic calendar, is regarded as a period of spiritual reflection, devotion, fasting, charity and community solidarity.",
+   "thumb": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2024/03/10/moon.png",
+   "thumb_tried": "2027-01-02T06:29:25.225008+00:00",
+   "title": "Ramadan 2027 expected to begin in the UAE on 8 February, crescent sighting forecast for 7 February",
+   "ts": "2026-12-09T12:16:00+00:00",
+   "url": "https://www.tbsnews.net/world/ramadan-2027-expected-begin-uae-8-february-crescent-sighting-forecast-7-february-1628406"
+  },
+  "oc-92f5ec0d": {
+   "age_h": 41.3,
+   "author": "",
+   "id": "oc-92f5ec0d",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-01-18",
+    "occasion": "Martin Luther King Jr. Day"
+   },
+   "platform": "News",
+   "source": "Hoodline",
+   "text": "The parade celebrates Dr. King’s life and legacy. It is expected to feature marching bands and floats. Per the city’s official event page on tampa.gov, the route stretches along MLK Boulevard between ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.93G9-wgbBltGjQ6qLCi9KQ&pid=News",
+   "title": "Tampa's 37th MLK Day Parade Set to Roll Down MLK Boulevard With 100-Plus Entries",
+   "ts": "2026-12-31T13:09:00+00:00",
+   "url": "https://hoodline.com/2026/12/tampa-s-37th-mlk-day-parade-set-to-roll-down-mlk-boulevard-with-100-plus-entries/"
+  },
+  "oc-b9259c83": {
+   "age_h": 235.4,
+   "author": "",
+   "id": "oc-b9259c83",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-08",
+    "occasion": "Ramadan begins"
+   },
+   "platform": "News",
+   "source": "ummid.com",
+   "text": "More than 2 billion Muslims, comprising more than 25% of the world's total population, are preparing once again to greet Ramadan - the Holy Month of fasting, likely to begin on Monday February 8, 2027 ...",
+   "thumb": "http://www.bing.com/th?id=ONUT.l542zQ4-BcxXXuM4nlrkXg&pid=News",
+   "title": "Less Than 50 Days Until Ramadan 1448AH: Countdown Begins",
+   "ts": "2026-12-23T11:04:00+00:00",
+   "url": "https://ummid.com/news/2026/12/23/less-than-50-days-until-ramadan-1448ah-countdown-begins.html"
   },
   "oc-c737d82c": {
-   "age_h": 7913.3,
+   "age_h": 7943.0,
    "author": "",
    "id": "oc-c737d82c",
    "kind": "occasion news",
@@ -3132,30 +3247,13 @@
    "source": "New York Post",
    "text": "Nearly half of Americans are celebrating Valentine’s Day on a budget this year, according to new research. A survey of 2,000 respondents evenly split by generation looked at the game plan for shopping ...",
    "thumb": "https://nypost.com/wp-content/uploads/sites/2/2026/02/beautiful-young-couple-love-home-120457511.jpg?quality=75&strip=all&w=1200",
-   "thumb_tried": "2027-01-01T00:42:24.138847+00:00",
+   "thumb_tried": "2027-01-02T06:29:25.225008+00:00",
    "title": "How couples are celebrating this Valentine’s Day on a budget: survey",
    "ts": "2026-02-05T07:27:00+00:00",
    "url": "https://nypost.com/2026/02/05/lifestyle/couples-are-celebrating-valentines-day-on-a-budget-this-year-new-survey-reveals/"
   },
-  "oc-e0053439": {
-   "age_h": 24.9,
-   "author": "",
-   "id": "oc-e0053439",
-   "kind": "occasion news",
-   "metrics": {
-    "date": "2026-12-31",
-    "occasion": "New Year's Eve"
-   },
-   "platform": "News",
-   "source": "India.com on MSN",
-   "text": "Not every New Year's Eve needs a party or an expensive dinner date. From revisiting your first meeting place to watching the first sunrise together, here are 10 romantic ways to welcome 2027 with your ...",
-   "thumb": "http://www.bing.com/th?id=ONUT.aNp74II_YeyDVuwudoG5mA&pid=News",
-   "title": "10 romantic date ideas to celebrate New Year with your partner and make unforgettable memories",
-   "ts": "2026-12-30T23:46:51+00:00",
-   "url": "https://www.msn.com/en-in/news/other/10-romantic-date-ideas-to-celebrate-new-year-with-your-partner-and-make-unforgettable-memories/ar-AA2kFsfI"
-  },
   "oc-e77be3a6": {
-   "age_h": 176.7,
+   "age_h": 206.5,
    "author": "",
    "id": "oc-e77be3a6",
    "kind": "occasion news",
@@ -3171,126 +3269,118 @@
    "ts": "2026-12-24T16:00:00+00:00",
    "url": "https://totallythebomb.com/valentines-day/"
   },
-  "oc-f6fbe3c1": {
-   "age_h": 9.7,
+  "oc-fa325086": {
+   "age_h": 91.5,
    "author": "",
-   "id": "oc-f6fbe3c1",
+   "id": "oc-fa325086",
    "kind": "occasion news",
    "metrics": {
-    "date": "2027-01-01",
-    "occasion": "New Year's Day"
+    "date": "2027-01-18",
+    "occasion": "Martin Luther King Jr. Day"
    },
    "platform": "News",
-   "source": "Mental Floss",
-   "text": "From more time with loved ones to less time on screens, here are the most common New Year's resolutions of 2027.",
-   "thumb": "http://www.bing.com/th?id=ONUT.Hr2IO6fZ8gMr94JPQN7SIg&pid=News",
-   "title": "The Most Popular New Year's Resolutions For 2027, Ranked",
-   "ts": "2026-12-31T15:00:00+00:00",
-   "url": "https://www.mentalfloss.com/holidays/most-popular-new-years-resolutions-2027"
+   "source": "The BayNet",
+   "text": "MLK Day events in Southern Maryland for 2027 include three breakfasts and a free art project. See times, tickets and events near D.C., too.",
+   "thumb": "http://www.bing.com/th?id=ONUT.bkhe9jTRQ9jngXRYvT-E6Q&pid=News",
+   "title": "MLK Day Events In Southern Maryland 2027: Breakfasts, Community Art And Ways To Give Back",
+   "ts": "2026-12-29T11:00:00+00:00",
+   "url": "https://thebaynet.com/mlk-day-events-in-southern-maryland/"
+  },
+  "oc-faab52d6": {
+   "age_h": 19.5,
+   "author": "",
+   "id": "oc-faab52d6",
+   "kind": "occasion news",
+   "metrics": {
+    "date": "2027-02-06",
+    "occasion": "Lunar New Year"
+   },
+   "platform": "News",
+   "source": "YourTango",
+   "text": "The Goat 2027 Chinese horoscope is here with what to expect in your career, friendships, love, and personal life during the Fire Year in your zodiac sign.",
+   "thumb": "http://www.bing.com/th?id=ONUT.Alf7DfcNM3G_eCZ199IKAA&pid=News",
+   "title": "Goat's 2027 Chinese Horoscope Is Here With What To Expect All Year",
+   "ts": "2027-01-01T11:00:00+00:00",
+   "url": "https://www.yourtango.com/zodiac/goat-chinese-horoscope-2027"
   }
  },
  "locked_plays": [
   {
-   "angle": "Position a split 12-box answering both football party snacks and date night.",
+   "angle": "Bundle our 12-pack boxes as the ultimate dual-purpose Super Bowl and Valentine gathering spread.",
    "format": "carousel",
    "lane": "Website & Amazon",
    "pic": "Mai",
-   "trend": "Valentine Shares Super Bowl Sunday"
+   "trend": "Super Bowl Valentine Overlap Party Boxes"
   },
   {
-   "angle": "Pitch editorial roundups replacing wilting floral deliveries with fresh warm cookie boxes.",
-   "format": "pr_pitch",
-   "lane": "Gifting",
-   "pic": "Mai",
-   "trend": "Dessert Boxes Displace Florist Bouquets"
-  },
-  {
-   "angle": "Showcase exact minute-ten molten center pulls straight out of Brooklyn ovens.",
+   "angle": "Frame our six-pack cookie box as the ultimate effortless host dessert for homebody weekends.",
    "format": "reel",
    "lane": "Social media",
    "pic": "Sam",
-   "trend": "Molten Marshmallow Texture Science Spikes"
+   "trend": "Homebody Weekend Comfort Box Hosting"
   }
  ],
  "memo": {
   "bullets": [
-   "Crumbl shuttered 116 stores in 2026 while testing non-cookie formats, spotlighting genuine small-batch baking craft.",
-   "Two-thirds of Americans celebrated New Year at home, driving cozy couch weekend dessert box consumption.",
-   "Valentine's Day and Super Bowl share February 14, requiring split-occasion gifting strategy right now."
+   "Crumbl closed 116 US stores in 2026 → market share is open for scratch-baked cookies → highlight our Brooklyn kitchen craft on social.",
+   "Super Bowl LXI lands on Valentine's Day → families want dual-purpose party snacks → prep half-sweetheart, half-game-day twelve-packs.",
+   "Lifestyle media highlights 1-mix cookie boxes for homebody weekends → weekend hosting surges → pitch our six-pack as the effortless host dessert."
   ],
-  "headline": "Real craft wins as chain rivals stumble and holidays collide",
-  "priority_echo": "Drive boxes without discounting while celebrating real batch counter craft over industrial gimmicks.",
-  "since_last_sweep": "Crumbl store closure numbers hit national news as 2027 holiday collision dates locked in.",
+  "headline": "Target Crumbl store closures and Super Bowl-Valentine overlap for box sales.",
+  "priority_echo": "Win holiday gifting with boxes, not with discounts.",
+  "since_last_sweep": "Scanned 78 signals across 6 desks, tracking Crumbl's store footprint contraction and early February dual-occasion calendars.",
   "top_actions": [
-   "Sam: Film behind-the-counter oven pull texture reel by Friday.",
-   "Mai: Brief dual-themed Valentine and Super Bowl party box by Monday.",
-   "Méline: Review corporate January gifting PR pitch draft by Tuesday."
+   "Sam: Film Brooklyn scratch-baking schedule to counter Crumbl fatigue by Monday.",
+   "Mai: Pre-order bundles for the Super Bowl and Valentine overlap by Wednesday.",
+   "Méline: Approve free shipping thresholds for January box campaigns by Friday."
   ]
  },
  "occasions": {
-  "generated_at": "2027-01-01T00:42:24.138847+00:00",
-  "headline": "Early 2027 occasions favor cozy home gatherings, budget-conscious gifting, and unexpected capsule collections.",
+  "generated_at": "2027-01-02T06:29:25.225008+00:00",
+  "headline": "Super Bowl overlap reshapes Valentine gifting while early year occasions center on community, culture, and disciplined budgets.",
   "occasions": [
    {
     "colors": [
-     "#D9B44A",
+     "#3C3B6E",
      "#FFFFFF",
-     "#C0C0C0"
+     "#D9B44A"
     ],
-    "date": "2026-12-31",
+    "date": "2027-01-18",
     "evidence": [
-     "oc-804c8fec"
+     "oc-92f5ec0d",
+     "oc-fa325086",
+     "oc-7873d90a"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-804c8fec"
+       "oc-92f5ec0d"
       ],
-      "fact": "Two-thirds of Americans will be home when the clock strikes midnight and 2027 arrives.",
+      "fact": "Tampa's 37th annual MLK Day parade features over 100 entries along MLK Boulevard, reports Hoodline.",
       "kind": "Do"
      },
      {
       "evidence": [
-       "oc-500e5cb4"
+       "oc-fa325086"
       ],
-      "fact": "Data suggests the country's relationship with alcohol is changing how people celebrate.",
-      "kind": "Think"
-     }
-    ],
-    "key": "newyear",
-    "mood": "Two-thirds of Americans prefer home countdowns over stressful nightlife.",
-    "name": "New Year's Eve · 2026-12-31",
-    "note": "",
-    "our_move": "Push late-night cookie delivery boxes for at-home parties.",
-    "owner": "Sam",
-    "theme": "Staying in and shifting alcohol habits"
-   },
-   {
-    "colors": [
-     "#D9B44A",
-     "#FFFFFF",
-     "#C0C0C0"
-    ],
-    "date": "2027-01-01",
-    "evidence": [
-     "oc-b17e83ec"
-    ],
-    "insights": [
+      "fact": "Southern Maryland organizes three community breakfasts and free art projects focused on giving back, per The BayNet.",
+      "kind": "Do"
+     },
      {
       "evidence": [
-       "oc-b17e83ec"
+       "oc-7873d90a"
       ],
-      "fact": "Americans feel a divide between optimism about their futures and concerns over the country's direction.",
+      "fact": "Bernice King previews Atlanta's commemorative service carrying historic civil rights weight, reports FOX 5 Atlanta.",
       "kind": "Think"
      }
     ],
-    "key": "newyear",
-    "mood": "Americans feel a divide between optimism and concerns over the country's direction.",
-    "name": "New Year's Day · 2027-01-01",
+    "key": "banner",
+    "mood": "Neighborhoods prioritize service breakfasts, historical education, and remembrance parades over commercial events.",
+    "name": "Martin Luther King Jr. Day",
     "note": "",
-    "our_move": "Feature comfort-focused weekend cookie boxes for January.",
-    "owner": "Mai",
-    "theme": "Fresh starts and divided hopes"
+    "our_move": "Pause commercial marketing and spotlight local Brooklyn community service initiatives instead.",
+    "owner": "Méline",
+    "theme": "Community service and quiet reflection"
    },
    {
     "colors": [
@@ -3299,24 +3389,84 @@
     ],
     "date": "2027-02-06",
     "evidence": [
-     "oc-90f5f31f"
+     "oc-230b6e83",
+     "oc-23180675",
+     "oc-213c319a"
     ],
     "insights": [
      {
       "evidence": [
-       "oc-90f5f31f"
+       "oc-faab52d6",
+       "oc-213c319a"
       ],
-      "fact": "New Balance launched a 10-sneaker capsule collection celebrating the Year of the Goat.",
+      "fact": "The Year of the Fire Goat begins February 6, focusing horoscopes on career and personal growth, reports YourTango.",
+      "kind": "Think"
+     },
+     {
+      "evidence": [
+       "oc-230b6e83"
+      ],
+      "fact": "New Balance launched ten Year of the Goat sneaker models on January 1, reports justfreshkicks.",
+      "kind": "Buy"
+     },
+     {
+      "evidence": [
+       "oc-23180675"
+      ],
+      "fact": "Xbox released a bold red Lunar New Year Special Edition wireless controller, reports Pure Xbox.",
       "kind": "Buy"
      }
     ],
     "key": "lny",
-    "mood": "Brands are launching early themed collections inspired by the zodiac.",
-    "name": "Lunar New Year · 2027-02-06",
+    "mood": "Shoppers seek red gift designs and zodiac collaborations ahead of February 6 celebrations.",
+    "name": "Lunar New Year",
     "note": "",
-    "our_move": "Create a special-edition box for the Lunar New Year.",
+    "our_move": "Monitor category gifting moves; avoid unpartnered cultural claims without an authentic community collaborator.",
+    "owner": "Nobody yet",
+    "theme": "Year of the Fire Goat launches"
+   },
+   {
+    "colors": [
+     "#2E6B5A",
+     "#F2B530"
+    ],
+    "date": "2027-02-08",
+    "evidence": [
+     "oc-5f8aa09a",
+     "oc-b9259c83",
+     "oc-257634e8"
+    ],
+    "insights": [
+     {
+      "evidence": [
+       "oc-b9259c83"
+      ],
+      "fact": "Over 2 billion Muslims worldwide prepare for the holy month of fasting, prayer, and charity, reports ummid.com.",
+      "kind": "Think"
+     },
+     {
+      "evidence": [
+       "oc-5f8aa09a"
+      ],
+      "fact": "Daily Sun Times timetables show daily fasts in 140 US cities will span 11.5 to 12 hours.",
+      "kind": "Do"
+     },
+     {
+      "evidence": [
+       "oc-8e0734fa",
+       "oc-7c94462f"
+      ],
+      "fact": "Astronomical forecasts target moon sightings for February 7 with fasting expected February 8, reports The Business Standard.",
+      "kind": "Do"
+     }
+    ],
+    "key": "ramadan",
+    "mood": "Families organize daily schedules around fasts and anticipate evening community meals.",
+    "name": "Ramadan begins",
+    "note": "",
+    "our_move": "Prepare evening cookie boxes and counter hours timed for family iftar gifting in February.",
     "owner": "Mai",
-    "theme": "Year of the Fire Goat capsules"
+    "theme": "Spiritual preparation and shared evenings"
    },
    {
     "colors": [
@@ -3326,88 +3476,52 @@
     ],
     "date": "2027-02-14",
     "evidence": [
-     "oc-c737d82c"
+     "oc-065dfc12",
+     "oc-15209bce",
+     "oc-e77be3a6"
     ],
     "insights": [
      {
       "evidence": [
+       "oc-065dfc12",
+       "oc-e77be3a6"
+      ],
+      "fact": "Valentine's Day lands on the exact same Sunday as Super Bowl LXI in 2027, reports Palm Beach Post.",
+      "kind": "Do"
+     },
+     {
+      "evidence": [
+       "oc-15209bce"
+      ],
+      "fact": "The Pokémon card Valentine collection faces immediate store shortages due to surging demand, reports Yahoo.",
+      "kind": "Buy"
+     },
+     {
+      "evidence": [
        "oc-c737d82c"
       ],
-      "fact": "Nearly half of Americans are celebrating Valentine's Day on a budget this year.",
+      "fact": "In a 2026 survey of 2,000 respondents, nearly half planned to celebrate Valentine's Day on a strict budget.",
+      "kind": "Buy"
+     },
+     {
+      "evidence": [
+       "oc-642f7bca"
+      ],
+      "fact": "A 2026 survey reported by Yahoo Finance showed many consumers regard standard Valentine's promotions as commercial gimmicks.",
       "kind": "Think"
      }
     ],
     "key": "valentine",
-    "mood": "Nearly half of Americans are celebrating Valentine's Day on a budget.",
-    "name": "Valentine's Day · 2027-02-14",
+    "mood": "Shoppers balance tight budgets and game day party hosting alongside traditional romantic gestures.",
+    "name": "Valentine's Day",
     "note": "",
-    "our_move": "Launch small gift bundles under $40 for budget-conscious buyers.",
+    "our_move": "Position 6 and 12-cookie boxes as high-value treats fitting both romantic tables and Super Bowl watch parties.",
     "owner": "Mai",
-    "theme": "Budget love and Super Bowl Sunday"
+    "theme": "Super Bowl overlap and budget gifting"
    }
   ]
  },
  "plays": [
-  {
-   "approach": [
-    "Slide 1: Holiday Box of 12 photo with December 15 countdown sticker.",
-    "Slide 2: Show packing fresh cookies for nationwide courier delivery.",
-    "Slide 3: Calendar graphic highlighting Tuesday December 15 final order cutoff.",
-    "Slide 4: Link sticker direct to holiday box checkout."
-   ],
-   "brand_relevance": "Matches Gifting pillar for The Gifter persona. Ships our Holiday Box of 12 nationwide before Christmas cutoffs.",
-   "caption": "The clock is ticking on nationwide holiday delivery. Order your Holiday Box of 12 by December 15 to arrive before Christmas morning. Baked fresh in Brooklyn and shipped straight to their door.",
-   "created_at": "2026-12-12T04:15:05.777661+00:00",
-   "cta": "Tap link to ship your holiday box before Tuesday",
-   "doc": {
-    "body": "",
-    "title": "",
-    "to": ""
-   },
-   "due": "2026-12-12",
-   "format": "story",
-   "funnel": "Conversion",
-   "hashtags": [
-    "#holidaygifting",
-    "#brooklyncookies",
-    "#holidaycookies",
-    "#shippingdeadline"
-   ],
-   "hooks": [
-    "Only 4 days left to ship fresh holiday boxes nationwide.",
-    "Send Brooklyn holiday cookies before the December 15 shipping cutoff.",
-    "Your Christmas gift list closes when courier cutoffs hit Tuesday."
-   ],
-   "id": "1212-m-holiday-shipping-deadline-st",
-   "kpi": "Direct conversion orders for Holiday Box of 12 via story link.",
-   "lane": "Website & Amazon",
-   "message": "Hey Mai, retail shipping cutoffs hit nationwide in 4 days on December 15. Please launch this shipping alert story on the shop account by Saturday afternoon so gifters get their Holiday Box of 12 orders in on time.",
-   "pic": "Mai",
-   "references": [
-    {
-     "borrow": "Borrow December 15 shipping cutoff date for nationwide Holiday Box orders.",
-     "id": "cal-d8795414"
-    },
-    {
-     "borrow": "Borrow clock-is-ticking urgency framing from Amazon holiday delivery coverage.",
-     "id": "oc-0cd96140"
-    }
-   ],
-   "retired_at": "2026-12-14T00:59:36.194356+00:00",
-   "retired_reason": "Past due date of Dec 12; superseded by urgent Dec 15 final shipping cutoff alert.",
-   "size": "S",
-   "slot": "morning",
-   "slug": "holiday-shipping-deadline-story",
-   "status": "retired",
-   "tactics": [
-    "Post to shop Instagram Stories at 9 AM Saturday morning.",
-    "Add direct product sticker linking straight to Holiday Box of 12 checkout.",
-    "Pin story to Holiday Gifting highlight on shop profile."
-   ],
-   "title": "Holiday Box Final Shipping Countdown Story",
-   "trend_id": "mail-order-cookie-guides",
-   "why_now": "December 15 shipping cutoff hits nationwide in exactly 4 days."
-  },
   {
    "approach": [
     "Slide 1: Compare dry homemade tins to curated boxes.",
@@ -4553,10 +4667,12 @@
      "id": "oc-500e5cb4"
     }
    ],
+   "retired_at": "2027-01-02T06:29:25.225008+00:00",
+   "retired_reason": "Outdated holiday countdown timing; replaced by active weekend hosting sweep signals.",
    "size": "S",
    "slot": "morning",
    "slug": "quiet-homebody-weekend-box-of-6",
-   "status": "new",
+   "status": "retired",
    "tactics": [
     "Post Friday morning at 10 AM EST when New Year recovery scrolling peaks.",
     "Tag local Brooklyn food audio trending under gentle morning aesthetic vibes.",
@@ -4565,332 +4681,316 @@
    "title": "Couch Reset Box of Six TikTok",
    "trend_id": "nye-couch-countdown",
    "why_now": "Two-thirds of Americans celebrate at home tonight seeking cozy weekend recovery."
+  },
+  {
+   "approach": [
+    "Pan over headline reporting 116 closed franchise stores nationwide.",
+    "Cut hard to foaming brown butter in our Brooklyn shop pan.",
+    "Pull warm chocolate chip cookies fresh off the baking tray.",
+    "Show the counter bell ringing for fresh weekend box pickups."
+   ],
+   "brand_relevance": "Behind the counter scratch baking shows weekend treat-ers real brown butter, unlike automated chains.",
+   "caption": "116 franchise shops closed their doors in 2026, but the butter is still browning right here in Brooklyn. No frozen dough pucks or mystery mixes. Just real chocolate chips, cracked eggs, and hot trays all weekend. Come grab a warm one off the sheet pan.",
+   "created_at": "2027-01-02T06:29:25.225008+00:00",
+   "cta": "Stop by the shop or order for pickup",
+   "doc": {
+    "body": "",
+    "title": "",
+    "to": ""
+   },
+   "due": "2027-01-03",
+   "format": "tiktok",
+   "funnel": "Awareness",
+   "hashtags": [
+    "#brooklynfood",
+    "#scratchbaking",
+    "#brownbutter",
+    "#cookieshop",
+    "#freshbaked"
+   ],
+   "hooks": [
+    "Crumbl closed 116 shops, but our Brooklyn mixer never stops spinning.",
+    "Why weekend treat runs in Brooklyn still smell like real browning butter.",
+    "Your local franchise closed, so Méline baked fresh chocolate chip instead."
+   ],
+   "id": "0102-s-real-brooklyn-butter-vs-fran",
+   "kpi": "Reach 25,000 views and 500 profile visits within 48 hours.",
+   "lane": "TikTok content",
+   "message": "Hey Sam, Crumbl closed 116 stores in 2026, opening a huge lane for real bakeries. Film a quick kitchen TikTok comparing the headlines to our real Brooklyn browning butter by Sunday.",
+   "pic": "Sam",
+   "references": [
+    {
+     "borrow": "Hook framing around the 116 store closings news.",
+     "id": "bi-b206e3d3"
+    }
+   ],
+   "size": "S",
+   "slot": "morning",
+   "slug": "real-brooklyn-butter-vs-franchise",
+   "status": "new",
+   "tactics": [
+    "Post Sunday morning at 10 AM ahead of peak weekend dessert runs.",
+    "Pin comment explaining our small batch scratch process in Brooklyn.",
+    "Engage immediately with comments comparing franchise cookies to local bakeries."
+   ],
+   "title": "Real Brooklyn Butter Beats Closed Franchise Boxes",
+   "trend_id": "crumbl-franchise-fatigue-press",
+   "why_now": "Crumbl closed 116 stores in 2026, leaving cookie fans hunting for real scratch bakers."
   }
  ],
  "questions": {
-  "chai": "Should we actively contrast our scratch baking against Crumbl's 116 store closures?",
-  "coca": "Should we package a dual Valentine and Super Bowl 12-box for February 14?",
-  "espresso": "Are customers asking for savory pairings or keeping strictly to sweet cookies?",
-  "latte": "Do corporate gifters prefer six-count or twelve-count boxes for January appreciation?",
-  "matcha": "Should we explore red ribbon Lunar New Year sleeves for February 6?",
-  "mocha": "Can we film side-by-side texture pulls between warm snickerdoodle and chocolate chip?",
-  "tonic": "Can Mai deliver Valentine and Super Bowl landing page assets by mid-January?"
+  "chai": "Chai: Méline, should we emphasize our permanent recipes over weekly flavor drops in upcoming campaigns?",
+  "coca": "Coca: Méline, should we allocate extra budget to capture displaced Crumbl customers this January?",
+  "espresso": "Espresso: Méline, can Mai launch the Super Bowl and Valentine bundle pre-orders by this Wednesday?",
+  "latte": "Latte: Méline, should we feature customer review quotes on our website box descriptions?",
+  "matcha": "Matcha: Méline, does the brand fit the Lunar New Year gifting window for early February?",
+  "mocha": "Mocha: Méline, when will the ad desk be re-enabled for creative testing?",
+  "tonic": "Tonic: Méline, are there any additional shop inventory constraints for the 12-pack boxes?"
  },
  "radar": {
   "creator_brief": {
-   "concept": "The ultimate Saturday couch dessert unboxing.",
-   "creator": "NYC homebody or lifestyle creator living in Brooklyn.",
-   "deliverable": "1x TikTok (30s) warming a 6-box cookie batch for movie night.",
-   "hook": "The only thing missing from your Saturday night movie marathon."
+   "concept": "The Anti-Resolution Cookie Hang",
+   "creator": "Brooklyn home and food creator hosting casual weekend apartment dinners.",
+   "deliverable": "1x TikTok showing an effortless dessert platter built around Sunday Cookie boxes.",
+   "hook": "Proof that January weekends are made for cookies, not celery sticks."
   },
-  "generated_at": "2027-01-01T00:42:24.138847+00:00",
-  "headline": "Crumbl retreats from cookies while homebody weekends and a Valentine-Super Bowl double holiday reshape early 2027 dessert demand.",
+  "generated_at": "2027-01-02T06:29:25.225008+00:00",
+  "headline": "January comfort cravings surge while Crumbl retreats and February's dual holiday creates big gifting openings.",
   "moves": [
    {
     "area": "Our category",
     "evidence": [
-     "bi-1d2b9d61",
+     "bi-4b2ac6d0",
      "bi-b206e3d3"
     ],
-    "happened": "Crumbl closed 116 US stores in 2026 and began testing new non-cookie concepts.",
+    "happened": "Crumbl closed 116 stores in 2026 and began testing new retail shops that do not sell cookies.",
     "heat": "this week",
     "owner": "Sam",
-    "proof": "116 stores closed in 2026 across California, Texas, and North Carolina.",
+    "proof": "116 US stores closed in 2026; non-cookie store format currently testing.",
     "relevance": 9,
-    "steal": "Sam films behind-the-scenes counter trays contrasting mass novelty with real-batch baking.",
-    "title": "Crumbl pivots away from cookies after store closures",
-    "why_us": "Cookie lovers are sick of industrial frostings and crave genuine Brooklyn counter craftsmanship."
+    "steal": "Highlight our Brooklyn kitchen scratch baking schedule on social and shop boards.",
+    "title": "Crumbl closures open market share for classic fresh-baked cookies",
+    "why_us": "Disillusioned dessert fans want authentic small-batch bakery staples over rotating artificial gimmicks."
    },
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-e77be3a6",
-     "oc-1f265049"
+     "oc-065dfc12",
+     "oc-e77be3a6"
     ],
-    "happened": "The 2027 calendar creates a rare double-holiday conflict: Super Bowl Sunday shares February 14.",
-    "heat": "watch",
+    "happened": "Super Bowl LXI and Valentine's Day land on February 14, driving combined weekend gathering plans.",
+    "heat": "this week",
     "owner": "Mai",
-    "proof": "Valentine's Day and Super Bowl fall on February 14, 2027.",
+    "proof": "Both land on February 14, 2027; featured across national lifestyle coverage.",
     "relevance": 9,
-    "steal": "Mai briefs a split 12-box packaging concept catering to couples and watch parties.",
-    "title": "Super Bowl and Valentine's Day land together on February 14",
-    "why_us": "Hosts must solve dessert for both romantic partners and game-day watch parties at once."
-   },
-   {
-    "area": "Cultural events",
-    "evidence": [
-     "oc-804c8fec",
-     "oc-500e5cb4"
-    ],
-    "happened": "Two-thirds of Americans celebrated New Year at home amid declining interest in nightclub parties.",
-    "heat": "now",
-    "owner": "Sam",
-    "proof": "66% of Americans stayed home at midnight, per Rasmussen survey reports.",
-    "relevance": 8,
-    "steal": "Feature warm 6-boxes paired with tea as the ultimate Saturday couch ritual.",
-    "title": "Homebody gatherings surge as consumers embrace quiet weekends",
-    "why_us": "Weekend comfort seekers want high-end sweet treats delivered directly to their living room couch."
+    "steal": "Prep a half-sweetheart, half-game-day twelve-pack box bundle for early February pre-orders.",
+    "title": "Super Bowl Valentine overlap demands dual-purpose party boxes",
+    "why_us": "Shoppers need celebratory food gifts satisfying both football watch parties and date nights."
    },
    {
     "area": "Viral social",
     "evidence": [
-     "oc-4bac9e81",
-     "nw-6dba6f64"
+     "nw-dd1479de"
     ],
-    "happened": "Lifestyle outlets are directing consumers away from traditional flowers toward curated dessert boxes.",
-    "heat": "this week",
-    "owner": "Mai",
-    "proof": "Major lifestyle columns explicitly advise ditching flowers for specialty dessert boxes.",
+    "happened": "Lifestyle publications like bitesbythepage are championing one-mix cookie boxes for casual weekend entertaining.",
+    "heat": "now",
+    "owner": "Sam",
+    "proof": "Viral multi-recipe entertaining guides syndicated across MSN in past 20 hours.",
     "relevance": 8,
-    "steal": "Mai pitches our premium custom boxes to January editorial gift guides.",
-    "title": "Edible gift boxes displace generic flowers in New Year roundups",
-    "why_us": "Our boxed 6 and 12-cookie sets solve personalized, delicious New Year gifting under $40."
+    "steal": "Pitch our six-pack cookie box as the effortless weekend host dessert.",
+    "title": "Homebody weekend hosting spotlights all-in-one comfort boxes",
+    "why_us": "Quiet January hosts want bakery centerpiece treats without spending the entire afternoon baking."
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "nw-5d0fbb8e"
+    ],
+    "happened": "Delish highlighted sticky toffee pudding cookies as cozy comfort baking gains winter momentum.",
+    "heat": "this week",
+    "owner": "Sam",
+    "proof": "Spotlighted by Delish 17 hours ago as winter bakes trend.",
+    "relevance": 7,
+    "steal": "Film hot cookie pulls emphasizing molten toffee and chocolate centers.",
+    "title": "Warm toffee and brown sugar profiles lead winter cravings",
+    "why_us": "Deep caramel and browned butter profiles match our warm Brooklyn oven aesthetic."
    }
   ],
   "signals": [
    {
-    "area": "Our category",
-    "evidence": [
-     "bi-b206e3d3"
-    ],
-    "heat": "this week",
-    "line": "Chain loses 116 stores in 2026 amid retail expansion fatigue.",
-    "name": "Crumbl store count decline",
-    "relevance": 8
-   },
-   {
     "area": "Cultural events",
     "evidence": [
-     "oc-804c8fec"
-    ],
-    "heat": "now",
-    "line": "Two thirds of Americans opt for couch celebrations over going out.",
-    "name": "Homebound NYE celebrations",
-    "relevance": 8
-   },
-   {
-    "area": "Cultural events",
-    "evidence": [
-     "oc-e77be3a6"
+     "oc-4625364a"
     ],
     "heat": "watch",
-    "line": "February 14 merges sports hosting with date night gifting in 2027.",
-    "name": "Double Valentine Super Bowl holiday",
-    "relevance": 9
+    "line": "Retailers open gift pre-orders for Year of the Fire Goat.",
+    "name": "Lunar New Year gift assortments",
+    "relevance": 6
+   },
+   {
+    "area": "Cultural events",
+    "evidence": [
+     "oc-3ccaaba7"
+    ],
+    "heat": "watch",
+    "line": "Parades and community service breakfasts organize across regional markets.",
+    "name": "MLK Day community schedules",
+    "relevance": 5
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "nw-7d39e489"
+    ],
+    "heat": "watch",
+    "line": "BA Bake Club features seeded artisan bread for January projects.",
+    "name": "Danish rye bake trends",
+    "relevance": 5
+   },
+   {
+    "area": "Our category",
+    "evidence": [
+     "bi-0160cb1f"
+    ],
+    "heat": "this week",
+    "line": "Food creators share chunky chocolate chip recipes inspired by Levain.",
+    "name": "Giant bakery-style cookie tutorials",
+    "relevance": 7
+   },
+   {
+    "area": "Pop culture",
+    "evidence": [
+     "nw-342595a7"
+    ],
+    "heat": "watch",
+    "line": "Amy Poehler's one-pot dinner recipe catches attention among food fans.",
+    "name": "Comfort weeknight celebrity recipes",
+    "relevance": 4
+   },
+   {
+    "area": "Cultural events",
+    "evidence": [
+     "oc-5f8aa09a"
+    ],
+    "heat": "watch",
+    "line": "Timetables and fasting guides publish ahead of early February start.",
+    "name": "Ramadan countdown schedules",
+    "relevance": 5
    },
    {
     "area": "Hashtags",
     "evidence": [
-     "bi-d34bfd36"
+     "nw-dd1479de"
     ],
     "heat": "this week",
-    "line": "Use to contrast labor-heavy home baking with fresh Brooklyn delivery.",
-    "name": "#BakeAtHome",
-    "relevance": 7
+    "line": "Use tag to showcase crowd-pleasing cookie platters for low-key hangs.",
+    "name": "#HostWithMe weekend dessert boards",
+    "relevance": 8
    },
    {
-    "area": "Our category",
+    "area": "Hashtags",
     "evidence": [
-     "bi-1bc7b5c4"
+     "nw-5d0fbb8e"
     ],
-    "heat": "this week",
-    "line": "Creators revisit marshmallow cornflake recipes for weekend home projects.",
-    "name": "Milk Bar cereal cookie revival",
-    "relevance": 6
+    "heat": "now",
+    "line": "Use tag for warm, gooey cookie center reveals on trays.",
+    "name": "#WinterBaking fresh oven pulls",
+    "relevance": 8
    },
    {
     "area": "Search spikes",
     "evidence": [
-     "gt-6ef02e85"
+     "gt-86ae7bf7"
     ],
     "heat": "now",
-    "line": "Streaming queues spike as families binge movies during holiday weekend.",
-    "name": "Year-end movie roundups",
+    "line": "Citrus Bowl matchups drive sports searches and gathering snack searches.",
+    "name": "College bowl game viewing",
     "relevance": 6
-   },
-   {
-    "area": "Fashion & style",
-    "evidence": [
-     "oc-90f5f31f"
-    ],
-    "heat": "watch",
-    "line": "Brands tease Year of the Goat apparel ahead of February 6.",
-    "name": "Lunar New Year capsule drops",
-    "relevance": 7
-   },
-   {
-    "area": "Cultural events",
-    "evidence": [
-     "oc-53b2e795"
-    ],
-    "heat": "this week",
-    "line": "Studies find strict resolutions fail; consumers pivot to joyful lifestyle shifts.",
-    "name": "Resolution psychology data",
-    "relevance": 7
-   },
-   {
-    "area": "Hashtags",
-    "evidence": [
-     "oc-804c8fec"
-    ],
-    "heat": "this week",
-    "line": "Use on cozy weekend Reels highlighting plated cookie dessert spreads.",
-    "name": "#HostAtHome",
-    "relevance": 8
    },
    {
     "area": "Our category",
     "evidence": [
-     "nw-6dba6f64"
+     "nw-e8d82755"
     ],
-    "heat": "this week",
-    "line": "Forbes notes consumer shift toward custom bakery boxes over standard sweets.",
-    "name": "Dessert personalization trend",
-    "relevance": 8
+    "heat": "watch",
+    "line": "Coffee giant tests fresh food items to drive afternoon transactions.",
+    "name": "Starbucks food experiments",
+    "relevance": 6
    },
    {
     "area": "Cultural events",
     "evidence": [
-     "oc-e0053439"
+     "oc-15209bce"
     ],
     "heat": "watch",
-    "line": "Couples choose quiet dining and dessert boxes over crowded restaurants.",
-    "name": "Romantic date night alternatives",
-    "relevance": 7
+    "line": "Pop culture branded merchandise drives early February novelty gifting attention.",
+    "name": "Valentine themed novelty items",
+    "relevance": 5
    },
    {
-    "area": "Hashtags",
+    "area": "Search spikes",
     "evidence": [
-     "oc-e77be3a6"
+     "gt-eb1db4dd"
     ],
-    "heat": "watch",
-    "line": "Tag early game-day dessert platter inspiration alongside savory snack ideas.",
-    "name": "#SuperBowlDessert",
+    "heat": "now",
+    "line": "Storm systems in the West push consumers toward indoor hosting.",
+    "name": "Regional winter storm updates",
     "relevance": 7
    }
   ],
   "skip": [
    {
-    "name": "Viral gastroenterologist laxative cookies",
-    "why": "Medical digestion gimmicks violate our pure indulgence and delicious counter quality rules."
+    "name": "iPhone 20 leak speculation",
+    "why": "Consumer tech hardware chatter has zero connection to handcrafted Brooklyn cookie gifting."
    },
    {
-    "name": "Coffee-flavored Twinkie snack drops",
-    "why": "Shelf-stable packaged processed junk clashes with our freshly baked Brooklyn identity."
+    "name": "Dunkin 1M coffee giveaway",
+    "why": "Mass corporate discounting contradicts our strict policy against cheapening our premium brand."
    },
    {
-    "name": "Radiation security drills in Las Vegas",
-    "why": "Hard news security operations provide zero brand alignment or sweet-spot narrative."
+    "name": "Star Wars Ahsoka trailer buzz",
+    "why": "Sci-fi franchise speculation offers no authentic angle for our counter storytelling."
    }
   ],
   "watch": [
    {
     "direction": "rising",
-    "line": "Early fashion drops for February 6 signal rising Lunar New Year gift demand.",
-    "name": "Year of the Goat Lunar New Year merch"
+    "line": "Special edition holiday boxes begin rolling out across retail ahead of February 6.",
+    "name": "Lunar New Year gift pre-orders"
    },
    {
     "direction": "rising",
-    "line": "Resolutions lean heavily toward presence, cooking at home, and ditching phone screens.",
-    "name": "Screen-reduction New Year resolutions"
+    "line": "Community events and family visits build momentum toward the January 18 holiday.",
+    "name": "MLK Day long weekend travel"
+   },
+   {
+    "direction": "rising",
+    "line": "Baking clubs push dense, wholesome bread bakes as New Year counter-programming.",
+    "name": "Hearty rye and sourdough bakes"
    },
    {
     "direction": "fading",
-    "line": "Bar culture loses momentum as younger consumers choose cozy nights in with snacks.",
-    "name": "Late-night drunken celebrations"
-   },
-   {
-    "direction": "rising",
-    "line": "Milk Bar marshmallow cornflake cookie hacks gain renewed YouTube baking interest.",
-    "name": "Nostalgic cereal baking twists"
+    "line": "Extreme resolution talk is fading as audiences choose comfort food routines instead.",
+    "name": "Severe New Year crash diets"
    }
   ],
   "week": [
-   "Sat · Post-holiday recovery at home · Sam films Sunday morning cookie warming ritual.",
-   "Sun · Rest day sugar cravings · Push website same-day local delivery for couch snacking.",
-   "Mon · First work week begins · Mai highlights Monday office hero 12-cookie boxes.",
-   "Tue · Resolution fatigue creeps in · Reframe cookies as conscious weekend treats, not guilt.",
-   "Wed · Midweek slump · Sam posts behind-the-scenes chocolate chip dough mixing reel.",
-   "Thu · Early weekend party planning · Promote pre-ordering 6-boxes for Friday gatherings.",
-   "Fri · First weekend of 2027 · Mai sets out warm tasting samples at counter."
+   "Sun · Post-holiday reset · Sam films Sunday quiet routine featuring warm cookies.",
+   "Mon · Back-to-work blues · Sam posts counter prep video celebrating office cookie heroes.",
+   "Tue · Resolution fatigue · Sam highlights rich comforting bakes without apology or diet claims.",
+   "Wed · Winter cold front · Mai pushes evening delivery boxes for freezing homebody nights.",
+   "Thu · Comfort baking wave · Sam shares molten toffee cookie pull fresh from oven.",
+   "Fri · Weekend host prep · Mai opens pre-orders for weekend hosting box assortments.",
+   "Sat · Counter morning rush · Sam livestreams fresh morning trays coming out of ovens."
   ]
  },
  "report_attempts": {
   "morning:2026-12-11": 1
  },
  "reports": {
-  "morning": "2027-01-01T00:42:24.138847+00:00"
+  "morning": "2027-01-02T06:29:25.225008+00:00"
  },
  "runs": [
-  {
-   "at": "2026-11-01T01:14:19.592786+00:00",
-   "new_plays": 1,
-   "signals": 137,
-   "slot": "morning",
-   "usage": {
-    "board": {
-     "cache_read": 0,
-     "cache_write": 0,
-     "effort": "high",
-     "input": 16272,
-     "model": "gemini-flash-latest",
-     "output": 3920,
-     "provider": "gemini",
-     "repaired": 0,
-     "usd": 0.0
-    },
-    "brands": {
-     "cache_read": 0,
-     "cache_write": 0,
-     "effort": "medium",
-     "input": 3872,
-     "model": "gemini-flash-latest",
-     "output": 761,
-     "provider": "gemini",
-     "repaired": 0,
-     "usd": 0.0
-    },
-    "free": true,
-    "occasions": {
-     "cache_read": 0,
-     "cache_write": 0,
-     "effort": "medium",
-     "input": 7402,
-     "model": "gemini-flash-latest",
-     "output": 1018,
-     "provider": "gemini",
-     "repaired": 0,
-     "usd": 0.0
-    },
-    "provider": "gemini",
-    "radar": {
-     "cache_read": 0,
-     "cache_write": 0,
-     "effort": "medium",
-     "input": 13729,
-     "model": "gemini-flash-latest",
-     "output": 2227,
-     "provider": "gemini",
-     "repaired": 0,
-     "usd": 0.0
-    },
-    "studio": [
-     {
-      "cache_read": 0,
-      "cache_write": 0,
-      "effort": "medium",
-      "input": 3581,
-      "model": "gemini-flash-latest",
-      "output": 632,
-      "provider": "gemini",
-      "repaired": 0,
-      "usd": 0.0
-     }
-    ],
-    "studio_failed": [],
-    "usd": 0.0
-   }
-  },
   {
    "at": "2026-11-02T16:04:36.245051+00:00",
    "new_plays": 1,
@@ -8961,11 +9061,80 @@
     "studio_failed": [],
     "usd": 0.0
    }
+  },
+  {
+   "at": "2027-01-02T06:29:25.225008+00:00",
+   "new_plays": 1,
+   "signals": 78,
+   "slot": "morning",
+   "usage": {
+    "board": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "high",
+     "input": 13131,
+     "model": "gemini-flash-lite-latest",
+     "output": 3585,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "brands": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 3619,
+     "model": "gemini-flash-latest",
+     "output": 418,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "free": true,
+    "occasions": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 5795,
+     "model": "gemini-flash-latest",
+     "output": 1388,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "provider": "gemini",
+    "radar": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "effort": "medium",
+     "input": 9784,
+     "model": "gemini-flash-latest",
+     "output": 2265,
+     "provider": "gemini",
+     "repaired": 0,
+     "usd": 0.0
+    },
+    "studio": [
+     {
+      "cache_read": 0,
+      "cache_write": 0,
+      "effort": "medium",
+      "input": 3173,
+      "model": "gemini-flash-latest",
+      "output": 606,
+      "provider": "gemini",
+      "repaired": 0,
+      "usd": 0.0
+     }
+    ],
+    "studio_failed": [],
+    "usd": 0.0
+   }
   }
  ],
  "scouts": {
   "calendar": {
-   "count": 9,
+   "count": 8,
    "note": "",
    "ok": true,
    "seconds": 0.0
@@ -8977,22 +9146,22 @@
    "seconds": 0.2
   },
   "news": {
-   "count": 38,
+   "count": 25,
    "note": "",
    "ok": true,
-   "seconds": 1.8
+   "seconds": 2.1
   },
   "occasions": {
-   "count": 47,
-   "note": "New Year's Eve, New Year's Day, Lunar New Year, Valentine's Day",
+   "count": 29,
+   "note": "Martin Luther King Jr. Day, Lunar New Year, Ramadan begins, Valentine's Day",
    "ok": true,
-   "seconds": 15.0
+   "seconds": 15.2
   },
   "rivals": {
-   "count": 5,
+   "count": 6,
    "note": "",
    "ok": true,
-   "seconds": 7.4
+   "seconds": 7.9
   },
   "shop": {
    "count": 4,
@@ -9004,35 +9173,35 @@
  "slot": "morning",
  "staff": {
   "chai": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Chai: Monitoring Crumbl store closures and bakery competitor retail pivots."
+   "learned": "Chai: There was no huddle; recording competitor contraction across national press.",
+   "status": "Chai: Monitoring competitor press fatigue and retail store footprint changes."
   },
   "coca": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Coca: Synthesizing New Year reset strategy and holiday calendar alignment."
+   "learned": "Coca: There was no huddle; operating strictly from the standing brief.",
+   "status": "Coca: Directing agency strategy and synthesising the cross-desk findings."
   },
   "espresso": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Espresso: Tracking homebody weekend habits and February holiday collision chatter."
+   "learned": "Espresso: There was no huddle; noting strong shifts toward winter comfort baking.",
+   "status": "Espresso: Tracking January comfort cravings and February double-occasion holidays."
   },
   "latte": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Latte: Parsing gifting recipient complaints while audience voice desk is offline."
+   "learned": "Latte: There was no huddle; customer voice desk remains paused.",
+   "status": "Latte: Customer voice desk is offline for this trial office session."
   },
   "matcha": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Matcha: Scoring early 2027 cultural opportunities and filtering novelty noise."
+   "learned": "Matcha: There was no huddle; scoring brand fit against core product pillars.",
+   "status": "Matcha: Scoring cultural opportunities for Sunday Cookie Co. alignment."
   },
   "mocha": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Mocha: Reviewing competitor social creative structures while ad desk remains paused."
+   "learned": "Mocha: There was no huddle; ad desk remains paused.",
+   "status": "Mocha: Ad desk is offline for this trial office session."
   },
   "tonic": {
-   "learned": "No huddle occurred; worked strictly from the standing brand brief.",
-   "status": "Tonic: Managing production tickets for Sam and Mai across channels."
+   "learned": "Tonic: There was no huddle; tracking current production workflows.",
+   "status": "Tonic: Managing active team plays and production deliverables."
   }
  },
- "swept_at": "2027-01-01T00:42:39.174898+00:00",
+ "swept_at": "2027-01-02T06:29:40.487282+00:00",
  "trend_history": [
   {
    "first_seen": "2026-11-28T03:55:54.124494+00:00",
@@ -9515,14 +9684,6 @@
    "verdict": "Skip"
   },
   {
-   "first_seen": "2026-12-24T03:19:35.302335+00:00",
-   "id": "levain-early-valentines-preview",
-   "last_seen": "2026-12-28T01:12:37.152252+00:00",
-   "name": "Rival Early Valentine Flavor Spikes",
-   "times": 3,
-   "verdict": "Watch"
-  },
-  {
    "first_seen": "2026-12-27T08:53:40.843717+00:00",
    "id": "pantry-party-entertaining",
    "last_seen": "2026-12-28T01:12:37.152252+00:00",
@@ -9547,14 +9708,6 @@
    "verdict": "Skip"
   },
   {
-   "first_seen": "2026-12-19T00:32:55.019955+00:00",
-   "id": "functional-holiday-dessert-pivot",
-   "last_seen": "2026-12-30T00:43:26.309476+00:00",
-   "name": "Quitter's Day Diet Promotions",
-   "times": 7,
-   "verdict": "Skip"
-  },
-  {
    "first_seen": "2026-12-30T00:43:26.309476+00:00",
    "id": "midnight-grape-nye-tradition",
    "last_seen": "2026-12-30T00:43:26.309476+00:00",
@@ -9571,14 +9724,6 @@
    "verdict": "Watch"
   },
   {
-   "first_seen": "2026-12-30T00:43:26.309476+00:00",
-   "id": "fast-food-cookie-soda-gimmicks",
-   "last_seen": "2026-12-30T00:43:26.309476+00:00",
-   "name": "Fast Food Novelty Beverage Spikes",
-   "times": 1,
-   "verdict": "Skip"
-  },
-  {
    "first_seen": "2026-12-09T00:45:52.152354+00:00",
    "id": "levain-copycat-recipe-fever",
    "last_seen": "2026-12-31T02:46:45.002757+00:00",
@@ -9592,14 +9737,6 @@
    "last_seen": "2026-12-31T02:46:45.002757+00:00",
    "name": "Last-Minute NYE Host Pickups",
    "times": 2,
-   "verdict": "Act today"
-  },
-  {
-   "first_seen": "2026-12-27T08:53:40.843717+00:00",
-   "id": "nye-couch-countdown",
-   "last_seen": "2027-01-01T00:42:24.138847+00:00",
-   "name": "Quiet Homebody Weekend Reset Surges",
-   "times": 4,
    "verdict": "Act today"
   },
   {
@@ -9619,14 +9756,6 @@
    "verdict": "This week"
   },
   {
-   "first_seen": "2026-11-30T11:41:17.173574+00:00",
-   "id": "crumbl-franchise-fatigue-press",
-   "last_seen": "2027-01-01T00:42:24.138847+00:00",
-   "name": "Crumbl Closes 116 Bakery Stores",
-   "times": 28,
-   "verdict": "Act today"
-  },
-  {
    "first_seen": "2026-12-31T02:46:45.002757+00:00",
    "id": "krispy-kreme-cookie-mashup",
    "last_seen": "2027-01-01T00:42:24.138847+00:00",
@@ -9644,14 +9773,6 @@
   },
   {
    "first_seen": "2027-01-01T00:42:24.138847+00:00",
-   "id": "double-holiday-valentine-superbowl",
-   "last_seen": "2027-01-01T00:42:24.138847+00:00",
-   "name": "Valentine Shares Super Bowl Sunday",
-   "times": 1,
-   "verdict": "This week"
-  },
-  {
-   "first_seen": "2027-01-01T00:42:24.138847+00:00",
    "id": "edible-gift-boxes-displacement",
    "last_seen": "2027-01-01T00:42:24.138847+00:00",
    "name": "Dessert Boxes Displace Florist Bouquets",
@@ -9659,11 +9780,59 @@
    "verdict": "This week"
   },
   {
+   "first_seen": "2026-12-24T03:19:35.302335+00:00",
+   "id": "levain-early-valentines-preview",
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Warm Toffee and Brown Sugar Winter Bakes",
+   "times": 4,
+   "verdict": "This week"
+  },
+  {
+   "first_seen": "2026-12-19T00:32:55.019955+00:00",
+   "id": "functional-holiday-dessert-pivot",
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Quitter's Day Strict Resolution Diets",
+   "times": 8,
+   "verdict": "Skip"
+  },
+  {
+   "first_seen": "2026-12-30T00:43:26.309476+00:00",
+   "id": "fast-food-cookie-soda-gimmicks",
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Fast Food Pastry Soda Mashups",
+   "times": 2,
+   "verdict": "Skip"
+  },
+  {
+   "first_seen": "2026-12-27T08:53:40.843717+00:00",
+   "id": "nye-couch-countdown",
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Homebody Weekend Comfort Box Hosting",
+   "times": 5,
+   "verdict": "This week"
+  },
+  {
+   "first_seen": "2026-11-30T11:41:17.173574+00:00",
+   "id": "crumbl-franchise-fatigue-press",
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Crumbl Store Closures Open Market Share",
+   "times": 29,
+   "verdict": "Act today"
+  },
+  {
+   "first_seen": "2027-01-01T00:42:24.138847+00:00",
+   "id": "double-holiday-valentine-superbowl",
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Super Bowl Valentine Overlap Party Boxes",
+   "times": 2,
+   "verdict": "This week"
+  },
+  {
    "first_seen": "2027-01-01T00:42:24.138847+00:00",
    "id": "lunar-new-year-gifting",
-   "last_seen": "2027-01-01T00:42:24.138847+00:00",
-   "name": "Early Lunar New Year Merch",
-   "times": 1,
+   "last_seen": "2027-01-02T06:29:25.225008+00:00",
+   "name": "Early Lunar New Year Pre-Order Sets",
+   "times": 2,
    "verdict": "Watch"
   }
  ],
@@ -9671,9 +9840,7 @@
   {
    "category": "Competitor move",
    "evidence": [
-    "bi-b206e3d3",
-    "bi-1d2b9d61",
-    "bi-676dd1cd"
+    "bi-b206e3d3"
    ],
    "first_seen": "2026-11-30T11:41:17.173574+00:00",
    "fit": {
@@ -9683,47 +9850,89 @@
    },
    "formats": [
     "reel",
-    "tiktok",
-    "story"
+    "tiktok"
    ],
    "funnel": "Awareness",
    "id": "crumbl-franchise-fatigue-press",
-   "insight": "Franchise novelty fades as customers seek authentic, unpretentious scratch baking.",
+   "insight": "Crumbl closed 116 stores in 2026, creating an opening for authentic scratch baking.",
    "looks": [],
    "momentum": "rising",
-   "move": "Film counter trays contrasting mass factory dough with real small batches.",
-   "name": "Crumbl Closes 116 Bakery Stores",
+   "move": "Highlight our scratch-baking schedule and permanent recipes on social.",
+   "name": "Crumbl Store Closures Open Market Share",
    "platforms": [
     "News",
-    "YouTube"
+    "TikTok"
    ],
    "refs": [],
-   "relevance": 87,
-   "risk": "Sounding smug rather than focusing on our own product excellence.",
+   "relevance": 94,
+   "risk": "Competitors may also target displaced Crumbl customers.",
    "scores": {
-    "brand_fit": 9,
+    "brand_fit": 10,
     "ease": 9,
     "momentum": 9,
-    "reach": 8,
-    "urgency": 8
+    "reach": 9,
+    "urgency": 9
    },
    "search_terms": [
-    "Crumbl closing stores",
-    "real bakery cookies",
-    "small batch baking"
+    "Crumbl store closures",
+    "bakery style cookies"
    ],
    "verdict": "Act today",
    "verified": true,
-   "what": "Crumbl shuttered 116 locations in 2026 and began testing non-cookie retail concepts.",
-   "why_us": "Our Brooklyn counter bakes real butter cookies daily without industrial shortcuts.",
-   "window": "Next 48 hours"
+   "what": "116 US stores closed in 2026 as sales declined across multiple states.",
+   "why_us": "Our Brooklyn kitchen scratch-baking model contrasts directly with automated franchise fatigue.",
+   "window": "48 hours"
   },
   {
    "category": "Gifting & occasions",
    "evidence": [
-    "oc-804c8fec",
-    "oc-500e5cb4",
-    "cal-77aa667b"
+    "oc-065dfc12"
+   ],
+   "first_seen": "2027-01-01T00:42:24.138847+00:00",
+   "fit": {
+    "persona": "The gifter",
+    "pillar": "Gifting & occasions",
+    "product_key": "holiday-box-of-12"
+   },
+   "formats": [
+    "carousel",
+    "story"
+   ],
+   "funnel": "Consideration",
+   "id": "double-holiday-valentine-superbowl",
+   "insight": "Super Bowl LXI and Valentine's Day land on February 14, driving dual-purpose gathering plans.",
+   "looks": [],
+   "momentum": "peaking",
+   "move": "Prep a half-sweetheart, half-game-day twelve-pack box bundle for early pre-orders.",
+   "name": "Super Bowl Valentine Overlap Party Boxes",
+   "platforms": [
+    "News",
+    "Instagram"
+   ],
+   "refs": [],
+   "relevance": 86,
+   "risk": "Customers may buy generic grocery snacks instead of specialty boxes.",
+   "scores": {
+    "brand_fit": 9,
+    "ease": 8,
+    "momentum": 8,
+    "reach": 9,
+    "urgency": 8
+   },
+   "search_terms": [
+    "Super Bowl Valentine overlap",
+    "Valentine party dessert box"
+   ],
+   "verdict": "This week",
+   "verified": true,
+   "what": "Both events land on February 14, 2027, and are featured across national lifestyle coverage.",
+   "why_us": "Our 12-pack boxes fit large-scale multi-person hosting demands perfectly.",
+   "window": "5 days"
+  },
+  {
+   "category": "Internet culture",
+   "evidence": [
+    "nw-dd1479de"
    ],
    "first_seen": "2026-12-27T08:53:40.843717+00:00",
    "fit": {
@@ -9733,168 +9942,68 @@
    },
    "formats": [
     "tiktok",
-    "reel",
-    "story"
-   ],
-   "funnel": "Conversion",
-   "id": "nye-couch-countdown",
-   "insight": "Exhausted consumers swap chaotic nights out for warm comfort at home.",
-   "looks": [],
-   "momentum": "peaking",
-   "move": "Position warm 6-boxes as the premier weekend living room ritual.",
-   "name": "Quiet Homebody Weekend Reset Surges",
-   "platforms": [
-    "News",
-    "Calendar"
-   ],
-   "refs": [],
-   "relevance": 86,
-   "risk": "Looking sluggish instead of intentional, restful, and restorative.",
-   "scores": {
-    "brand_fit": 9,
-    "ease": 8,
-    "momentum": 8,
-    "reach": 8,
-    "urgency": 9
-   },
-   "search_terms": [
-    "staying home new year",
-    "cozy weekend treats",
-    "couch dessert night"
-   ],
-   "verdict": "Act today",
-   "verified": true,
-   "what": "Rasmussen reports 66% of Americans spent midnight at home skipping crowded bars.",
-   "why_us": "A warm box of 6 pairs naturally with tea on the couch.",
-   "window": "This weekend"
-  },
-  {
-   "category": "Gifting & occasions",
-   "evidence": [
-    "cal-73691c90",
-    "cal-f954aac3",
-    "oc-e77be3a6"
-   ],
-   "first_seen": "2027-01-01T00:42:24.138847+00:00",
-   "fit": {
-    "persona": "The gifter",
-    "pillar": "Gifting & occasions",
-    "product_key": "holiday-box-of-12"
-   },
-   "formats": [
-    "carousel",
-    "creator_brief",
-    "pr_pitch"
+    "reel"
    ],
    "funnel": "Consideration",
-   "id": "double-holiday-valentine-superbowl",
-   "insight": "Couples and watch parties compete for dessert table real estate simultaneously.",
+   "id": "nye-couch-countdown",
+   "insight": "Lifestyle publications are championing one-mix cookie boxes for casual weekend entertaining.",
    "looks": [],
    "momentum": "rising",
-   "move": "Develop split 12-box messaging serving romance and stadium watch parties.",
-   "name": "Valentine Shares Super Bowl Sunday",
+   "move": "Pitch our six-pack cookie box as the effortless weekend host dessert.",
+   "name": "Homebody Weekend Comfort Box Hosting",
    "platforms": [
-    "Calendar",
-    "News"
+    "News",
+    "TikTok"
    ],
    "refs": [],
    "relevance": 80,
-   "risk": "Alienating romance shoppers by leaning excessively into football themes.",
+   "risk": "Audience attention may shift toward strict January diet trends.",
    "scores": {
-    "brand_fit": 9,
-    "ease": 7,
-    "momentum": 7,
-    "reach": 9,
-    "urgency": 6
+    "brand_fit": 8,
+    "ease": 9,
+    "momentum": 8,
+    "reach": 8,
+    "urgency": 7
    },
    "search_terms": [
-    "Super Bowl Valentine 2027",
-    "game day dessert box",
-    "split holiday gifting"
+    "weekend host dessert",
+    "cookie box entertaining"
    ],
    "verdict": "This week",
    "verified": true,
-   "what": "Valentine's Day and Super Bowl both land on Sunday February 14, 2027.",
-   "why_us": "Our 12-box easily divides between romantic indulgence and crowd game-day snacking.",
-   "window": "Next 4 weeks"
+   "what": "Viral multi-recipe entertaining guides syndicated across MSN in past 20 hours.",
+   "why_us": "Our box of 6 offers the exact portion size needed for cozy weekend hosting.",
+   "window": "7 days"
   },
   {
-   "category": "Internet culture",
+   "category": "Food & baking",
    "evidence": [
-    "oc-f6fbe3c1",
-    "oc-53b2e795"
+    "nw-5d0fbb8e"
    ],
-   "first_seen": "2026-12-25T06:09:05.387741+00:00",
+   "first_seen": "2026-12-24T03:19:35.302335+00:00",
    "fit": {
     "persona": "The weekend treat-er",
-    "pillar": "Fresh out of the oven",
+    "pillar": "Flavor drops",
     "product_key": "brown-butter-chocolate-chip"
    },
    "formats": [
-    "carousel",
+    "reel",
     "tiktok"
    ],
    "funnel": "Awareness",
-   "id": "anti-resolution-comfort-eating",
-   "insight": "New Year resolutions emphasize calm screen-reduction over extreme food deprivation.",
+   "id": "levain-early-valentines-preview",
+   "insight": "Sticky toffee pudding cookies gain winter momentum as cozy comfort baking rises.",
    "looks": [],
    "momentum": "rising",
-   "move": "Encourage analog presence with fresh cookies and no phones allowed.",
-   "name": "Screen-Free Joy Over Punitive Diets",
+   "move": "Film hot cookie pulls emphasizing molten toffee and chocolate centers.",
+   "name": "Warm Toffee and Brown Sugar Winter Bakes",
    "platforms": [
-    "News"
-   ],
-   "refs": [],
-   "relevance": 76,
-   "risk": "Making medical wellness claims violates our core standing brief.",
-   "scores": {
-    "brand_fit": 8,
-    "ease": 8,
-    "momentum": 7,
-    "reach": 7,
-    "urgency": 8
-   },
-   "search_terms": [
-    "screen free new year",
-    "realistic resolutions 2027",
-    "comfort over diet"
-   ],
-   "verdict": "This week",
-   "verified": true,
-   "what": "Psychology studies show restrictive food resolutions fail while cozy habits stick.",
-   "why_us": "Sunday Cookie celebrates unpretentious honest treats that spark genuine delight.",
-   "window": "January 1-7"
-  },
-  {
-   "category": "Gifting & occasions",
-   "evidence": [
-    "oc-4bac9e81",
-    "nw-6dba6f64"
-   ],
-   "first_seen": "2027-01-01T00:42:24.138847+00:00",
-   "fit": {
-    "persona": "The gifter",
-    "pillar": "Gifting & occasions",
-    "product_key": "box-of-6"
-   },
-   "formats": [
-    "pr_pitch",
-    "carousel",
-    "seeding"
-   ],
-   "funnel": "Conversion",
-   "id": "edible-gift-boxes-displacement",
-   "insight": "Shoppers prefer delicious shared food over wilted stems that get tossed.",
-   "looks": [],
-   "momentum": "rising",
-   "move": "Pitch custom cookie boxes to lifestyle editors curating winter appreciation roundups.",
-   "name": "Dessert Boxes Displace Florist Bouquets",
-   "platforms": [
-    "News"
+    "News",
+    "Search"
    ],
    "refs": [],
    "relevance": 75,
-   "risk": "Failing to highlight elegant packaging that matches floral prestige.",
+   "risk": "Readers may attempt DIY baking instead of ordering delivered boxes.",
    "scores": {
     "brand_fit": 8,
     "ease": 8,
@@ -9903,70 +10012,19 @@
     "urgency": 7
    },
    "search_terms": [
-    "better than flowers gift",
-    "edible gift boxes",
-    "dessert gift guide"
+    "sticky toffee cookies",
+    "winter comfort baking"
    ],
    "verdict": "This week",
    "verified": true,
-   "what": "Lifestyle roundups advise ditching traditional flowers for curated bakery treat boxes.",
-   "why_us": "Premium boxed cookies look gorgeous and deliver far better emotional payoff.",
-   "window": "January 2027"
-  },
-  {
-   "category": "Food & baking",
-   "evidence": [
-    "bi-1bc7b5c4",
-    "nw-2ce13b4a"
-   ],
-   "first_seen": "2026-12-30T00:43:26.309476+00:00",
-   "fit": {
-    "persona": "The weekend treat-er",
-    "pillar": "Behind the counter",
-    "product_key": "pumpkin-spice-snickerdoodle"
-   },
-   "formats": [
-    "reel",
-    "tiktok"
-   ],
-   "funnel": "Awareness",
-   "id": "milk-bar-melted-mixins",
-   "insight": "Bakers obsess over precise oven timing that yields gooey molten pull.",
-   "looks": [],
-   "momentum": "steady",
-   "move": "Capture oven pull tests breaking open warm centers at minute ten.",
-   "name": "Molten Marshmallow Texture Science Spikes",
-   "platforms": [
-    "News",
-    "YouTube"
-   ],
-   "refs": [],
-   "relevance": 71,
-   "risk": "Looking like a technical tutorial instead of craveable counter food.",
-   "scores": {
-    "brand_fit": 8,
-    "ease": 9,
-    "momentum": 6,
-    "reach": 6,
-    "urgency": 6
-   },
-   "search_terms": [
-    "marshmallow cookie bake time",
-    "molten cookie pull",
-    "bakery oven hack"
-   ],
-   "verdict": "This week",
-   "verified": true,
-   "what": "Creators dissect Christina Tosi marshmallow cookie bake times on MSN video.",
-   "why_us": "Our snickerdoodle and brown butter centers exhibit perfection straight from ovens.",
-   "window": "Next 7 days"
+   "what": "Spotlighted by Delish 17 hours ago as winter bakes trend across digital food media.",
+   "why_us": "Our brown butter and rich sugar profiles match heavy winter comfort cravings.",
+   "window": "7 days"
   },
   {
    "category": "Gifting & occasions",
    "evidence": [
-    "cal-cfbd3e2e",
-    "oc-230b6e83",
-    "oc-90f5f31f"
+    "oc-24c5b44d"
    ],
    "first_seen": "2027-01-01T00:42:24.138847+00:00",
    "fit": {
@@ -9975,130 +10033,124 @@
     "product_key": "holiday-box-of-12"
    },
    "formats": [
-    "carousel"
+    "carousel",
+    "story"
    ],
    "funnel": "Consideration",
    "id": "lunar-new-year-gifting",
-   "insight": "Brands initiate red-envelope and Year of the Goat drops early.",
+   "insight": "Special edition holiday boxes begin rolling out across retail ahead of February 6.",
    "looks": [],
    "momentum": "rising",
-   "move": "Track community appetite for custom Lunar holiday celebration sleeves.",
-   "name": "Early Lunar New Year Merch",
+   "move": "Highlight our 12-pack boxes for early holiday gifting orders.",
+   "name": "Early Lunar New Year Pre-Order Sets",
    "platforms": [
-    "Calendar",
-    "News"
+    "News",
+    "Search"
    ],
    "refs": [],
-   "relevance": 56,
-   "risk": "Tokenistic cultural adoption without community connection or relevant flavor pairing.",
+   "relevance": 69,
+   "risk": "Focus may remain heavily on winter comfort rather than specific holiday themes.",
    "scores": {
-    "brand_fit": 5,
-    "ease": 6,
-    "momentum": 7,
+    "brand_fit": 7,
+    "ease": 7,
+    "momentum": 8,
     "reach": 6,
-    "urgency": 5
+    "urgency": 6
    },
    "search_terms": [
-    "Year of the Goat gift",
-    "Lunar New Year 2027",
-    "red box gifts"
+    "Lunar New Year gift sets",
+    "Year of the Goat gifts"
    ],
    "verdict": "Watch",
    "verified": true,
-   "what": "New Balance and Xbox dropped Year of the Fire Goat capsules.",
-   "why_us": "Gold and red festive packaging fits gifting traditions beautifully.",
-   "window": "February 2027"
+   "what": "Supermarket chains and brands begin accepting pre-orders for Lunar New Year gift sets.",
+   "why_us": "Our boxed cookies make natural premium gifts for festive family gatherings.",
+   "window": "14 days"
   },
   {
-   "category": "Competitor move",
+   "category": "Our brand",
    "evidence": [
-    "nw-85c1841b"
+    "bi-0160cb1f"
    ],
-   "first_seen": "2026-12-31T02:46:45.002757+00:00",
+   "first_seen": "2026-12-19T00:32:55.019955+00:00",
    "fit": {
     "persona": "None",
     "pillar": "None",
-    "product_key": "brown-butter-chocolate-chip"
+    "product_key": "box-of-6"
    },
-   "formats": [
-    "static"
-   ],
+   "formats": [],
    "funnel": "Awareness",
-   "id": "krispy-kreme-cookie-mashup",
-   "insight": "Chains mask stale base products with chaotic syrup crunch mashups.",
-   "looks": [],
-   "momentum": "steady",
-   "move": "Ignore hybrid food gimmicks and champion pure cookie simplicity.",
-   "name": "Fast Food Pastry Mashup Gimmicks",
-   "platforms": [
-    "News"
-   ],
-   "refs": [],
-   "relevance": 39,
-   "risk": "Chasing absurd pastry hybrids dilutes our small-batch identity.",
-   "scores": {
-    "brand_fit": 2,
-    "ease": 9,
-    "momentum": 5,
-    "reach": 5,
-    "urgency": 3
-   },
-   "search_terms": [
-    "Krispy Kreme cookie roll",
-    "cinnamon roll mashup",
-    "novelty dessert launch"
-   ],
-   "verdict": "Skip",
-   "verified": true,
-   "what": "Krispy Kreme launched a Caramel Cookie Crumble cinnamon roll nationally.",
-   "why_us": "We bake real cookies, not processed bakery hybrid novelties.",
-   "window": "Past"
-  },
-  {
-   "category": "Competitor move",
-   "evidence": [
-    "nw-b5789316"
-   ],
-   "first_seen": "2026-12-31T02:46:45.002757+00:00",
-   "fit": {
-    "persona": "None",
-    "pillar": "None",
-    "product_key": "brown-butter-chocolate-chip"
-   },
-   "formats": [
-    "static"
-   ],
-   "funnel": "Awareness",
-   "id": "fast-food-novelty-beverage-spikes",
-   "insight": "Beverage chains add artificial fruit purees to milk drinks.",
+   "id": "functional-holiday-dessert-pivot",
+   "insight": "Extreme resolution talk is fading as audiences choose comfort food routines instead.",
    "looks": [],
    "momentum": "fading",
-   "move": "Stick firmly to cold whole milk, espresso, and warm cookies.",
-   "name": "Banana Milk and Novelty Drinks",
+   "move": "Ignore strict diet promotions and lean entirely into rich winter comfort.",
+   "name": "Quitter's Day Strict Resolution Diets",
    "platforms": [
-    "News"
+    "Search"
    ],
    "refs": [],
    "relevance": 30,
-   "risk": "Developing trendy drinks confuses shop operations and dilutes focus.",
+   "risk": "Some customers may temporarily reduce spending during early January.",
    "scores": {
-    "brand_fit": 1,
-    "ease": 8,
-    "momentum": 4,
-    "reach": 5,
+    "brand_fit": 3,
+    "ease": 5,
+    "momentum": 2,
+    "reach": 4,
     "urgency": 2
    },
    "search_terms": [
-    "Dunkin banana milk",
-    "novelty drink trend",
-    "fruit milk coffee"
+    "New Year resolutions diet",
+    "quitting resolutions"
    ],
    "verdict": "Skip",
    "verified": true,
-   "what": "Dunkin introduced banana milk to menus to replace oat dairy.",
-   "why_us": "Artificial fruit milks clash completely with warm brown butter notes.",
-   "window": "Past"
+   "what": "Resolution fatigue drives audiences back toward accessible comfort foods.",
+   "why_us": "We never sell low-calorie or diet claims; we sell unapologetic real cookies.",
+   "window": "N/A"
+  },
+  {
+   "category": "Competitor move",
+   "evidence": [
+    "bi-2db2d9f3"
+   ],
+   "first_seen": "2026-12-30T00:43:26.309476+00:00",
+   "fit": {
+    "persona": "None",
+    "pillar": "None",
+    "product_key": "brown-butter-chocolate-chip"
+   },
+   "formats": [],
+   "funnel": "Awareness",
+   "id": "fast-food-cookie-soda-gimmicks",
+   "insight": "Chains push overly complex beverage and pastry gimmicks that face consumer fatigue.",
+   "looks": [],
+   "momentum": "fading",
+   "move": "Skip artificial mashups and focus entirely on traditional baking craft.",
+   "name": "Fast Food Pastry Soda Mashups",
+   "platforms": [
+    "TikTok"
+   ],
+   "refs": [],
+   "relevance": 27,
+   "risk": "Novelty items may temporarily capture teenage audience attention.",
+   "scores": {
+    "brand_fit": 2,
+    "ease": 4,
+    "momentum": 3,
+    "reach": 4,
+    "urgency": 2
+   },
+   "search_terms": [
+    "fast food dessert mashup",
+    "novelty snack trend"
+   ],
+   "verdict": "Skip",
+   "verified": true,
+   "what": "Fast food chains launch novel drink combinations to capture post-holiday traffic.",
+   "why_us": "Our kitchen sticks to classic scratch-baked recipes without gimmicks.",
+   "window": "N/A"
   }
  ],
- "updated_at": "2027-01-01T00:42:24.138847+00:00"
+ "updated_at": "2027-01-02T06:29:25.225008+00:00"
 }
